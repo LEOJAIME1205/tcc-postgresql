@@ -312,12 +312,65 @@ Tomadas pelo Léo em 23/11/2026, sobre as recomendações da proposta:
 | 5 | Critério *Impact* da Tabela 7 | Retirado, ficando 19 perguntas |
 | 6 | Limiar de qualidade | 9,5 de 19, metade do máximo |
 
+## 11. Revisão de 23/11/2026: meios de busca na execução
+
+**Contexto.** As buscas da execução são feitas por programa, sem acesso
+institucional. Conferido em 23/11/2026, antes da busca oficial:
+
+- **IEEE Xplore e YouTube:** respondem às consultas da própria interface de
+  busca do site.
+- **arXiv, OpenAlex, Semantic Scholar e Wayback Machine:** respondem por API
+  aberta.
+
+1. **Literatura formal:**
+   - **IEEE Xplore** consultado pela interface de busca do site, no
+     campo *All Metadata* (título, resumo, termos de indexação, autores e
+     veículo), o mais próximo de título, resumo e palavras-chave que a
+     consulta aceita sem passar do limite de termos.
+   - **OpenAlex** índice aberto de cobertura ampla (Priem
+     et al., 2022), com busca booleana em título e resumo
+     (`title_and_abstract.search`).
+   - **Semantic Scholar** índice voltado à computação que
+     inclui as publicações da ACM, com busca em título e resumo e prefixo
+     (`postgres*`) (Kinney et al., 2023).
+   - Strings F1 a F5 com a sintaxe de cada índice. Onde não há prefixo,
+     `postgres*` vira `postgres OR postgresql`, e `consolidat*` vira as formas
+     da palavra. Período de 2010 em diante. Todos os resultados de cada
+     string.
+   - **Classificação pelo veículo:** artigo de periódico ou de conferência com
+     revisão por pares é literatura formal. Preprint, tese, dissertação,
+     capítulo sem revisão e relatório técnico vão para a cinzenta, conforme a
+     Tabela 1 de Garousi et al.
+2. **Literatura cinzenta:**
+   - **Buscador web da ferramenta** Cada consulta devolve
+     cerca de 15 resultados, sem paginação, e faz o papel de uma página. Para
+     cada string G1 a G6, roda-se a string e variantes formadas com os
+     sinônimos da pré-busca até somar 100 resultados distintos, e mais uma
+     consulta enquanto a última trouxer fonte relevante nova.
+   - **YouTube** Pela página de busca do site em inglês, com a regra
+     de parada da seção 3.3: os 100 primeiros resultados de cada string, e
+     mais uma página enquanto a última trouxer fonte relevante nova. Um vídeo passa no
+     I3 só com transcrição ou versão escrita publicada fora do player, como as
+     transcrições que alguns podcasts publicam no próprio site.
+   - **arXiv** e **links das fontes incluídas,** sem mudança.
+3. **Snowballing** pelo OpenAlex (referências e citações de cada fonte formal
+   incluída), completado pelo Semantic Scholar.
+4. **Texto completo:** procurado na página do editor e nas versões abertas que
+   o OpenAlex e o Semantic Scholar indicam, inclusive no arXiv.
+5. **Registro:** cada consulta guarda a data, o texto exato, o meio e os
+   resultados na ordem devolvida, em `docs/revisao/buscas/`. Os programas ficam em `docs/revisao/scripts/`.
+
+
 ## Referências do protocolo
 
 - GAROUSI, V.; FELDERER, M.; MÄNTYLÄ, M. V. Guidelines for including grey
   literature and conducting multivocal literature reviews in software
   engineering. *Information and Software Technology*, v. 106, 2019.
+- KINNEY, R. et al. The Semantic Scholar Open Data Platform. arXiv:2301.10140,
+  2023.
 - KITCHENHAM, B.; CHARTERS, S. *Guidelines for performing Systematic Literature
   Reviews in Software Engineering*. EBSE Technical Report EBSE-2007-01, 2007.
+- PRIEM, J.; PIWOWAR, H.; ORR, R. OpenAlex: a fully-open index of scholarly
+  works, authors, venues, institutions, and concepts. arXiv:2205.01833, 2022.
 - WOHLIN, C. Guidelines for snowballing in systematic literature studies and a
   replication in software engineering. In: *EASE*, 2014.
