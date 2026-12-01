@@ -1,0 +1,1388 @@
+codigo,resultado,endereco,caracteres,data
+C00591af,html,https://timescale.com/learn/predictive-maintenance-database,30027,2026-11-24
+C00ba581,html,https://zilliz.com/comparison/weaviate-vs-pgvector,30434,2026-11-24
+C00f4c61,html,https://timescale.com/learn/smart-grid-data-platform,30027,2026-11-24
+C011245a,html,https://timescale.com/learn/postgresql-for-everything-industrial-iot-data,14764,2026-11-24
+C0279914,html,https://topicpartition.io/blog/postgres-pubsub-queue-benchmarks,50447,2026-11-24
+C02ba867,html,https://blog.appsignal.com/2025/06/18/a-deep-dive-into-solid-queue-for-ruby-on-rails.html,22745,2026-11-24
+C02e3456,html,https://fooqux.com/article/3231,2255,2026-11-24
+C02ec67f,html,https://www.infoworld.com/article/3583633/the-year-of-postgresql-is-every-year.html,8629,2026-11-24
+C02f43c9,html,https://www.timescale.com/blog/time-series-data-why-and-how-to-use-a-relational-database-instead-of-nosql-d0cd6975e87c,22514,2026-11-24
+C038b367,html,https://timescale.com/learn/what-influxdb-got-wrong,17237,2026-11-24
+C039650f,html,https://www.besthub.dev/articles/how-postgresql-can-replace-kafka-redis-mongodb-and-more-in-your-stack-4c8a95204254,14668,2026-11-24
+C04093da,html,https://www.tigerdata.com/blog/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a/?utm_source=timescale-influx-benchmark&utm_medium=blog&utm_campaign=july-2020-advocacy&utm_content=why-sql-v-nosql-blog,17692,2026-11-24
+C04204b7,navegador,https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-data-persistence/welcome.md,4077,2026-11-24
+C0440089,html,https://timescale.com/learn/aws-timestream-for-influxdb-alternative-when-you-need-to-look-further,30027,2026-11-24
+C045199d,html,https://thenewstack.io/make-pgvector-faster-than-pinecone-and-75-cheaper-with-this-new-open-source-extension/,50152,2026-11-24
+C045533d,navegador,https://kubaik.github.io/pgvector-cut-costs-80-ditching-pinecone/,6323,2026-11-24
+C05623cd,html,https://timescale.com/learn/fleet-telemetry-database,30027,2026-11-24
+C056f710,html,https://recall.ai/blog/postgres-listen-notify-does-not-scale,16765,2026-11-24
+C05778f1,html,https://www.slideshare.net/slideshow/massaging-the-pony-message-queues-and-you/5167030,18634,2026-11-24
+C058bf2e,html,https://www.tigerdata.com/learn/timescaledb-vs-influxdb,44291,2026-11-24
+C059c9e2,html,https://dev.to/olucasandrade/you-just-need-postgres-2jf5,1512,2026-11-24
+C0611785,html,https://techcommunity.microsoft.com/blog/dataarchitectureblog/polyglot-persistence-with-azure-data-services/1514912,4667,2026-11-24
+C0628c2c,navegador,https://www.instaclustr.com/education/vector-database/pgvector-vs-qdrant-5-key-differences-and-how-to-choose/.md,20381,2026-11-24
+C06b4b0e,html,https://www.tigerdata.com/learn/plant-historian,30027,2026-11-24
+C06d7c2b,falha: erro InvalidURL,https://vsis-www.informatik.uni-hamburg.de/getDoc.php/publications/524/Towards Automated Polyglot Persistence.pdf,0,2026-11-24
+C06dd5e7,html,https://www.paradedb.com/blog/elasticsearch_vs_postgres,7191,2026-11-24
+C06ef46a,falha: HTTP 403,https://itnext.io/polyglot-persistence-21a6e5bc5f9e,0,2026-11-24
+C074bef3,html,https://mariadb.org/?p=38444,4328,2026-11-24
+C074e54f,html,https://www.tigerdata.com/blog/mvcc-feature-youre-paying-for-but-not-using,10699,2026-11-24
+C077f940,html,https://dev.to/libme/pgvector-vs-pinecone-vs-qdrant-when-is-a-dedicated-vector-database-actually-worth-it-2d3o,9882,2026-11-24
+C078dcf7,html,https://neon.com/blog/relational-databases-success,9605,2026-11-24
+C0798a8a,html,https://simon-frey.com/links/category/reads/just-use-postgres-for-everything,4272,2026-11-24
+C07c14c8,html,https://timescale.com/learn/understanding-oltp,30027,2026-11-24
+C0831ce2,html,https://www.timescale.com/blog/stop-over-engineering-ai-apps,12504,2026-11-24
+C08e7089,html,https://ann-benchmarks.com/index.html,2438,2026-11-24
+C08ff146,html,https://www.scalingpostgres.com/episodes/390-1.2-million-messages-per-second/,17815,2026-11-24
+C09a0664,html,https://thenewstack.io/postgres-at-scale-why-it-struggles/,46475,2026-11-24
+C09aa8c0,html,https://www.sqlservercentral.com/editorials/where-does-nosql-work-well,3987,2026-11-24
+C09af5c5,falha: HTTP 403,https://medium.com/timescale/simplify-your-tech-stack-use-postgresql-for-everything-f77c96026595,0,2026-11-24
+C09dffb0,html,https://platform-v2.wearedevelopers.com/videos/1647/optimizing-discovery-postgresql-s-role-in-transforming-getyourguide-s-search,2281,2026-11-24
+C0a09a3f,html,https://www.ibm.com/think/insights/choosing-the-right-databases-for-microservices,23945,2026-11-24
+C0a1280a,html,https://bigdataboutique.com/blog/scaling-vector-search-performance-from-millions-to-billions-8d50a1,13977,2026-11-24
+C0a3cd93,html,https://leaddev.com/technical-direction/postgresql-database-quietly-ate-world,11718,2026-11-24
+C0aa8da5,html,https://www.tigerdata.com/learn/data-center-and-infrastructure-telemetry,15079,2026-11-24
+C0acfeb2,html,https://www.tigerdata.com/learn/rag-is-more-than-just-vector-search,44332,2026-11-24
+C0b516d2,navegador,https://blog.vonng.com/en/pg/just-use-pg/index.md,10032,2026-11-24
+C0b555cf,html,https://www.kalviumlabs.ai/blog/vector-databases-compared-pgvector-pinecone-qdrant-weaviate/,25467,2026-11-24
+C0b8c427,navegador,https://kubaik.github.io/postgres-17-replaces-redis-kafka-and-s3-in-our-stack/,6323,2026-11-24
+C0bd5cd1,html,https://www.tigerdata.com/case-studies/latitude,1965,2026-11-24
+C0be7b94,html,https://www.infoq.com/news/2025/08/instacart-elasticsearch-postgres,5378,2026-11-24
+C0c033b3,html,https://www.tigerdata.com/learn/how-to-store-time-series-data-mongodb-vs-timescaledb-postgresql-a73939734016,32331,2026-11-24
+C0cadbde,html,https://www.paradedb.com/blog/introducing_lakehouse,5520,2026-11-24
+C0cc8f92,html,https://www.tigerdata.com/learn/why-consider-using-postgresql-for-time-series-data,30027,2026-11-24
+C0ce9c43,html,https://www.tigerdata.com/learn/vector-store-vs-vector-database,30027,2026-11-24
+C0d02091,falha: HTTP 403,https://medium.com/timescale/timescaledb-vs-influxdb-for-time-series-data-timescale-influx-sql-nosql-36489299877,0,2026-11-24
+C0d65868,html,https://www.paradedb.com/blog/filter-aware-vector-search,17796,2026-11-24
+C0d8267d,html,https://www.prisma.io/blog/you-dont-need-elasticsearch-postgres-already-has-full-text-search,23529,2026-11-24
+C0e112ef,html,https://seanpedersen.github.io/posts/vector-databases,9148,2026-11-24
+C0e12206,html,https://learn.microsoft.com/en-us/azure/architecture/microservices/design/data-considerations,11192,2026-11-24
+C0e1cbde,navegador,https://api.pgxn.org/src/pg_search/pg_search-0.25.0/docs/documentation/migration/elasticsearch-feature-comparison.mdx,22667,2026-11-24
+C0e398ee,falha: HTTP 404,https://pratikdhanave.github.io/articles/37-vector-databases.html,0,2026-11-24
+C0e4a86b,html,https://www.wearedevelopers.com/videos/1647/optimizing-discovery-postgresql-s-role-in-transforming-getyourguide-s-search,7151,2026-11-24
+C0ea8d6a,html,https://www.singlestore.com/blog/you-only-need-one-database/,10306,2026-11-24
+C0edf73b,html,https://timescale.com/learn/building-ai-agents-with-persistent-memory-a-unified-database-approach,30027,2026-11-24
+C0f0f746,html,https://github.com/devasherr/postgres_for_everything,5626,2026-11-24
+C0f28a66,html,https://www.tigerdata.com/learn/how-to-store-video-in-postgresql-using-bytea,30027,2026-11-24
+C0f34014,html,https://www.martinfowler.com/bliki/gotoAarhus2011.html,7298,2026-11-24
+C0f59f5a,html,https://timescale.com/learn/data-center-power-monitoring,30027,2026-11-24
+C0f7a302,falha: HTTP 403,https://medium.com/gem-software/reaching-the-limits-of-full-text-search-on-postgres-189643be6006,0,2026-11-24
+C0fa16fc,html,https://searchapparchitecture.techtarget.com/definition/polyglot-persistence,7139,2026-11-24
+C10c1307,navegador,https://kubaik.github.io/pgvector-replaced-pinecone-for-8kyear/,6323,2026-11-24
+C116ed23,html,https://hackernoon.com/how-medium-powers-real-time-recommendations-at-1m-ops,13985,2026-11-24
+C1170410,html,https://www.actian.com/blog/developer/is-actian-vectorai-db-the-best-embedded-pgvector-alternative/,21571,2026-11-24
+C118bacb,navegador,https://kubaik.github.io/replace-pinecone-with-pgvector-now/,6323,2026-11-24
+C11ae019,html,https://justsoftlab.com/insights/postgres-pgvector-vs-pinecone-production-benchmark?utm_source=medium&utm_medium=cross-post&utm_campaign=pgvector-pinecone,19944,2026-11-24
+C12255b6,html,https://timescale.com/learn/prometheus-long-term-storage,30027,2026-11-24
+C126b7dd,html,https://bigdataboutique.com/blog/how-to-choose-a-database-for-your-next-project,13888,2026-11-24
+C1394078,html,https://www.tigerdata.com/learn/how-to-choose-a-real-time-analytics-database,30027,2026-11-24
+C1418118,html,https://timescale.com/learn/structured-vs-semi-structured-vs-unstructured-data-in-postgresql,30027,2026-11-24
+C14231f9,html,https://brandur.org/river,10757,2026-11-24
+C156398b,html,https://www.tinybird.co/blog-posts/outgrowing-postgres-when-to-move-olap-workloads-off-postgres,19428,2026-11-24
+C15d29e2,html,https://www.tigerdata.com/learn/dcim-database,30027,2026-11-24
+C163a888,html,https://dev.to/xata/create-a-search-engine-with-postgresql-postgres-vs-elasticsearch-495k,16693,2026-11-24
+C168b303,html,https://www.tinybird.co/blog/outgrowing-postgres-handling-increased-user-concurrency,34969,2026-11-24
+C168bc9c,html,https://www.svix.com/resources/guides/postgres-message-queue/,7836,2026-11-24
+C169923d,html,https://www.timescale.com/blog/pgvector-vs-qdrant,32441,2026-11-24
+C16afd36,html,https://hackernoon.com/over-engineering-technology-stacks-simplifying-architecture-to-reduce-complexity,12147,2026-11-24
+C16c0351,navegador,https://www.datadoghq.com/blog/engineering/unwinding-shared-database.md,29469,2026-11-24
+C1724c18,html,https://resources.rework.com/tools/ai-data-infra/pgvector-vs-pinecone-vs-weaviate,29150,2026-11-24
+C1786201,html,https://www.tigerdata.com/learn/how-to-choose-a-vector-database,17094,2026-11-24
+C181b9e6,html,https://dev.to/kencho/vector-database-performance-compared-pgvector-vs-pinecone-vs-qdrant-vs-weaviate-2b4h,9393,2026-11-24
+C1827243,html,https://www.2ndquadrant.com/en/blog/what-is-select-skip-locked-for-in-postgresql-9-5/,2964,2026-11-24
+C194084f,falha: HTTP 403,https://medium.com/better-programming/how-to-use-postgres-as-a-message-queue-5620ee8faa20,0,2026-11-24
+C194a8cf,html,https://simonwillison.net/2025/Nov/3/the-case-against-pgvector/,3006,2026-11-24
+C197ebea,html,https://timescale.com/learn/iiot-database-requirements,30027,2026-11-24
+C1a0eabb,html,https://bigdataboutique.com/blog/clickhouse-vs-postgresql,15241,2026-11-24
+C1a3a847,html,https://www.slideshare.net/slideshow/postgresql-as-a-strategic-tool-242160030/242160030,29925,2026-11-24
+C1a63568,html,https://www.tinybird.co/blog/outgrowing-postgres-how-to-run-olap-workloads-on-postgres,32663,2026-11-24
+C1ae597b,html,https://www.tigerdata.com/learn/building-management-system-database,30027,2026-11-24
+C1b2b94a,falha: verificação contra robôs,https://www.oreilly.com/library/view/just-use-postgres/9781633435698/Text/appendix-b.html,0,2026-11-24
+C1bdc74a,html,https://timescale.com/learn/data-center-telemetry-database,30027,2026-11-24
+C1bfe7e9,html,https://timescale.com/blog/rag-complexity-bet-against-model,25016,2026-11-24
+C1c0094b,html,https://timescale.com/learn/5-influxdb-alternatives-for-your-time-series-data,30027,2026-11-24
+C1c173a1,html,https://www.tigerdata.com/learn/how-to-choose-an-olap-database,30027,2026-11-24
+C1c1f218,html,http://www.slideshare.net/jwoodslideshare/polyglot-persistence-two-great-tastes-that-taste-great-together-4625004?ref=,19832,2026-11-24
+C1c20de0,html,https://questdb.com/blog/timescaledb-vs-questdb-comparison/,21080,2026-11-24
+C1c434dd,html,https://dbos.dev/blog/postgres-is-all-you-need-for-durable-execution,7227,2026-11-24
+C1c99a42,falha: text/html; charset=utf-8,https://buttondown.com/vadima/archive/pinecone-vs-turbopuffer-vs-pgvector-which-vector/,0,2026-11-24
+C1c9d117,html,https://blog.vonng.com/en/pg/just-use-pg/,7585,2026-11-24
+C1cbdb08,html,https://dev.to/elpic/scaling-postgresql-to-100m-vectors-production-optimization-guide-5fo8,13560,2026-11-24
+C1d32cad,falha: HTTP 403,https://levelup.gitconnected.com/the-modern-data-stack-is-dead-1a17eb8f7813,0,2026-11-24
+C1dc355c,falha: HTTP 403,https://medium.com/@dagster-io/postgres-a-better-message-queue-than-kafka-dagster-blog-3bda86d8327,0,2026-11-24
+C1de1eba,html,https://www.tigerdata.com/learn/vector-databases-are-the-wrong-abstraction,20012,2026-11-24
+C1e3126b,html,https://dev.to/adamthedeveloper/no-redis-no-kafka-just-postgres-i-built-chat-28ie,25252,2026-11-24
+C1e6e627,html,https://kubecon.meilisearch.com/comparisons/meilisearch-vs-postgresql,6445,2026-11-24
+C1e96f3c,html,https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi,17903,2026-11-24
+C1ee9580,html,https://www.firebolt.io/blog/postgres-vs-elasticsearch-the-unexpected-winner-in-high-stakes-search-for-instacart,23782,2026-11-24
+C1f691a1,html,https://oneuptime.com/blog/post/2026-03-31-clickhouse-migrate-from-timescaledb/view,9950,2026-11-24
+C2021c08,html,https://timescale.com/learn/olap-workloads-on-postgresql-a-guide,30027,2026-11-24
+C2057ca7,html,https://www.manning.com/preview/just-use-postgres/chapter-1,8800,2026-11-24
+C20be71a,falha: HTTP 403,https://dzone.com/articles/vector-database-lie,0,2026-11-24
+C20feef7,html,https://www.tigerdata.com/learn/how-hopthru-powers-real-time-transit-analytics-from-a-1-tb-table,14772,2026-11-24
+C219a257,html,https://chairnerd.seatgeek.com/transactional-outbox-pattern,20220,2026-11-24
+C21d965f,html,https://thenewstack.io/top-5-vector-database-solutions-for-your-ai-project/,55786,2026-11-24
+C21dc015,html,https://zilliz.com/comparison/pgvector-vs-pinecone,30493,2026-11-24
+C2288ed4,html,https://timescale.com/learn/understanding-database-workloads-variable-bursty-and-uniform-patterns,30027,2026-11-24
+C22ab094,html,https://share.transistor.fm/s/e86cbb49,39896,2026-11-24
+C22f6969,html,https://questdb.com/blog/best-time-series-databases/,37158,2026-11-24
+C230b646,pdf,https://cs.purdue.edu/homes/csjgwang/pubs/CIDR26_PostgreSQLVector.pdf,42053,2026-11-24
+C2341bd8,html,https://www.tigerdata.com/learn/what-is-the-best-database-for-real-time-analytics,30027,2026-11-24
+C252e41c,html,https://sqlservercentral.com/?p=4026889,5386,2026-11-24
+C2659ee6,falha: HTTP 503,http://www.sleberknight.com/blog/sleberkn/entry/polyglot_persistence,0,2026-11-24
+C266cf47,html,https://kmoppel.github.io/2025-11-13-postgres-kafka-and-event-queues,11114,2026-11-24
+C27132ba,falha: sem endereço,,0,2026-11-24
+C27608e7,html,https://blogs.oracle.com/cloud-infrastructure/polyglot-persistence-with-oracle-cloud-infrastructure-data-services,8812,2026-11-24
+C27be873,html,https://segment.com/blog/introducing-centrifuge/,32360,2026-11-24
+C27db79b,html,https://www.tigerdata.com/blog/pgvector-vs-qdrant,32441,2026-11-24
+C27e5d96,html,https://learn.microsoft.com/is-is/dotNET/architecture/cloud-native/relational-vs-nosql-data,31250,2026-11-24
+C281aabb,navegador,https://kubaik.github.io/do-you-need-a-vector-db/,6323,2026-11-24
+C296c9e6,falha: HTTP 404,https://learn.microsoft.com/azure/guide/technology-choices/data-store-overview,0,2026-11-24
+C2a193bb,falha: text/html; charset=utf-8,https://www.notion.so/Blogpost-pgvector-vs-Pinecone-cost-and-performance-5d5cc429818d45358ba2d3a8a06e1ecf?pvs=21,0,2026-11-24
+C2a2d3f2,html,https://langchain-tutorials.github.io/langchain-vector-store-migrate-postgresql-purpose-built,34973,2026-11-24
+C2a75ca1,navegador,https://livebook.manning.com/book/just-use-postgres/appendix-b,2091,2026-11-24
+C2a7b00b,html,https://fueled.com/blog/fulltext-search-postgresql-vs-elasticsearch/,3644,2026-11-24
+C2aa8749,html,https://hamy.xyz/blog/2024-02_hamstack,6902,2026-11-24
+C2b2d267,html,https://www.percona.com/blog/2019/05/24/an-overview-of-sharding-in-postgresql-and-how-it-relates-to-mongodbs/,25551,2026-11-24
+C2b33525,html,https://codeopinion.com/using-your-database-as-a-queue/,6961,2026-11-24
+C2b6ec03,html,https://www.tigerdata.com/learn/postgresql-vs-cassandra-decision-framework-time-series-write-heavy-workloads,30027,2026-11-24
+C2b82575,falha: verificação contra robôs,https://www.couchbase.com/blog/?p=15437,0,2026-11-24
+C2c751cf,html,https://dev.to/synsun/building-rag-with-pgvector-why-i-stopped-paying-for-pinecone-4bmb,10015,2026-11-24
+C2c85018,html,https://timescale.com/learn/grid-modernization-data-platform,30027,2026-11-24
+C2cf503c,pdf,https://postgresconf.org/system/events/document/000/002/398/PGConf_Orlando_2025___ParadeDB.pdf,6176,2026-11-24
+C2cfcdf4,navegador,https://www.modern-datatools.com/compare/pgvector-vs-turbopuffer,12182,2026-11-24
+C2d1ec87,html,https://severalnines.com/?p=12343,6874,2026-11-24
+C2d58248,falha: text/html; charset=utf-8,https://dev.to/teamrudderstack/series/8908,0,2026-11-24
+C2dd995f,html,https://www.tigerdata.com/blog/from-4-databases-to-1-how-plexigrid-replaced-influxdb-got-350x-faster-queries-tiger-data,8986,2026-11-24
+C2ee8087,html,https://www.tigerdata.com/blog/elasticsearchs-hybrid-search-now-in-postgres-bm25-vector-rrf,15738,2026-11-24
+C2f84eb5,html,https://collectiveidea.com/blog/archives/2024/08/22/just-use-postgres/,3282,2026-11-24
+C2fb0697,falha: text/html; charset=utf-8,https://www.prisma.io/blog/series/postgres-features,0,2026-11-24
+C2fea7eb,html,https://github.com/arth2o/postgres_for_everything,8605,2026-11-24
+C301b403,html,https://www.tigerdata.com/learn/building-energy-management-system,30027,2026-11-24
+C3095d74,html,https://www.ibm.com/think/topics/sql-vs-nosql,13323,2026-11-24
+C30f5daf,html,https://www.tigerdata.com/learn/vector-database-options-for-aws,18454,2026-11-24
+C317ba0d,html,https://betterstack.com/community/guides/scaling-ruby/solid-cache/,20477,2026-11-24
+C31bf18f,falha: HTTP 403,https://levelup.gitconnected.com/why-you-probably-dont-need-a-dedicated-vector-database-postgres-pgvector-is-enough-8a046e341dd6,0,2026-11-24
+C322109d,navegador,https://postgresconf.org/conferences/postgresconf_global_2025/program/proposals/elasticsearch-quality-full-text-search-in-postgres,5229,2026-11-24
+C32c2603,html,https://timescale.com/learn/migrating-a-low-code-iot-platform-storing-20m-records-day,19474,2026-11-24
+C33af4cd,html,https://vonng.com/en/pg/pg-eat-db-world/,18885,2026-11-24
+C33b3798,pdf,https://db.cs.cmu.edu/papers/2024/whatgoesaround-sigmodrec2024.pdf,96421,2026-11-24
+C342eab0,html,https://encore.dev/resources/pgvector-vs-pinecone,18109,2026-11-24
+C3435469,html,https://redmonk.com/sogrady/?p=5923,16449,2026-11-24
+C3525252,html,https://mcfunley.com/choose-boring-technology,10371,2026-11-24
+C3582570,html,https://www.tigerdata.com/blog/author/raja,1737,2026-11-24
+C35b318d,falha: text/html;charset=UTF-8,https://vimeo.com/1115459661,0,2026-11-24
+C365f55d,html,https://www.tigerdata.com/learn/structured-vs-semi-structured-vs-unstructured-data-in-postgresql,30027,2026-11-24
+C367d7ab,html,https://www.vincentschmalbach.com/pgvector-vs-a-dedicated-vector-database-when-is-postgresql-enough-for-rag/,9294,2026-11-24
+C3696c6b,html,https://dbos.dev/blog/one-million-workflows,7104,2026-11-24
+C36c7829,html,https://cloudstreet-dev.github.io/Postgres-is-Enough/ch20-the-stack.html,13312,2026-11-24
+C36ef4c8,html,https://answers.databricks.com/integrated-vector-search-transactional-databases,8809,2026-11-24
+C371a3d2,html,https://blog.vonng.com/en/cloud/bonus/,18115,2026-11-24
+C377e38c,html,https://clickhouse.com/ar/resources/engineering/managed-postgres-for-ai-and-real-time-apps,23520,2026-11-24
+C37b40c1,navegador,https://kubaik.github.io/pgvector-beats-vector-dbs-in-most-cases/,6323,2026-11-24
+C37cb56e,html,https://dev.to/software_mvp-factory/replacing-your-message-queue-with-postgresql-listennotify-skip-locked-queues-and-when-kafka-is-khb,5406,2026-11-24
+C37e3b6a,html,https://www.tigerdata.com/learn/edge-database,30027,2026-11-24
+C38068ff,html,https://cs145.stanford.edu/Module6-Data-Systems/db-design-startup.html,3886,2026-11-24
+C3860b25,navegador,https://manticoresearch.com/comparison/vs-postgresql.md,11038,2026-11-24
+C3870510,html,https://blocksandfiles.com/?p=65997,7017,2026-11-24
+C3873d5e,html,https://www.tigerdata.com/learn/fleet-telemetry-database,30027,2026-11-24
+C38b04ef,html,https://www.umh.app/insight/why-we-chose-timescaledb-over-influxdb,6797,2026-11-24
+C38c5f3b,html,https://www.tigerdata.com/blog/how-to-collapse-your-stack-using-postgresql-for-everything/,6857,2026-11-24
+C3932733,html,https://ai.engineer/talks/MDxEXKkxf2Q-supabase-vector-postgres-vector-database,14246,2026-11-24
+C396cd79,html,https://www.tigerdata.com/learn/data-center-power-monitoring,30027,2026-11-24
+C3a5f7c4,pdf,https://files.speakerdeck.com/presentations/3259dbab70c14568bc09fbc58cf4e0bf/2025-09_-_JavaZone-2025_-_Messaging_with_PostgreSQL.pdf,48928,2026-11-24
+C3b1d594,html,https://www.sqlservercentral.com/editorials/one-or-many-databases,5386,2026-11-24
+C3b3b351,html,https://www.morling.dev/blog/kip-932-queues-for-kafka/,28580,2026-11-24
+C3b47e7a,falha: HTTP 403,https://dzone.com/articles/why-everyone-uses-postgres,0,2026-11-24
+C3b7b052,falha: HTTP 429,https://timescale.com/learn/what-is-clickhouse-how-does-it-compare-to-postgresql-and-timescaledb-and-how-does-it-perform-for-time-series-data,0,2026-11-24
+C3bacd90,html,https://dev.to/simplr_sh/forget-the-kitchen-sink-why-postgresql-might-be-all-the-backend-you-need-1hdl,6937,2026-11-24
+C3bf0bdc,falha: HTTP 429,https://www.tigerdata.com/blog/companion-energy-case-study-tiger-data,0,2026-11-24
+C3c72fea,html,https://www.xata.io/blog/postgres-full-text-search-engine,13500,2026-11-24
+C3c7fd68,html,https://www.techtarget.com/it-infrastructure/tip/How-to-maintain-polyglot-persistence-for-microservices,6622,2026-11-24
+C3c8b092,html,https://www.prisma.io/blog/you-dont-need-a-job-queue-postgres-already-has-skip-locked,23654,2026-11-24
+C3cbdbf1,html,https://star-history.com/blog/paradedb,4021,2026-11-24
+C3d5727f,html,https://dev.to/antoniodipinto/full-text-search-in-postgresql-when-you-can-skip-elasticsearch-4ael,13667,2026-11-24
+C3de3c60,html,https://blog.blockost.com/why-we-replaced-elasticsearch-with-postgres-full-text-search,7983,2026-11-24
+C3de7783,html,https://sonar.software/?p=216,5490,2026-11-24
+C3e1a30c,navegador,https://clickhouse.com/blog/reco-postgres-to-clickhouse-cloud.md,10396,2026-11-24
+C3e34384,falha: erro URLError,https://blog.vectorchord.ai/3-billion-vectors-in-postgresql-to-protect-the-earth,0,2026-11-24
+C3e59872,html,https://www.morling.dev/blog/you-dont-need-kafka-just-use-postgres-considered-harmful,15903,2026-11-24
+C3ebc0d9,html,https://www.tigerdata.com/learn/time-series-database-what-it-is-how-it-works-and-when-you-need-one,30027,2026-11-24
+C3f70a30,html,https://www.sqlservercentral.com/editorials/the-general-database-platform,5453,2026-11-24
+C3ff2583,falha: HTTP 403,https://medium.com/@jsciarrino12/outgrowing-postgres-keep-using-postgres-eaf8a24d3241,0,2026-11-24
+C405412a,falha: erro URLError,http://www.microsoftvirtualacademy.com/training-courses/polyglot-persistence-choosing-the-right-azure-storage-mix?CR_CC=200605285,0,2026-11-24
+C406b2d7,html,https://www.timescale.com/learn/postgresql-extensions-pgvector,30027,2026-11-24
+C406ef79,falha: HTTP 404,http://feeds.feedburner.com/~ff/JamesSerra?a=4oPI7iVgiZY:5XyvZsxDd7Y:yIl2AUoC8zA,0,2026-11-24
+C41f1498,html,https://www.tigerdata.com/learn/the-best-time-series-databases-compared,30027,2026-11-24
+C41f9881,html,https://dev.to/mehmetakar/pinecone-vs-pgvector-vs-upstash-vector-db-benchmark-3l73,4556,2026-11-24
+C420d1fc,html,https://rudderstack.com/blog/why-rudderstack-used-postgres-over-apache-kafka-for-streaming-engine,7207,2026-11-24
+C42123db,falha: HTTP 429,https://timescale.com/learn/timescaledb-vs-amazon-timestream-6000x-higher-inserts-175x-faster-queries-220x-cheaper,0,2026-11-24
+C424fab0,html,https://mixpeek.com/comparisons/pinecone-vs-pgvector,5647,2026-11-24
+C428cebc,html,https://www.prisma.io/blog/you-dont-need-redis-postgres-already-has-pub-sub,10262,2026-11-24
+C42bc62b,html,https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2/?utm_source=timescale-influx-benchmark&utm_medium=blog&utm_campaign=july-2020-advocacy&utm_content=timescale-launch-blog,14424,2026-11-24
+C43c194a,html,https://www.plushcap.com/content/confident-ai/blog/confident-ai-why-we-replaced-pinecone-with-pgvector,1811,2026-11-24
+C43c459b,html,https://www.sqlservercentral.com/articles/postgresql-is-now-faster-than-pinecone-75-cheaper-with-new-open-source-extensions,9219,2026-11-24
+C43f5ca8,html,https://dev.to/timescale/postgres-vs-qdrant-why-postgres-wins-for-ai-and-vector-workloads-3d71,5233,2026-11-24
+C441185b,html,https://www.tigerdata.com/compare/influxdb,7207,2026-11-24
+C44492a5,html,https://www.slideshare.net/slideshow/postgres-takes-charge-around-the-world/122423451,26597,2026-11-24
+C44a907e,html,https://vonng.com/en/db/db-for-ai/,11072,2026-11-24
+C44e68b3,html,https://www.paradedb.com/blog/hybrid-search-in-postgresql-the-missing-manual,13980,2026-11-24
+C45ecd0e,html,https://www.tigerdata.com/blog/its-2026-just-use-postgres?mode=reply,9466,2026-11-24
+C461f267,html,https://www.timescale.com/blog/pgvector-is-now-as-fast-as-pinecone-at-75-less-cost,17913,2026-11-24
+C4671ed2,html,https://gist.github.com/nwh/3f64d52e7396d487101636ed637d488e,6955,2026-11-24
+C4691b69,html,https://logsnag.com/blog/deep-dive-into-background-jobs-with-pg-boss-and-typescript?utm_source=devto&utm_medium=post&utm_campaign=postgres-is-all-you-need,19533,2026-11-24
+C478a793,html,https://encore.dev/articles/delayed-jobs-backend,8910,2026-11-24
+C47c6ce7,navegador,https://supabase.com/blog/postgres-full-text-search-vs-the-rest.md,18153,2026-11-24
+C483bb21,html,https://machinelearningmastery.com/pgvector-vs-dedicated-vector-databases-a-production-benchmark/,21145,2026-11-24
+C488c320,falha: text/html,https://novvista.com/duckdb-full-text-search-vs-postgresql-fts-vs-meilisearch-100-million-document-index-build-time-query-latency-memory/,0,2026-11-24
+C4967ece,html,https://www.scalingpostgres.com/episodes/181-connection-scaling-cached-sequences-message-queuing-harmful-subtransactions/,21120,2026-11-24
+C498ba61,html,https://www.actian.com/blog/databases/the-hidden-cost-of-vector-database-pricing-models/,27475,2026-11-24
+C49ace6c,html,https://timescale.com/learn/what-is-the-best-database-for-real-time-analytics,30027,2026-11-24
+C4a567c8,html,https://www.sqlservercentral.com/blogs/what-is-polyglot-persistence,6492,2026-11-24
+C4a6a847,html,https://dev.to/actiandev/whats-changing-in-vector-databases-in-2026-3pbo,36860,2026-11-24
+C4ac2dac,html,https://www.tigerdata.com/learn/moving-past-legacy-systems-data-historian-vs-time-series-database,30027,2026-11-24
+C4af3ce9,html,https://informit.com/articles/article.aspx?p=1930511,5224,2026-11-24
+C4afedcc,navegador,https://kubaik.github.io/vector-dbs-80ms-vs-3ms-for-your-use-case/,6323,2026-11-24
+C4b7538d,html,https://my-weird-prompts.vercel.app/511326,33286,2026-11-24
+C4bb2aac,html,https://www.singlestore.com/blog/singlestore-high-performance-vector-search/,7013,2026-11-24
+C4c403d7,html,https://newsletter.pragmaticengineer.com/i/146284300/relational-databases-here-to-stay-as-good-fits-for-ai,5126,2026-11-24
+C4cb1a11,html,https://www.tigerdata.com/blog/pgvector-vs-pinecone,17924,2026-11-24
+C4cde85e,html,https://www.scalevp.com/blog/postgres-one-database-to-rule-them-all,9096,2026-11-24
+C4da3599,navegador,https://app.daily.dev/posts/the-reason-your-pgvector-benchmark-is-lying-to-you-deuqnlu3d,1877,2026-11-24
+C4db8577,html,https://kensho.com/news/postgres-and-opensearch-mature-data-storage-technologies-and-high-performance-vector-search,13442,2026-11-24
+C4df2a67,html,https://neon.com/blog/vecstore-replacing-pinecone-and-rds-with-neon,7413,2026-11-24
+C4e03406,falha: verificação contra robôs,https://www.naukri.com/code360/library/polyglot-persistence,0,2026-11-24
+C4f0b028,html,https://shopify.engineering/scaling-inventory-reservations?ref=hackernoon.com,14680,2026-11-24
+C4f6be3b,html,https://www.tigerdata.com/learn/how-to-choose-a-database-decision-framework-for-modern-applications,30027,2026-11-24
+C4f7b692,falha: HTTP 429,https://timescale.com/learn/real-time-analytics-in-postgres,0,2026-11-24
+C4fa7fc7,falha: erro URLError,https://blog.vectorchord.ai/vectorchord-store-400k-vectors-for-1-in-postgresql,0,2026-11-24
+C504061f,html,https://openai.com/index/scaling-postgresql/,16546,2026-11-24
+C510f87e,html,https://timescale.com/learn/manufacturing-analytics-database,30027,2026-11-24
+C5186af2,falha: HTTP 429,https://www.timescale.com/blog/making-postgresql-a-better-ai-database,0,2026-11-24
+C51e835f,html,https://www.tigerdata.com/blog/postgres-extensions-cheat-sheet,11920,2026-11-24
+C52322b9,html,https://vector-index-bench.github.io/overview.html,11415,2026-11-24
+C52793ab,html,https://mariadb.com/resources/blog/how-fast-is-mariadb-vector/,7998,2026-11-24
+C529d8db,navegador,https://www.conduktor.io/glossary/kafka-vs-postgres.md,15220,2026-11-24
+C52ab71d,falha: HTTP 429,https://timescale.com/learn/postgresql-timescaledb-1000x-faster-queries-90-data-compression-and-much-more,0,2026-11-24
+C52ee476,html,https://www.couchbase.com/blog/consolidate-your-databases-to-eliminate-data-sprawl/,17507,2026-11-24
+C532d034,html,https://www.tigerdata.com/blog/hybrid-search-postgres-you-probably-should,12966,2026-11-24
+C5349c16,falha: HTTP 429,https://timescale.com/learn/geofencing-driver-behavior-analytics,0,2026-11-24
+C535daa9,html,https://www.martinfowler.com/bliki/PolyglotPersistence.html,6478,2026-11-24
+C5361917,html,https://www.softwareseni.com/when-postgres-is-not-enough-and-the-clickhouse-decision-framework,21309,2026-11-24
+C5365d54,html,https://poojan.technokari.com/blog/scaling-postgres-in-production,18304,2026-11-24
+C5399a4f,html,https://glukhov.org/data-infrastructure/search/postgresql-full-text-search-vs-elasticsearch/,15589,2026-11-24
+C53bc7cf,html,https://www.instaclustr.com/education/vector-database/pgvector-vs-pinecone-8-key-differences-and-how-to-choose/,16686,2026-11-24
+C53be669,html,https://www.firecrawl.dev/blog/best-vector-databases,91160,2026-11-24
+C54a2dff,html,https://timescale.com/learn/columnar-databases-vs-row-oriented-databases-which-to-choose,30027,2026-11-24
+C54a93c0,html,https://www.slideshare.net/slideshow/optimizing-open-source-for-greater-database-savings-control/41267326,29761,2026-11-24
+C54e0524,navegador,https://kubaik.github.io/measure-vector-search-before-buying-a-db/,6323,2026-11-24
+C54ea953,html,https://newsletter.pragmaticengineer.com/p/the-pulse-99?open=false,5126,2026-11-24
+C552ba59,falha: HTTP 403,https://levelup.gitconnected.com/postgresql-is-still-your-best-default-heres-the-exact-moment-you-should-stop-using-it-alone-8c600528a76d,0,2026-11-24
+C55d34d8,html,https://www.tigerdata.com/learn/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance,12355,2026-11-24
+C55fb3c6,html,https://www.craigkerstiens.com/2022/05/18/unfinished-business-with-postgres/,18156,2026-11-24
+C566d4b6,html,https://timescale.com/learn/digital-twin-architecture,30027,2026-11-24
+C56b9ebb,html,https://dev.to/zainbutt/moving-to-solidqueue-from-sidekiq-47a0,5848,2026-11-24
+C57ce74d,falha: HTTP 403,https://www.hpcwire.com/bigdatawire/2024/07/08/dont-believe-the-big-database-hype-stonebraker-warns/,0,2026-11-24
+C58b6b4e,falha: HTTP 404,https://learn.microsoft.com/azure/guide/technology-choices/data-store-considerations,0,2026-11-24
+C58d3df7,html,https://botmonster.com/coding/postgres-message-queue-skip-kafka-listen-notify-skip-locked/,12389,2026-11-24
+C58e77f9,html,https://machinelearningmastery.com/the-complete-guide-to-vector-databases-for-machine-learning/,16166,2026-11-24
+C594bd99,html,https://machinelearningmastery.com/?p=25330,21145,2026-11-24
+C596c935,html,https://supabase.com/blog/pgrouting-postgres-graph-database,12256,2026-11-24
+C5b1a649,html,https://dev.to/mongodb/no-pre-filtering-in-pgvector-means-reduced-ann-recall-1aa1,23649,2026-11-24
+C5bb92ca,html,https://www.kunalganglani.com/blog/postgres-full-text-search-elasticsearch,20752,2026-11-24
+C5c06af2,html,https://dev.to/tigerdata/the-best-time-series-databases-compared-2f64,29471,2026-11-24
+C5c2698d,falha: erro URLError,https://gh.r-mj.com/Olshansk/postgres_for_everything,0,2026-11-24
+C5c33221,html,https://www.tigerdata.com/learn/meter-data-management-ami-database,30027,2026-11-24
+C5c80e7a,html,https://www.aicited.org/technical-journals/technical-journal-vector-database-performance-benchmarks-comprehensive-evaluation-for-production-rag-systems-in-2026,26048,2026-11-24
+C5d179fb,html,https://collectiveidea.com/blog/archives/2024/03/26/job-queues/,5358,2026-11-24
+C5d4e49d,html,https://circleci.com/blog/polyglot-vs-multi-model-databases/,11999,2026-11-24
+C5f280c2,html,https://www.softwareseni.com/pgvector-pgvectorscale-and-the-postgres-vector-search-stack-explained,21441,2026-11-24
+C5fba8e2,html,https://blog.jooq.org/why-your-data-will-outlast-your-sexy-new-technology/,7114,2026-11-24
+C5fc7751,html,https://thenewstack.io/better-relevance-for-ai-apps-with-bm25-algorithm-in-postgresql/,49811,2026-11-24
+C6002245,falha: sem endereço,,0,2026-11-24
+C601ef6d,html,https://questdb.com/blog/comparing-influxdb-timescaledb-questdb-time-series-databases,37158,2026-11-24
+C60a3792,html,https://rudderstack.com/blog/kafka-vs-postgresql-implementing-our-queueing-system-using-postgresql,7204,2026-11-24
+C60c6143,html,https://dev.to/neon-postgres/comparing-text-search-strategies-pgsearch-vs-tsvector-vs-external-engines-54f0,12047,2026-11-24
+C6104949,html,https://blog.jooq.org/using-your-rdbms-for-messaging-is-totally-ok/?amp=1,5644,2026-11-24
+C6134d27,html,https://dev.to/shayy/my-backend-stack-is-just-typescript-postgres-heres-why-thats-enough-1pni,17028,2026-11-24
+C61bd2d1,pdf,https://cdn.prod.website-files.com/6659da8aecd70e0898c0d7ed/672fb52dc29ab4cdf8a59525_The-State-of-Streaming-Data_Report-by-Redpanda.pdf,30012,2026-11-24
+C61ca926,html,https://www.singlestore.com/blog/the-hidden-cost-of-scaling-postgres/,11864,2026-11-24
+C62fce03,falha: HTTP 502,https://www.sqlservercentral.com/articles/nosqlonsql,0,2026-11-24
+C6332dbc,html,https://devblogs.microsoft.com/azure-sql/the-polyglot-tax/,14447,2026-11-24
+C633497e,navegador,https://redmonk.com/sogrady/wp-json/wp/v2/posts/6072,10482,2026-11-24
+C6351795,html,https://dev.to/datalabtechtv/postgresql-maximalism-1mdd,31008,2026-11-24
+C6352474,html,https://www.slideshare.net/slideshow/on-rabbits-and-elephants/11995051,23863,2026-11-24
+C636d9f7,html,https://share.transistor.fm/s/f36947be,42800,2026-11-24
+C63b977d,html,https://resources.rework.com/tools/ai-data-infra/best-vector-databases-2026,32106,2026-11-24
+C63d3b92,html,https://learn.microsoft.com/en-us/previous-versions/msp-n-p/dn271399(v=pandp.10),7006,2026-11-24
+C63e1dfd,html,https://www.tigerdata.com/learn/cassandra-vs-timescaledb,22699,2026-11-24
+C6413aab,html,https://www.paradedb.com/blog/introducing-search,5520,2026-11-24
+C647168f,html,https://techcommunity.microsoft.com/blog/adforpostgresql/potential-consequences-of-using-postgres-as-a-job-queue/4514332,12010,2026-11-24
+C648c0fd,html,https://supabase.com/blog/pgvector-vs-pinecone,8551,2026-11-24
+C662884b,html,https://www.tigerdata.com/learn/5-influxdb-alternatives-for-your-time-series-data,30027,2026-11-24
+C6658e33,html,https://www.tinybird.co/blog/outgrowinghandling-growing-data-volumes,29777,2026-11-24
+C66bbff8,falha: HTTP 404,http://www.dataversity.net/webinar-polyglot-persistence/,0,2026-11-24
+C67539d5,falha: HTTP 429,https://www.tigerdata.com/learn/complete-guide-migrating-from-mongodb-to-tiger-data-step-by-step,0,2026-11-24
+C6756b28,html,https://dev.to/james12345000/full-text-search-at-scale-our-indexing-choice-33ai,1862,2026-11-24
+C67a174c,html,https://www.sqlservercentral.com/?p=4427629,9219,2026-11-24
+C683652a,html,https://www.singlestore.com/blog/why-your-vector-database-should-still-not-be-a-vector-database/,7181,2026-11-24
+C68498c8,html,https://codeopinion.com/just-use-postgres-as-a-queue/,10168,2026-11-24
+C68f620f,html,https://msdn.microsoft.com/en-us/library/dn271399.aspx,7006,2026-11-24
+C6942818,html,https://gist.github.com/stanislavkozlovski/a8a38f9557486086bae2f3b81a1ad835,91977,2026-11-24
+C69f1c7d,html,https://www.tigerdata.com/learn/timescaledb-vs-influxdb-for-time-series-data-timescale-influx-sql-nosql-36489299877,44291,2026-11-24
+C6a8634b,html,https://dev.to/shahidkhans/stop-running-5-databases-postgresql-does-it-all-in-2026-1a2e,16106,2026-11-24
+C6addfae,html,http://www.luiztools.com.br/post/persistencia-poliglota-indo-alem-do-sql/,21738,2026-11-24
+C6b72ec9,html,https://thenewstack.io/ai-workloads-data-gravity/,52619,2026-11-24
+C6b9703a,falha: HTTP 404,https://dev.to/johalputt/opinion-why-you-should-use-postgresql-17-with-pgvector-instead-of-dedicated-vector-databases-for-3l8,0,2026-11-24
+C6b99741,html,https://timescale.com/learn/physical-ai-telemetry-database,30027,2026-11-24
+C6bd9f26,html,https://www.tigerdata.com/learn/dcgm-exporter-database,30027,2026-11-24
+C6c206d2,html,http://mikehadlow.blogspot.ch/2012/04/database-as-queue-anti-pattern.html,33494,2026-11-24
+C6c6e16b,html,https://www.tigerdata.com/learn/aws-time-series-database-understanding-your-options,30027,2026-11-24
+C6c7ba9f,html,https://dagster.io/blog/skip-kafka-use-postgres-message-queue,14013,2026-11-24
+C6caf52a,html,https://supabase.com/kb/guides/best-vector-database-providers,2828,2026-11-24
+C6d1557c,falha: text/html; charset=utf-8,https://postgres.fm/episodes/real-time-analytics,0,2026-11-24
+C6d21797,falha: sem endereço,,0,2026-11-24
+C6da0c5e,html,https://sonar.software/blog/scaling-timeseries-data,15066,2026-11-24
+C6dc9380,html,https://simonwillison.net/b/8826,1682,2026-11-24
+C6ee1d3f,html,https://dbos.dev/durable-execution,21117,2026-11-24
+C6f15aa1,falha: text/html; charset=utf-8,https://engineered.at/articles/the-case-against-pgvector,0,2026-11-24
+C6f5b806,html,https://www.timescale.com/blog/time-series-database-an-explainer/?utm_source=devto&utm_medium=referral&utm_campaign=dev-2025&utm_content=time-series-database-an-explainer/,30027,2026-11-24
+C6f6df17,html,https://timescale.com/learn/how-ndustrial-is-providing-fast-real-time-queries-and-safely-storing-client-data-with-97-compression,22801,2026-11-24
+C6f89111,html,https://timescale.com/learn/robot-fleet-telemetry,30027,2026-11-24
+C701bfc5,falha: HTTP 403,https://tech.instacart.com/optimizing-search-relevance-at-instacart-using-hybrid-retrieval-88cb579b959c,0,2026-11-24
+C70338d0,html,https://www.prequel.co/blog/sql-maxis-why-we-ditched-rabbitmq-and-replaced-it-with-a-postgres-queue,7508,2026-11-24
+C7058aac,html,https://timescale.com/learn/best-practices-for-scaling-postgresql,30027,2026-11-24
+C70603b4,html,https://aiven.io/blog/apache-kafkas-80-percent-problem,14929,2026-11-24
+C70aa339,falha: HTTP 404,https://vonng.com/en/pg/pg-for-everything/,0,2026-11-24
+C70ec55a,falha: HTTP 403,https://dl.acm.org/citation.cfm?id=128770,0,2026-11-24
+C70fc2a8,html,https://timescale.com/learn/postgresql-vs-cassandra-decision-framework-time-series-write-heavy-workloads,30027,2026-11-24
+C7142850,falha: HTTP 500,http://www.sarahmei.com/blog/2013/11/11/why-you-should-never-use-mongodb/,0,2026-11-24
+C714c11a,html,https://dev.to/shayy/postgres-is-too-good-and-why-thats-actually-a-problem-4imc,16901,2026-11-24
+C7162f62,html,https://bullmq.io/articles/benchmarks/bullmq-elixir-vs-oban/,15479,2026-11-24
+C717a529,html,https://www.tigerdata.com/learn/water-utilities-database-how-to-store-query-scada-ami-quality-data-at-scale,30027,2026-11-24
+C72a38d8,html,https://dev.to/software_mvp-factory/replacing-your-message-queue-with-postgresql-10dn,6821,2026-11-24
+C72b5bc0,html,https://timescale.com/learn/how-to-choose-a-database-decision-framework-for-modern-applications,30027,2026-11-24
+C73301be,pdf,https://arxiv.org/pdf/2502.10659,42205,2026-11-24
+C733a610,falha: HTTP 403,https://medium.com/@dikhyantkrishnadalai/optimizing-vector-search-at-scale-lessons-from-pgvector-supabase-performance-tuning-ce4ada4ba2ed,0,2026-11-24
+C7368f0b,html,https://www.techtarget.com/news/NoSQL-database-comparison-to-help-you-choose-the-right-store/845048/,5105,2026-11-24
+C737e146,html,https://www.rudderstack.com/blog/scaling-postgres-queue/,25389,2026-11-24
+C7414aa3,navegador,https://kubaik.github.io/when-vector-dbs-are-overkill/,6323,2026-11-24
+C75024a0,falha: text/markdown; charset=utf-8,https://www.kunalganglani.com/blog/pgvector-vs-pinecone.md,0,2026-11-24
+C750518b,html,https://dbos.dev/blog/benchmarking-workflow-execution-scalability-on-postgres,7734,2026-11-24
+C750fbc6,falha: sem endereço,,0,2026-11-24
+C7551345,html,https://www.paradedb.com/learn/postgresql/pgvector-limitations,6604,2026-11-24
+C75e61af,html,https://thenewstack.io/vector-databases-where-geometry-meets-machine-learning/,51433,2026-11-24
+C75fec1b,html,https://www.slideshare.net/slideshow/migrating-to-postgresql-203104093/203104093,19012,2026-11-24
+C7680d88,html,https://zilliz.com/pt/comparison/pgvector-vs-turbopuffer,32176,2026-11-24
+C76fa373,html,https://learn.microsoft.com/is-is/dotNET/architecture/cloud-native/distributed-data,14913,2026-11-24
+C779e888,html,https://www.infoq.com/news/2026/02/openai-runs-chatgpt-postgres,5750,2026-11-24
+C77af388,html,https://www.theregister.com/a/5259716,15551,2026-11-24
+C77c9a1c,html,https://timescale.com/learn/how-to-choose-an-iot-database,30027,2026-11-24
+C77cf0b0,html,https://timescale.com/go/time-series/performance,2327,2026-11-24
+C77d9c3a,html,https://dev.to/simplr_sh/vector-databases-vs-postgresql-with-pgvector-for-rag-setups-1lg2,7990,2026-11-24
+C7846812,html,https://www.cockroachlabs.com/blog/agentic-applications-deterministic-foundations/,8365,2026-11-24
+C7847048,html,https://www.paradedb.com/customers/superscan,4284,2026-11-24
+C786d0c5,html,https://influxdata.com/comparison/questdb-vs-timescaledb,11226,2026-11-24
+C796a84c,html,https://timescale.com/learn/rag-is-more-than-just-vector-search,44332,2026-11-24
+C7a14553,html,https://timescale.com/learn/how-to-choose-a-vector-database,17094,2026-11-24
+C7a952bf,html,https://www.techtarget.com/searchapparchitecture/tip/The-basics-of-polyglot-persistence-for-microservices-data,6622,2026-11-24
+C7ad6ed2,html,https://www.slideshare.net/slideshow/advanced-queuinginternals/43435870,51570,2026-11-24
+C7af387c,html,https://dev.to/michael_sun_18a5c4c96768d/postgres-skip-locked-at-5k-messagessecond-vs-rabbitmq-our-production-benchmark-numbers-36h,3550,2026-11-24
+C7b1f317,html,https://www.tigerdata.com/learn/prometheus-long-term-storage,30027,2026-11-24
+C7bbda53,html,https://bullmq.io/news/260927/bullmq-v6-postgresql/,14042,2026-11-24
+C7bc8099,navegador,https://digitalocean.com/community/tutorials/weaviate-opensearch-pgvector,20986,2026-11-24
+C7c19a26,navegador,https://zilliz.com/blog/pgvector-vs-vearch-a-comprehensive-vector-database-comparison.md,13440,2026-11-24
+C7c43c9d,html,https://learn.microsoft.com/azure/architecture/antipatterns/monolithic-persistence,8602,2026-11-24
+C7d7d320,html,https://0tieno.github.io/Blog/full-text-search-and-elasticsearch-for-backend-engineers/,10415,2026-11-24
+C7d938d1,html,https://dev.to/kapil/vector-db-cost-at-scale-when-pgvector-beats-dedicated-stores-24fm,4366,2026-11-24
+C7d952bd,html,https://www.allthingsdistributed.com/2017/10/a-decade-of-dynamo.html,9036,2026-11-24
+C7dbe205,html,https://tdengine.com/characteristics-of-time-series-data/,5007,2026-11-24
+C7dbf3d2,html,https://timescale.com/learn/mes-data-architecture,30027,2026-11-24
+C7e6fdeb,html,https://www.slideshare.net/slideshow/aq-paper-jan-21-2013-33734852/33734852,34520,2026-11-24
+C7eae003,html,https://blog.metabrainz.org/2020/07/22/listenbrainz-moves-to-timescaledb/?replytocom=3627,3867,2026-11-24
+C7eafaa6,html,https://www.slideshare.net/slideshow/queuing-sql-server/27662272,21308,2026-11-24
+C7eb1976,html,https://livebook.manning.com/book/just-use-postgres/chapter-11,1684,2026-11-24
+C7f18fe9,html,https://clickhouse.com/resources/engineering/scale-vector-search-postgres,35205,2026-11-24
+C7f5a78a,html,https://go.particular.net/codeopinion/4-2026/used-queue-before,2663,2026-11-24
+C8032b7e,html,https://zporigin.leaddev.com/?p=16420,11469,2026-11-24
+C806a1b4,html,https://www.tinybird.co/blog/clickhouse-vs-postgresql-with-extensions,50662,2026-11-24
+C812c11a,html,https://cloudstreet-dev.github.io/Postgres-is-Enough/ch07-job-queue.html,12690,2026-11-24
+C813479e,html,https://www.cockroachlabs.com/guides/architects-playbook-ai-ready-systems/?guide_type=default,2166,2026-11-24
+C821cb26,navegador,https://youtu.be/NH1u0tNjObw,8795,2026-11-24
+C824c028,html,https://www.amazingcto.com/postgres-for-everything/,10126,2026-11-24
+C828f917,html,https://www.dremio.com/?p=15553,4100,2026-11-24
+C8297d7d,html,https://thenewstack.io/why-developers-need-vector-search/,45953,2026-11-24
+C82c944b,html,https://mccue.dev/pages/8-16-24-just-use-postgres,9392,2026-11-24
+C82d893b,html,https://timescale.com/learn/migrate-from-aws-timestream-to-postgresql,30027,2026-11-24
+C8302063,html,https://blog.metabrainz.org/?p=8142,3851,2026-11-24
+C833cdf1,html,https://www.timescale.com/blog/postgres-for-everything/,23818,2026-11-24
+C839dcc8,html,https://www.tigerdata.com/learn/data-center-telemetry-database,30027,2026-11-24
+C84ab6f8,html,https://www.tigerdata.com/blog/how-we-scaled-postgresql-to-350-tb-with-10b-new-records-day/,24225,2026-11-24
+C84cc01b,falha: HTTP 403,https://medium.com/devlink-tips/postgres-for-everything-not-really-and-here-are-some-of-the-problems-4fbe7ec97e75,0,2026-11-24
+C8527f6f,html,https://www.timescale.com/blog/why-postgres-wins-for-ai-and-vector-workloads,6217,2026-11-24
+C852b6db,falha: text/html; charset=utf-8,https://experience.percona.com/postgresql/postgresql-complexity-and-your-business/is-postgresql-becoming-more-work-than-you-bargained-for,0,2026-11-24
+C855563f,html,https://encore.dev/articles/pgvector-vs-qdrant,16874,2026-11-24
+C856785c,html,https://blog.vonng.com/en/pg/pg-eat-db-world/,18885,2026-11-24
+C860a195,html,https://dev.to/dev_tips/you-dont-need-20-tools-just-use-postgres-seriously-4be7,12604,2026-11-24
+C862d7e3,html,https://www.influxdata.com/comparison/influxdb-vs-timescaledb/,17598,2026-11-24
+C864b3cf,html,https://motherduck.com/blog/big-data-is-dead/,20838,2026-11-24
+C8674e67,falha: HTTP 403,https://levelup.gitconnected.com/postgres-vs-redis-as-a-job-queue-postgres-enqueued-2-5x-faster-redis-drained-2x-faster-ebef92f98aba,0,2026-11-24
+C867ef82,html,https://questdb.com/blog/optimizing-optimizer-time-series-benchmark-suite/,9088,2026-11-24
+C86cf752,html,https://zencastr.com/z/omqYKziK,76024,2026-11-24
+C86e9120,html,https://brandur.org/fragments/single-dependency-stacks,1750,2026-11-24
+C8742265,html,https://www.tigerdata.com/learn/smart-grid-data-platform,30027,2026-11-24
+C8773878,html,https://encore.dev/articles/pgvector-vs-pinecone,18109,2026-11-24
+C884ecf1,html,https://www.manning.com/preview/just-use-postgres/chapter-11,10767,2026-11-24
+C886c242,html,https://timescale.com/learn/how-to-store-time-series-data-mongodb-vs-timescaledb-postgresql-a73939734016,32331,2026-11-24
+C8886852,html,https://www.pinecone.io/blog/pinecone-vs-pgvector/,22879,2026-11-24
+C88971d8,navegador,https://youtu.be/ACVevIlWEfM,7458,2026-11-24
+C88d0a49,navegador,https://www.stacksync.com/blog/beyond-listen-notify-postgres-request-reply-real-time-sync.md,19763,2026-11-24
+C88d68f7,html,https://dingjiu1989-hue.github.io/en/tech/full-text-search-comparison,6071,2026-11-24
+C88ff606,html,https://postgres.fm/episodes/when-not-to-use-postgres/transcript,40766,2026-11-24
+C8908c52,html,https://www.tigerdata.com/learn/manufacturing-analytics-database,30027,2026-11-24
+C89139aa,html,https://dev.to/tigerdata/postgresql-vs-qdrant-for-vector-search-50m-embedding-benchmark-3hhe,1896,2026-11-24
+C898ec08,html,https://www.timescale.com/blog/how-we-made-postgresql-as-fast-as-pinecone-for-vector-data,14580,2026-11-24
+C8a14be7,falha: HTTP 404,https://postgresweekly.com/link/94423/web,0,2026-11-24
+C8a4a648,html,https://plushcap.com/analysis/timescale/how-to-collapse-your-stack-using-postgresql-for-everything,1519,2026-11-24
+C8a56850,navegador,https://tembo.io/blog/paradedb-search,11030,2026-11-24
+C8a9617a,html,https://www.red-gate.com/simple-talk/featured/why-postgresql-shouldnt-be-your-apps-answer-to-everything/,9607,2026-11-24
+C8b063dc,html,https://timescale.com/learn/vector-database-options-for-aws,18454,2026-11-24
+C8b7ab52,html,https://cloudstreet-dev.github.io/Postgres-is-Enough/ch18-operability.html,11368,2026-11-24
+C8b94dc4,html,https://hh.stenmans.org/blog/posts/2025/rabbitmq/,6024,2026-11-24
+C8c371a2,html,https://themachineroom.dev/v/openai-postgres-800m/,14509,2026-11-24
+C8c44e2a,html,https://oneuptime.com/blog/post/2026-01-21-clickhouse-vs-timescaledb/view,11510,2026-11-24
+C8c8e866,falha: verificação contra robôs,https://www.naukri.com/code360/library/elasticsearch-vs-postgresql,0,2026-11-24
+C8cf48aa,falha: HTTP 404,https://www.tinybird.co/blog/md/outgrowing-postgres-how-to-evaluate-the-right-olap-solution-for-analytics,0,2026-11-24
+C8d90ce4,html,https://www.openxcell.com/blog/pgvector-vs-pinecone,12677,2026-11-24
+C8da1d85,html,https://dev.to/michael_sun_18a5c4c96768d/duckdb-full-text-search-vs-postgresql-fts-vs-meilisearch-100-million-document-index-build-time-bcj,3246,2026-11-24
+C8dbe0c6,html,https://postgres.fm/episodes/pg_duckdb,1546,2026-11-24
+C8e47ae5,html,https://blog.jooq.org/using-oracle-aq-in-java-wont-get-any-easier-than-this/,6132,2026-11-24
+C8e6c55a,html,https://www.tinybird.co/blog/real-time-logs-analytics-architectures,35363,2026-11-24
+C8e7c0f0,html,https://www.glukhov.org/data-infrastructure/,6306,2026-11-24
+C8ee363e,html,https://www.blocksandfiles.com/architecture/2024/09/06/academics-break-down-the-evolution-of-database-architectures/1598670,6919,2026-11-24
+C8f083c6,html,https://www.prisma.io/blog/you-dont-need-a-vector-database-postgres-already-has-pgvector,19234,2026-11-24
+C8fd356a,html,https://www.influxdata.com/comparison/influxdb-vs-postgres,17141,2026-11-24
+C9064ee9,html,https://www.tigerdata.com/learn/olap-workloads-on-postgresql-a-guide,30027,2026-11-24
+C90a538a,html,https://www.singlestore.com/blog/why-your-vector-database-should-not-be-a-vector-database/,17548,2026-11-24
+C90ed5c7,html,https://timescale.com/learn/how-to-choose-an-olap-database,30027,2026-11-24
+C90f0e97,html,https://www.tigerdata.com/blog/agent-memory-search-problem-not-storage-problem,38021,2026-11-24
+C90f727f,falha: erro URLError,https://www.compose.com/articles/faster-performance-with-unlogged-tables-in-postgresql/,0,2026-11-24
+C9118f38,html,https://clickhouse.com/ar/videos/202602-melbourne-meetup-openelectricity,1649,2026-11-24
+C9196023,falha: HTTP 403,https://hub.packtpub.com/polyglot-persistence-what-is-it-and-why-does-it-matter,0,2026-11-24
+C92b7132,html,https://www.enterprisedb.com/blog/part-2-postgresqls-incredible-trip-top-developers,7619,2026-11-24
+C92d2b13,html,https://dev.to/rudderstack/kafka-vs-postgresql-how-we-implemented-our-queuing-system-using-postgresql-5945,6999,2026-11-24
+C9343ad9,html,https://blog.timescale.com/blog/timescaledb-vs-influxdb-for-time-series-data-timescale-influx-sql-nosql-36489299877/,44291,2026-11-24
+C934a1e4,html,https://www.tigerdata.com/blog/how-we-made-postgresql-as-fast-as-pinecone-for-vector-data,14580,2026-11-24
+C936e476,html,https://podcasts.fame.so/e/l8qw9wj8-postgres-vs-elasticsearch-the-unexpected-winner-in-high-stakes-search-for-instacart-with-ankit-mittal,6491,2026-11-24
+C93acfeb,html,https://docs.datahub.com/docs/pgqueue-design,50831,2026-11-24
+C93f13a1,navegador,https://kubaik.github.io/ditch-pinecone-keep-pgvector/,6323,2026-11-24
+C94209a3,html,https://timescale.com/learn/how-hopthru-powers-real-time-transit-analytics-from-a-1-tb-table,14772,2026-11-24
+C94df38c,html,https://www.theregister.com/2021/07/26/one_size_does_not_fit_all/,15910,2026-11-24
+C94f82d8,falha: HTTP 403,https://levelup.gitconnected.com/postgres-as-a-queue-you-probably-dont-need-rabbitmq-yet-7c2812f32bdf,0,2026-11-24
+C950389a,html,https://timescale.com/learn/vector-databases-are-the-wrong-abstraction,20012,2026-11-24
+C957fe67,html,https://www.tigerdata.com/learn/real-time-analytics-in-postgres,30027,2026-11-24
+C95ab00c,html,https://www.techtarget.com/news/Different-types-of-database-management-systems-explained/842359/,19501,2026-11-24
+C95b928e,html,https://neon.com/blog/postgres-full-text-search-vs-elasticsearch,14288,2026-11-24
+C95f6561,falha: text/html; charset=utf-8,https://topicpartition.io/blog/everyone-is-talking-their-book,0,2026-11-24
+C960dca8,html,https://www.tigerdata.com/blog/pgvector-is-now-as-fast-as-pinecone-at-75-less-cost,17913,2026-11-24
+C9626252,falha: HTTP 404,http://www.networkworld.com/article/2226514/tech-debates/what-s-better-for-your-big-data-application--sql-or-nosql-.html,0,2026-11-24
+C9677565,html,https://dev.to/skeptrune/pgvectors-missing-features-5h5h,6633,2026-11-24
+C9677e0a,html,https://thenewstack.io/?p=20124433,48374,2026-11-24
+C96be547,html,https://www.tigerdata.com/learn/predictive-maintenance-database,30027,2026-11-24
+C973fb76,html,https://thenewstack.io/make-pgvector-faster-than-pinecone-and-75-cheaper-with-this-new-open-source-extension/?p=22749657,50152,2026-11-24
+C9746c08,falha: HTTP 404,https://www.centron.de/en/tutorial/weaviate-vs-opensearch-vs-pgvector-search-comparison/,0,2026-11-24
+C9808ac6,html,https://xata.io/blog/is-postgres-really-enough-in-2026,11415,2026-11-24
+C983a6f1,html,https://blog.2minutestreaming.com/p/just-use-postgres,6137,2026-11-24
+C9870d38,html,https://dev.to/gwenshap/debunking-6-common-pgvector-myths-knh,12534,2026-11-24
+C98e1d81,pdf,https://www.cidrdb.org/cidr2023/papers/p66-wolde.pdf,38253,2026-11-24
+C9931ea8,falha: HTTP 404,https://blog.openshift.com/spring-polyglot-persistence-part-1/,0,2026-11-24
+C9a79e08,html,https://dev.to/gabrielanhaia/the-transactional-outbox-in-go-reliable-events-without-a-message-broker-2hfh,11748,2026-11-24
+C9a8bf60,html,https://www.computerweekly.com/blog/Open-Source-Insider/Can-one-multi-model-database-rule-them-all,2895,2026-11-24
+C9abc2da,pdf,https://cse.buffalo.edu/~zzhao35/teaching/cse707_fall21/fits_all.pdf,52377,2026-11-24
+C9b15b8b,html,https://www.tigerdata.com/learn/ev-charging-station-data-management,30027,2026-11-24
+C9b889dc,html,https://aiven.io/blog/pgvector-isnt-your-vector-databasing-cure-all,11704,2026-11-24
+C9b9fe5d,html,https://dev.to/maximcoding/messaging-notification-tools-comparison-42j5,13692,2026-11-24
+C9bea866,navegador,https://api.pgxn.org/src/pg_search/pg_search-0.23.2/docs/documentation/migration/elasticsearch-feature-comparison.mdx,22667,2026-11-24
+C9c11fcc,falha: erro InvalidURL,https://www.postgresql.eu/events/pgconfeu2023/sessions/session/4891/slides/422/PGConfEU 2023 - MQ on PG.pdf,0,2026-11-24
+C9ce28d6,falha: HTTP 403,https://medium.com/%40roma.gordeev/simplifying-your-tech-stack-with-postgresql-19030dc84f2c,0,2026-11-24
+C9ce682f,html,https://www.tigerdata.com/learn/how-we-made-postgresql-as-fast-as-pinecone-for-vector-data,14580,2026-11-24
+C9d28005,html,https://searchapparchitecture.techtarget.com/tip/The-basics-of-polyglot-persistence-for-microservices-data,6622,2026-11-24
+C9d532e6,html,https://research.isg-one.com/viewpoints/data/accelerating-business-transformation-with-cloud-native-databases,13441,2026-11-24
+C9d74ca3,html,https://timescale.com/learn/time-series-database-vs-relational-database,30027,2026-11-24
+C9f19e19,html,https://clickhouse.com/ar/resources/engineering/scale-vector-search-postgres,35207,2026-11-24
+C9f99d41,html,https://medium.com/@davegullo/why-we-switched-from-mongo-to-postgres-d08c088ccd4e,4383,2026-11-24
+Ca05cbb4,html,https://timescale.com/learn/reasons-to-choose-timescale-as-your-influxdb-alternative,30027,2026-11-24
+Ca073ac6,html,https://www.techtarget.com/news/How-to-choose-the-right-database-to-fit-your-data-models/844762/,6767,2026-11-24
+Ca08476b,html,https://timescale.com/learn/building-management-system-database,30027,2026-11-24
+Ca13d378,navegador,https://oneuptime.com/blog/post/2026-03-31-mongodb-compare-time-series-influxdb-timescaledb/markdown,4083,2026-11-24
+Ca15f326,html,https://www.tigerdata.com/learn/timescaledb-vs-amazon-timestream-6000x-higher-inserts-175x-faster-queries-220x-cheaper,47523,2026-11-24
+Ca16c4e8,html,https://www.timescale.com/blog/how-different-databases-handle-high-cardinality-data,12680,2026-11-24
+Ca196027,pdf,https://orix.ost.ch/bitstreams/a7a62e90-5515-4c46-ab95-3ff53ad9f417/download,4362,2026-11-24
+Ca1e7850,html,https://tosbourn.com/replacing-sidekiq-with-goodjob/,5538,2026-11-24
+Ca21c94d,navegador,https://av.tib.eu/media/70263,27486,2026-11-24
+Ca2b0e93,navegador,https://zackproser.com/blog/vector-databases-compared,2357,2026-11-24
+Ca31d6ad,html,https://www.plushcap.com/content/dagster/blog/dagster-skip-kafka-use-postgres-message-queue,1764,2026-11-24
+Ca360ba9,falha: text/html; charset=utf-8,https://sacra.com/chat/h/85fc5d72-13c0-40b2-9aa8-a3ced6bfe664/,0,2026-11-24
+Ca362d96,falha: HTTP 403,https://unpaywall.org/10.1145%2F3555776.3577645,0,2026-11-24
+Ca374aa9,html,https://bigdataboutique.com/blog/pgvector-in-production,13594,2026-11-24
+Ca3a140e,html,http://mikehadlow.blogspot.com/2012/04/database-as-queue-anti-pattern.html,33494,2026-11-24
+Ca47068e,html,https://www.tigerdata.com/learn/iiot-database-requirements,30027,2026-11-24
+Ca4b3ee2,pdf,https://arxiv.org/pdf/2208.13982,33223,2026-11-24
+Ca4ec71d,falha: HTTP 404,https://gitlab.com/gitlab-org/gitlab/-/issues/508078,0,2026-11-24
+Ca5114f1,html,http://www.slideshare.net/PolymathicCoder/the-rise-of-nosql-and-polyglot-persistence,28250,2026-11-24
+Ca5b9ddf,html,https://thenewstack.io/reinventing-postgresql-for-the-next-generation-of-apps/,51218,2026-11-24
+Ca60d947,navegador,https://kubaik.github.io/vector-search-in-postgres-vs-specialized-dbs/,6323,2026-11-24
+Ca6ddb06,html,https://timescale.com/blog/pgvector-vs-pinecone,17924,2026-11-24
+Ca6eb547,html,https://www.alibabacloud.com/blog/597757,8202,2026-11-24
+Ca6f5a4b,html,https://www.tigerdata.com/learn/digital-twin-architecture,30027,2026-11-24
+Ca70ad93,html,https://timescale.com/learn/cassandra-vs-timescaledb,22699,2026-11-24
+Ca711303,html,https://encore.dev/articles/best-vector-databases,22365,2026-11-24
+Ca721a0e,html,https://thenewstack.io/dont-build-your-future-on-specialized-vector-databases/,52441,2026-11-24
+Ca72bf2d,falha: HTTP 403,https://devops.com/when-the-message-broker-becomes-the-bottleneck-scaling-push-and-sms-with-mongodb-polling/,0,2026-11-24
+Ca741cba,falha: HTTP 403,https://medium.com/@oscarfpires/postgresql-as-a-message-broker-pgqueue-1eda6ca7c954,0,2026-11-24
+Ca77bcf2,html,https://www.sqlservercentral.com/editorials/the-nosql-rise-and-fall,5173,2026-11-24
+Ca791184,html,https://talkingpostgres.com/episodes/how-i-went-from-oracle-to-postgres-with-a-big-nosql-detour-with-gwen-shapira/transcript,56979,2026-11-24
+Ca7ba8eb,html,https://www.softwareseni.com/why-postgres-is-becoming-the-default-ai-database-in-2026,18948,2026-11-24
+Ca7be230,html,https://www.solarwinds.com/blog/distributed-and-diverse-the-new-reality-of-modern-data-persistence,10195,2026-11-24
+Ca7d41b7,html,https://dev.to/philip_mcclarence_2ef9475/for-transactional-job-queues-just-use-postgres-k10,5949,2026-11-24
+Ca8471d0,html,https://www.tigerdata.com/blog/why-postgres-wins-for-ai-and-vector-workloads,6217,2026-11-24
+Ca8864ae,html,https://www.tigerdata.com/learn/storing-iot-data-8-reasons-why-you-should-use-postgresql,15962,2026-11-24
+Ca89726b,html,https://dev.to/shayy/postgres-is-all-you-need-3pgb,8535,2026-11-24
+Ca898c97,html,https://dev.to/e_b680bbca20c348/what-working-with-vector-databases-taught-me-about-semantic-search-architectures-26mn,5157,2026-11-24
+Ca8da2e7,html,https://datalabtechtv.com/posts/postgresql-maximalism/,30390,2026-11-24
+Ca8eb6a4,html,https://www.tigerdata.com/learn/which-database-for-a-digital-twin,30027,2026-11-24
+Ca9a79ce,html,https://dev.to/rahul_patwa_f99f19cd1519b/no-redis-no-kafka-i-built-a-real-time-auction-system-with-just-postgresql-4kk4,21787,2026-11-24
+Ca9d7e78,falha: HTTP 403,https://dzone.com/articles/heres-why-polyglot-persistence-is-the-silent-kille,0,2026-11-24
+Caa3a780,html,https://www.slideshare.net/slideshow/making-postgresgreatagaincolettebiervlietschranz/77082999,14858,2026-11-24
+Caa87e60,falha: HTTP 403,https://medium.com/timescale/case-study-dnsfilter-replaces-influxdb-with-timescaledb-for-performance-ease-of-use-54b5381affe3,0,2026-11-24
+Caa9b9d7,html,https://www.slideshare.net/slideshow/postgresql-as-a-strategic-tool/238623392,28089,2026-11-24
+Caad4c47,html,https://hashnode.com/tag/typesense,3418,2026-11-24
+Cab4a11b,html,https://rafftechnologies.com/learn/guides/one-database-vs-multiple-databases-for-saas,21211,2026-11-24
+Cac36870,html,https://www.timescale.com/case-studies/united-manufacturing,2192,2026-11-24
+Cac51886,html,https://www.tigerdata.com/blog/postgres-optimization-treadmill,36497,2026-11-24
+Caded7ab,html,https://blog.timescale.com/blog/sql-vs-flux-influxdb-query-language-time-series-database-290977a01a8a/,17967,2026-11-24
+Cae011a1,html,https://www.progress.com/amp/polyglot-persistence-done-right/dWU5d09jQTFGZndVVnJod2xERzk5TENYb204PQ2,15452,2026-11-24
+Cae02ded,html,https://questdb.com/blog/lies-damn-lies-and-database-benchmarks/,20703,2026-11-24
+Cae4ebfd,html,https://timescale.com/learn/guide-to-postgres-data-management,25761,2026-11-24
+Caeaaa59,navegador,https://render.com/articles/simplify-ai-stack-managed-postgresql-pgvector.md,20223,2026-11-24
+Caebd70d,html,https://myscale.com/blog/pgvector-vs-pinecone-cost-performance-comparison,5924,2026-11-24
+Caebef41,falha: HTTP 404,https://davidahmann.github.io/fabra/blog/pgvector-vs-pinecone,0,2026-11-24
+Caefcc73,html,https://zilliz.com/blog/pgvector-vs-aerospike-a-comprehensive-vector-database-comparison,14027,2026-11-24
+Caf51d80,html,https://dev.to/theophilus_frimpong_a092c/you-might-not-need-kafka-building-a-job-queue-with-postgresql-30nd,5840,2026-11-24
+Caf749f3,html,https://dev.to/aditigroverexperts/postgresql-pgvector-vs-standalone-vector-database-a-cost-comparison-for-production-ai-applications-57c9,10153,2026-11-24
+Cb06c179,html,https://xata.io/blog/postgres-full-text-search-postgres-vs-elasticsearch,16024,2026-11-24
+Cb0c5f32,falha: text/html; charset=utf-8,https://sacra.com/chat/h/8e98b3be-d240-4979-8c66-45e04e3020f6/,0,2026-11-24
+Cb1a9d9e,html,https://www.tigerdata.com/learn/postgresql-extensions-pgvector,30027,2026-11-24
+Cb1ef01e,html,https://www.softwareseni.com/how-postgres-became-the-ai-agent-substrate-for-memory-branching-and-modern-hosting,21923,2026-11-24
+Cb248298,html,https://timescale.com/learn/dcim-database,30027,2026-11-24
+Cb293270,html,https://signup.omerxx.com/posts/stop-using-elasticsearch-use-postgres-instead,10506,2026-11-24
+Cb2b708f,falha: text/html; charset=utf-8,https://algomaster.io/learn/microservices/polyglot-persistence,0,2026-11-24
+Cb2cf9cc,falha: HTTP 403,https://medium.com/@bwallace310/choosing-the-right-vector-database-pgvector-in-postgresql-vs-pinecone-10a9fa9841ef,0,2026-11-24
+Cb2ec3c4,html,https://tdengine.com/reduce-tco/,6222,2026-11-24
+Cb370cc0,html,https://dimitarg.github.io/joys-of-messaging,69772,2026-11-24
+Cb37cd85,falha: HTTP 403,https://www.producthunt.com/stories/our-great-migration-from-mongodb-to-postgresql,0,2026-11-24
+Cb3dd28f,html,https://current.confluent.io/post-conference-videos-2025/ins-and-outs-of-the-outbox-pattern-bng25,2380,2026-11-24
+Cb404175,navegador,https://kubaik.github.io/vector-search-when-to-use-it-and-when-not-to/,6323,2026-11-24
+Cb48ac83,html,https://timescale.com/learn/time-series-database-what-it-is-how-it-works-and-when-you-need-one,30027,2026-11-24
+Cb498120,html,https://talkingpostgres.com/episodes/why-python-developers-just-use-postgres-with-dawn-wages/transcript,49562,2026-11-24
+Cb5335be,html,https://thenewstack.io/edb-altinity-postgres-clickhouse/,49833,2026-11-24
+Cb6e4c75,pdf,https://www.vldb.org/pvldb/vol18/p4951-sun.pdf,48984,2026-11-24
+Cb82632d,html,https://my-weird-prompts.vercel.app/723454,29768,2026-11-24
+Cb87b198,falha: text/html; charset=utf-8,https://enchanting-grease-1fd.notion.site/The-Case-Against-pgvector-Alex-Jacobs-2caaac909c9881efbbe0d788d8c75707,0,2026-11-24
+Cb89229b,falha: HTTP 403,https://levelup.gitconnected.com/ditch-elasticsearch-use-postgres-for-full-text-search-instead-4c61169044f6,0,2026-11-24
+Cb8cf3c0,html,https://dev.to/tigerdata/when-postgresql-isnt-the-right-fit-recognizing-workloads-that-need-different-architecture-5871,8594,2026-11-24
+Cb8d503f,html,https://paradedb.com/blog/introducing_search,5520,2026-11-24
+Cb8dc604,html,https://www.slideshare.net/slideshow/elevating-postgresql-benchmarking-vector-search-performance/272439521,20923,2026-11-24
+Cb9453d1,html,https://thenewstack.io/from-a-fan-on-the-ascendance-of-postgresql/,50550,2026-11-24
+Cb9f7103,html,https://dev.to/software_mvp-factory/postgresql-listennotify-as-a-lightweight-job-queue-replacing-redis-for-your-startups-background-4g8j,5775,2026-11-24
+Cbad836e,html,https://computingforgeeks.com/qdrant-weaviate-milvus-pgvector/,13079,2026-11-24
+Cbaff09b,falha: text/html; charset=utf-8,https://sacra.com/chat/h/4bf92888-fe15-4d20-9391-dd5285e80e02/,0,2026-11-24
+Cbcfa6b7,html,https://learn.microsoft.com/azure/architecture/microservices/design/data-considerations,11192,2026-11-24
+Cbd3dfd5,html,https://thenewstack.io/vector-databases-are-having-a-moment-a-chat-with-pinecone/,49007,2026-11-24
+Cbd78730,html,https://habr.com/en/companies/postgrespro/articles/969500/,8571,2026-11-24
+Cbdf6153,html,https://dev.to/poojang/you-probably-dont-need-kafka-a-durable-outbox-and-job-queue-in-plain-postgres-4791,12550,2026-11-24
+Cbe1c4b0,html,https://paradedb.com/blog/elasticsearch-vs-postgres,7191,2026-11-24
+Cbe25dd2,falha: HTTP 403,https://medium.com/p/f122a28bbea6,0,2026-11-24
+Cbe53280,html,https://blog.saeloun.com/2024/08/21/sidekiq-to-solid-queue-migration/,4518,2026-11-24
+Cbeff55a,html,https://www.umh.app/post/historians-vs-open-source-databases,18855,2026-11-24
+Cbf173e3,html,https://pigsty.io/blog/pg/pg-eat-db-world/,19066,2026-11-24
+Cbf56779,html,https://leaddev.com/tech/postgresql-database-quietly-ate-world,11718,2026-11-24
+Cbf6ca15,html,https://timescale.com/blog/handling-billions-of-rows-in-postgresql,13981,2026-11-24
+Cbf8a743,html,https://questdb.com/blog/top-five-influxdb-alternatives/,16835,2026-11-24
+Cbfe8226,html,https://timescale.com/case-studies/laika,2551,2026-11-24
+Cbffa10a,falha: HTTP 403,https://levelup.gitconnected.com/postgres-is-the-only-ai-infrastructure-you-need-b317e9263154,0,2026-11-24
+Cc007d0b,html,https://www.instaclustr.com/education/vector-database/pgvector-vs-opensearch-for-vector-databases-5-differences-and-how-to-choose/,17190,2026-11-24
+Cc00bf9a,pdf,https://arxiv.org/pdf/2204.05779,168544,2026-11-24
+Cc04357b,html,https://dev.to/polliog/i-replaced-redis-with-postgresql-and-its-faster-4942/comments,32264,2026-11-24
+Cc047e00,html,https://www.moderntreasury.com/journal/the-paradox-of-perfect-an-interns-take-on-database-decisions,13035,2026-11-24
+Cc23544c,html,https://github.com/VADOSWARE/fts-benchmark/,5834,2026-11-24
+Cc27f969,html,https://dev.to/mongodb/postgresql-jsonb-indexing-limitations-with-b-tree-and-gin-3851,15150,2026-11-24
+Cc2c7ee4,html,https://ianwold.github.io/Posts/just_use_postgresql.html,6509,2026-11-24
+Cc2d8ec7,html,https://cockroachlabs.com/blog/database-consolidation-production-ai,25329,2026-11-24
+Cc2db3b8,html,https://zilliz.com/de/comparison/pgvector-vs-opensearch,32184,2026-11-24
+Cc2df4e8,html,https://encore.dev/articles/postgres-job-queue-skip-locked,10490,2026-11-24
+Cc316ba3,html,https://zilliz.com/jp/comparison/pgvector-vs-turbopuffer,27802,2026-11-24
+Cc355de7,falha: sem endereço,,0,2026-11-24
+Cc3d03b2,html,https://hackernoon.com/how-sprig-replaced-postgres-clickhouse-and-rediswith-4-8x-better-latency,11971,2026-11-24
+Cc418c60,html,https://redmonk.com/sogrady/2021/10/26/general-purpose-database/,16449,2026-11-24
+Cc43461c,html,https://research.isg-one.com/viewpoints/data/accelerating-insight-with-unified-data-platforms,12822,2026-11-24
+Cc442e35,html,https://hackernoon.com/skip-locked-vs-redis-when-should-you-use-a-database-queue,10917,2026-11-24
+Cc44843e,html,https://codeopinion.com/?p=11612,10168,2026-11-24
+Cc4cdf66,html,https://timescale.com/learn/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance,12355,2026-11-24
+Cc56c015,falha: HTTP 403,https://medium.com/dataorc/dataplatform-on-postgres-as-queue-695c276b9381,0,2026-11-24
+Cc6053c7,html,https://www.timescale.com/learn/influxql-flux-sql-which-query-language-is-best-with-cheatsheet,30027,2026-11-24
+Cc6205ce,html,https://postgresweekly.com/link/95544/web,7207,2026-11-24
+Cc69be3e,falha: HTTP 403,https://medium.com/@jeffreyip54/why-we-replaced-pinecone-with-pgvector-2f679d253eba,0,2026-11-24
+Cc6f6ab2,html,https://www.slideshare.net/slideshow/rethinking-message-queues-why-postgresql-deserves-a-seat-at-the-table/277083747,14730,2026-11-24
+Cc77267c,html,https://www.meilisearch.com/comparisons/meilisearch-vs-postgresql,6445,2026-11-24
+Cc7775b3,html,https://www.tinybird.co/blog/outgrowing-postgres-how-to-optimize-and-integrate-an-oltp-olap-stack,32831,2026-11-24
+Cc7a4ae0,html,https://company.instacart.com/tech-innovation/how-instacart-built-a-modern-search-infrastructure-on-postgres,18059,2026-11-24
+Cc7cc5e1,falha: HTTP 403,https://medium.com/qonto-way/do-you-need-elasticsearch-when-you-have-postgresql-94ef69f5570f,0,2026-11-24
+Cc828ee8,html,https://www.tigerdata.com/learn/postgresql-for-everything-industrial-iot-data,14764,2026-11-24
+Cc851296,navegador,https://app.daily.dev/posts/just-use-postgres-ueffslq3a,1594,2026-11-24
+Cc8ecb18,html,https://timescale.com/learn/the-best-time-series-databases-compared,30027,2026-11-24
+Cc904938,html,https://blog.vonng.com/en/pg/,40981,2026-11-24
+Cc916dd5,html,https://dev.to/geekyfox90/i-indexed-30-million-hacker-news-posts-into-a-single-postgres-database-here-is-what-i-learned-a3n,5837,2026-11-24
+Cc944987,falha: text/html; charset=utf-8,https://dl.gi.de/items/82c12ba4-5a8a-4346-8e36-a1548d23ffca/full,0,2026-11-24
+Cc9849be,html,https://dev.to/dancodingbr/polyglot-persistence-in-microservices-let-the-domain-choose-the-database-3o7f,10368,2026-11-24
+Cc9f3e3f,falha: HTTP 404,https://rocky.dev/full-text-search,0,2026-11-24
+Cca19b18,html,https://www.infoworld.com/article/3236291/how-to-choose-a-database-for-your-microservices.html,15092,2026-11-24
+Cca2da68,html,https://www.tigerdata.com/learn/robot-fleet-telemetry,30027,2026-11-24
+Cca6d247,html,https://dev.to/reeshee/comparing-text-search-strategies-pgsearch-vs-tsvector-vs-external-engines-54f0,12047,2026-11-24
+Cca82b32,html,https://research.isg-one.com/viewpoints/data/the-value-of-multi-model-databases,10475,2026-11-24
+Ccb6afff,html,https://vldb.org/cidrdb/2026/fast-vector-search-in-postgresql-a-decoupled-approach.html,1737,2026-11-24
+Ccbe0d17,html,https://devblogs.microsoft.com/azure-sql/the-polyglot-tax-part-2/,25700,2026-11-24
+Cce333b6,html,http://www.thewindowsclub.com/difference-sql-nosql-comparision,6187,2026-11-24
+Cce3882c,html,https://redmonk.com/sogrady/2016/08/10/database-market/,20829,2026-11-24
+Ccebbe0c,html,https://www.tigerdata.com/blog/10-elasticsearch-production-issues-how-postgres-avoids-them,20207,2026-11-24
+Cd02e7b8,html,https://www.manning.com/preview/just-use-postgres/appendix-b,6339,2026-11-24
+Cd0396c4,pdf,https://hpc.fau.de/files/2022/07/NHR-Workshop2022-Frank-Winkler-InfluxDB_TimescaleDB.pdf,2334,2026-11-24
+Cd04aa17,html,https://dbos.dev/blog/making-postgres-queues-scale,7201,2026-11-24
+Cd0a6142,html,https://www.tigerdata.com/blog/how-flogistix-by-flowco-reduced-infrastructure-management-costs-by-66-with-tiger-data,9231,2026-11-24
+Cd15807f,html,https://www.tigerdata.com/learn/timescale-alternatives,30027,2026-11-24
+Cd19696c,html,https://zilliz.com/comparison/elastic-vs-pgvector,30626,2026-11-24
+Cd1e1b53,falha: text/html,https://novvista.com/postgres-skip-locked-at-5k-messages-second-vs-rabbitmq-our-production-benchmark-numbers/,0,2026-11-24
+Cd1efcfd,html,https://topicpartition.io/definitions/small-data,5400,2026-11-24
+Cd2b2f94,navegador,https://kubaik.github.io/when-postgres-beats-vector-dbs/,6323,2026-11-24
+Cd2bb01f,html,https://www.tigerdata.com/learn/derms-database,30027,2026-11-24
+Cd2e6654,html,https://www.tigerdata.com/blog/hybrid-search-timescaledb-vector-keyword-temporal-filtering,26682,2026-11-24
+Cd2edd87,html,https://www.tinybird.co/blog/outgrowing-postgres-how-to-identify-scale-problems,25817,2026-11-24
+Cd4053cb,falha: text/html; charset=utf-8,https://blog-cms.tigerdata.com/blog/how-we-made-postgresql-as-fast-as-pinecone-for-vector-data,0,2026-11-24
+Cd42ba83,html,https://www.tigerdata.com/learn/what-are-open-source-time-series-databases-understanding-your-options,30027,2026-11-24
+Cd497c8e,falha: text/html; charset=UTF-8,https://www.scylladb.com/tech-talk/sprigs-migration-to-scylladb-cloud-how-sprig-simplified-infrastructure-and-cut-latency-4-8x/?ref=hackernoon.com,0,2026-11-24
+Cd4f5ba5,html,https://timescale.com/learn/storing-iot-data-8-reasons-why-you-should-use-postgresql,15962,2026-11-24
+Cd52e938,html,https://www.softwareseni.com/replacing-elasticsearch-with-postgres-using-bm25-hybrid-search-and-rrf/,21328,2026-11-24
+Cd5bc6d7,html,https://timescale.com/learn/opentelemetry-backend,30027,2026-11-24
+Cd608f73,html,https://dev.to/whoffagents/implementing-search-postgresql-full-text-vs-algolia-vs-meilisearch-2ibm,6135,2026-11-24
+Cd693ae7,html,https://www.yugabyte.com/blog/why-distributed-sql-beats-polyglot-persistence-for-building-microservices/,13224,2026-11-24
+Cd6bb695,html,https://blog.cloudflare.com/timescaledb-art/,28554,2026-11-24
+Cd705287,html,https://codeopinion.com/?p=9847,6961,2026-11-24
+Cd75b7b4,falha: HTTP 502,https://www.sqlservercentral.com/articles/how-to-choose-between-sql-and-nosql-databases,0,2026-11-24
+Cd79ad54,html,https://designgurus.substack.com/p/message-queue-vs-database-why-you,12732,2026-11-24
+Cd7a10da,html,https://cloudstreet-dev.github.io/Postgres-is-Enough/ch19-limits.html,11489,2026-11-24
+Cd8a9f6f,html,https://timescale.com/learn/timescale-alternatives,30027,2026-11-24
+Cd8aec71,html,https://www.slideshare.net/slideshow/reengineering-postgresql-as-a-timeseries-database/121939763,31566,2026-11-24
+Cd8e69e9,navegador,https://app.daily.dev/posts/pgvector-vs-pinecone-vs-turbopuffer-vs-qdrant-2026--m1dot7ras,1792,2026-11-24
+Cd91304f,html,https://www.tigerdata.com/learn/migrating-a-low-code-iot-platform-storing-20m-records-day,19474,2026-11-24
+Cd917122,html,https://brandur.org/postgres-queues,24681,2026-11-24
+Cd9503e5,pdf,https://nikolayk812.github.io/go-talks/20250910-container-days/slides.pdf,7480,2026-11-24
+Cd972488,html,https://codeopinion.com/do-you-want-to-use-kafka-or-do-you-need-a-queue/,7760,2026-11-24
+Cda56d7c,html,https://www.tigerdata.com/learn/time-series-database-vs-relational-database,30027,2026-11-24
+Cdab4be7,html,https://www.sqlservercentral.com/blogs/polyglot-persistence,2225,2026-11-24
+Cdaccaab,html,https://learn.microsoft.com/th-th/DOTNET/architecture/cloud-native/distributed-data,14762,2026-11-24
+Cdb69cb8,html,https://zilliz.com/blog/beyond-pgvector-when-your-vectordb-need-a-formula-one-upgrade,10079,2026-11-24
+Cdbb1cea,html,https://thenewstack.io/why-pgvector-benchmarks-lie/,51702,2026-11-24
+Cdbbc7b4,html,https://www.tigerdata.com/learn/opentelemetry-backend,30027,2026-11-24
+Cdcf7b94,html,https://www.tigerdata.com/blog/postgres-for-everything,23818,2026-11-24
+Cdd0ad2d,html,https://www.cloudamqp.com/blog/why-is-a-database-not-the-right-tool-for-a-queue-based-system.html,13895,2026-11-24
+Cde3f6ef,html,http://www.hadoop360.com/blog/polyglot-persistence,9445,2026-11-24
+Cde4996e,falha: text/html; charset=utf-8,https://www.usenix.org/blog/one-size-does-not-fit-all-db-systems,0,2026-11-24
+Cdf0b8b6,html,https://thenewstack.io/p99-conf-database-tradeoffs/,51556,2026-11-24
+Cdf12cce,html,https://dev.to/justsoftlab_x01/postgres-pgvector-vs-pinecone-a-production-benchmark-to-50m-vector-ha3,16244,2026-11-24
+Cdf31119,html,https://www.tigerdata.com/blog/you-dont-need-elasticsearch-bm25-is-now-in-postgres,12425,2026-11-24
+Cdf739bd,html,https://zilliz.com/comparison/pgvector-vs-lancedb,30413,2026-11-24
+Ce046764,html,https://qdrant.tech/blog/pgvector-tradeoffs/,7082,2026-11-24
+Ce0693c2,pdf,https://khoury.northeastern.edu/home/pandey/courses/cs7270/fall25/papers/intro/whatgoesaroundaround-stonebraker.pdf,97068,2026-11-24
+Ce09a11b,falha: text/html;charset=utf-8,https://doi.org/10.5446/70263,0,2026-11-24
+Ce101b36,html,https://dev.to/islamov/message-queues-in-postgres-pro-ditching-external-brokers-for-true-transactional-reliability-2bmm,7723,2026-11-24
+Ce1c9ac9,falha: text/html; charset=utf-8,https://sacra.com/chat/h/72e53830-a39f-426e-87d4-eb7cbab94fbf/,0,2026-11-24
+Ce2f4e32,html,https://www.postgresql.fastware.com/blog/choose-the-right-data-persistence-for-your-micro-services-architecture,21920,2026-11-24
+Ce3d226a,html,https://searchdatamanagement.techtarget.com/feature/How-to-choose-the-right-database-to-fit-your-data-models,6767,2026-11-24
+Ce3ee6cf,html,https://timescale.com/learn/derms-database,30027,2026-11-24
+Ce40faea,pdf,https://arxiv.org/pdf/1709.04747v1,19199,2026-11-24
+Ce45357f,html,https://timescale.com/learn/moving-past-legacy-systems-data-historian-vs-time-series-database,30027,2026-11-24
+Ce454b01,html,https://postgres.fm/episodes/time-series-considerations,1785,2026-11-24
+Ce4b3590,html,https://www.softwareseni.com/the-business-case-for-postgres-consolidation-tco-operations-and-strategic-framing,21134,2026-11-24
+Ce50a23d,html,https://dev.to/supabase/pgvector-vs-pinecone-cost-and-performance-22g5/comments,3720,2026-11-24
+Ce514b37,html,https://alex-jacobs.com/posts/the-case-against-pgvector/,17349,2026-11-24
+Ce515fe7,html,https://www.timescale.com/blog/scaling-postgresql-to-petabyte-scale,7540,2026-11-24
+Ce5a224b,html,https://timescale.com/learn/what-are-open-source-time-series-databases-understanding-your-options,30027,2026-11-24
+Ce5e6ef7,html,https://dev.to/lyncozy/storing-billions-of-vm-metrics-with-timescaledb-1k3p,2470,2026-11-24
+Ce6499ac,falha: HTTP 403,https://tech.instacart.com/how-instacart-built-a-modern-search-infrastructure-on-postgres-c528fa601d54,0,2026-11-24
+Ce68547d,html,https://thenewstack.io/postgresql-takes-a-new-turn/,48101,2026-11-24
+Ce69edd8,html,https://datastax.com/blog/data-model-meets-world-part-iv-how-many-databases,4403,2026-11-24
+Ce706258,html,https://www.tigerdata.com/learn/building-ai-agents-with-persistent-memory-a-unified-database-approach,30027,2026-11-24
+Ce70f278,html,https://timescale.com/learn/aws-time-series-database-understanding-your-options,30027,2026-11-24
+Ce736b1c,html,https://www.tigerdata.com/blog/what-influxdb-got-wrong,17237,2026-11-24
+Ce869465,html,https://www.rudderstack.com/blog/lessons-from-scaling-postgresql/,25389,2026-11-24
+Ce8ac7d7,falha: HTTP 403,https://medium.com/@DataCraft-Innovations/postgres-vector-search-with-pgvector-benchmarks-costs-and-reality-check-f839a4d2b66f,0,2026-11-24
+Ce8eb321,falha: text/html; charset=utf-8,https://postgres.fm/episodes/queues-in-postgres,0,2026-11-24
+Ce96c41c,html,https://orangematter.solarwinds.com/?p=4678,10195,2026-11-24
+Ce99297b,html,https://www.tigerdata.com/learn/how-to-choose-an-iot-database,30027,2026-11-24
+Cea3813a,html,https://www.techtarget.com/news/How-to-maintain-polyglot-persistence-for-microservices/859846/,6622,2026-11-24
+Ceada3bc,html,https://betterstack.com/community/guides/scaling-ruby/goodjob-vs-sidekiq/,23730,2026-11-24
+Cebfd2ec,html,https://www.simplethread.com/redis-solidqueue/,20313,2026-11-24
+Cec13953,html,https://www.tigerdata.com/learn/understanding-database-workloads-variable-bursty-and-uniform-patterns,30027,2026-11-24
+Cec3af09,html,https://www.techtarget.com/news/5-data-management-infrastructure-technologies-to-evaluate/845618/,6428,2026-11-24
+Cecf14ef,html,https://www.cockroachlabs.com/blog/bettertracker-replaced-vector-store-cockroachdb/,17385,2026-11-24
+Ced1c6ee,html,https://hamy.xyz/labs/2024-09_postgres-over-everything,9769,2026-11-24
+Ced6363f,html,https://www.tigerdata.com/blog/making-postgresql-a-better-ai-database,12440,2026-11-24
+Ced81286,html,https://leaddev.com/?p=16420,11718,2026-11-24
+Ced8939a,falha: HTTP 429,https://stackshare.io/posts/101031322389391294,0,2026-11-24
+Cee4986c,html,https://tdengine.com/?p=11485,6760,2026-11-24
+Ceebb59b,html,https://speakerdeck.com/rponte/sub-within-your-database,48433,2026-11-24
+Ceee16ee,html,https://www.allthingsdistributed.com/2018/06/purpose-built-databases-in-aws.html,10207,2026-11-24
+Ceef642d,html,https://www.pinecone.io/compare/pgvector/,38077,2026-11-24
+Cef0a468,html,https://timescale.com/blog/we-built-three-memory-systems-most-expressive-wasnt-most-useful,12608,2026-11-24
+Cf03fb35,html,https://www.red-gate.com/simple-talk/databases/nosql/how-to-choose-between-sql-and-nosql-databases/,13208,2026-11-24
+Cf1b58c9,html,https://dev.to/chris_davies/just-use-postgres-6li,11771,2026-11-24
+Cf24364d,html,https://www.tigerdata.com/blog/important-news-about-promscale/,5427,2026-11-24
+Cf2bb244,navegador,https://blog.vonng.com/en/pg/pg-eat-db-world/index.md,27192,2026-11-24
+Cf355a10,html,https://www.slideshare.net/mongodb/webinar-mongodb-and-polyglot-persistence-architecture,29333,2026-11-24
+Cf3cce88,html,https://www.tigerdata.com/learn/columnar-databases-vs-row-oriented-databases-which-to-choose,30027,2026-11-24
+Cf450f45,html,https://www.tigerdata.com/learn/data-analytics-vs-real-time-analytics-how-to-pick-your-database,30027,2026-11-24
+Cf45c794,html,https://luke-snaw.github.io/notes/rbvc7to4emhgev54r1gbc50,3682,2026-11-24
+Cf46f107,html,https://dev.to/density_tech/do-you-really-need-kafka-a-practical-alternative-with-postgres-2de8,10234,2026-11-24
+Cf58aa54,falha: HTTP 429,https://timescale.com/learn/pgvector-vs-pinecone,0,2026-11-24
+Cf5cf630,html,https://paradedb.com/blog/what-we-think-about-when-we-think-about-benchmarking,10215,2026-11-24
+Cf60491f,html,https://kx.com/blog/benchmarking-kdb-x-vs-questdb-clickhouse-timescaledb-and-influxdb-with-tsbs/,12003,2026-11-24
+Cf614164,falha: HTTP 403,https://dzone.com/articles/comparative-analysis-of-pgvector-and-opensearch,0,2026-11-24
+Cf6d35b3,falha: HTTP 403,https://medium.com/@zilliz_learn/relational-databases-vs-vector-databases-dbd2c5d8055f,0,2026-11-24
+Cf7126e5,html,https://thenewstack.io/why-a-boring-database-is-your-secret-ai-superpower/,49649,2026-11-24
+Cf796eea,html,https://timescale.com/learn/building-a-scalable-database,30027,2026-11-24
+Cf7d9c59,html,https://timescale.com/learn/why-consider-using-postgresql-for-time-series-data,30027,2026-11-24
+Cf8672bc,html,https://www.paradedb.com/customers/bilt,4295,2026-11-24
+Cf91805e,falha: HTTP 403,https://dzone.com/articles/understanding-modern-polyglot-persistence,0,2026-11-24
+Cf91ec9b,html,https://www.tinybird.co/blog/outgrowing-postgres-how-to-evaluate-the-right-olap-solution-for-analytics,34817,2026-11-24
+Cf97839c,html,https://meilisearch.com/blog/postgres-full-text-search-limitations,12869,2026-11-24
+Cf9aafe8,falha: HTTP 404,https://dev.to/_6638a39c349d7e9c85ee20/full-text-search-implementation-elasticsearch-vs-meilisearch-vs-postgresql-fts-2026-57o5,0,2026-11-24
+Cf9bb32d,html,https://dev.to/gohchunlin/when-pinecone-wasnt-enough-my-journey-to-pgvector-5ol,11489,2026-11-24
+Cf9fb3fc,pdf,https://www.cs.purdue.edu/homes/csjgwang/pubs/ICDE24_VecDB.pdf,67173,2026-11-24
+Cfa41b37,html,https://www.tigerdata.com/blog/we-built-three-memory-systems-most-expressive-wasnt-most-useful,12608,2026-11-24
+Cfb09e76,html,https://rafftechnologies.com/learn/guides/sql-vs-nosql-for-saas-apps,21172,2026-11-24
+Cfb24681,html,https://blog.dnsfilter.com/3-billion-time-series-data-points-dnsfilter-replaced-influxdb-with-timescaledb-d9f827702f8b,2324,2026-11-24
+Cfce6daf,html,https://zilliz.com/blog/pgvector-vs-neo4j-a-comprehensive-vector-database-comparison,15497,2026-11-24
+Cfd5657f,html,https://dev.to/kornilovconstru/avoiding-over-engineering-simplifying-tech-stacks-to-reduce-complexity-and-operational-overhead-58a8,24269,2026-11-24
+Cfdc1806,navegador,https://kubaik.github.io/vector-dbs-the-3ms-vs-300ms-reality-check/,6323,2026-11-24
+Cfde2442,html,https://rusydy.github.io/simplify-your-stack-postgres-full-stack-platform.html,5671,2026-11-24
+Cfed2288,html,https://hackernoon.com/its-2026-just-use-postgres,9795,2026-11-24
+Cfed49f2,html,https://timescale.com/learn/vector-store-vs-vector-database,30027,2026-11-24
+Cffa0246,html,https://www.tigerdata.com/blog/what-is-high-cardinality,10279,2026-11-24
+Cfffb70f,html,https://www.tigerdata.com/learn/physical-ai-telemetry-database,30027,2026-11-24
+F005fce3,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/baf880f5f4afae1ac016ebeb7359084266a93035,0,2026-11-24
+F008c56b,falha: HTTP 403,https://doi.org/10.1145/3626246.3654691,0,2026-11-24
+F01b8e91,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-387534,0,2026-11-24
+F0204b1f,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/f4786d33fac08ca68a492fd3481c5fb6d2ef17f6,0,2026-11-24
+F021272a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/4830e1ed1f637f9141a25366dddc15d10f96fed0,0,2026-11-24
+F02bf235,falha: sem endereço,,0,2026-11-24
+F02d8823,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-24124-7_13,0,2026-11-24
+F02f91ca,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/13a8d7efbdf64ff7bd15b18bb879ef767c5ee66b,0,2026-11-24
+F0304842,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/236da0705f6bbe97bc7f40e0e40d70b4cd1b6742,0,2026-11-24
+F0324cba,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/ca450db9f9265839c278024d1d36ddb1198a144a,0,2026-11-24
+F03ddcb7,pdf,https://www.researchsquare.com/article/rs-8328306/latest.pdf,88361,2026-11-25
+F04703a9,falha: HTTP 403,https://doi.org/10.1145/2452376.2452378,0,2026-11-24
+F054181d,falha: verificação contra robôs,https://doi.org/10.1109/icpca.2011.6106531,0,2026-11-24
+F076e5db,falha: text/html; charset=utf-8,https://doi.org/10.5220/0013217300003928,0,2026-11-24
+F07a92a8,pdf,https://sol.sbc.org.br/index.php/sbbd_estendido/article/download/44148/43911,21724,2026-11-24
+F07afa5a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/c09fd4739181c6c98f4785ece4933787f95c1211,0,2026-11-24
+F07c33aa,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/842ba5f6c74603c1d74a76c8dbfc84b3a2e11131,0,2026-11-24
+F07cc793,pdf,https://repositori.urv.cat/repositori/getDocument/imarina%3A5133055?ds=DocumentPrincipal&amp;mime=application/pdf,26323,2026-11-24
+F088a491,pdf,http://eprints.maynoothuniversity.ie/8083/1/AW-Evaluation-2014.pdf,37247,2026-11-24
+F08d342a,falha: erro URLError,https://doi.org/10.5753/sbbd_estendido.2021.18160,0,2026-11-24
+F0933e0d,pdf,https://revistas.tec.ac.cr/index.php/tec_marcha/article/download/4822/5389,36737,2026-11-24
+F09b5db7,falha: só a página do editor ou o resumo,https://doi.org/10.1007/979-8-8688-2199-8_8,0,2026-11-25
+F0a69c72,falha: verificação contra robôs,https://doi.org/10.1109/mc.2015.77,0,2026-11-24
+F0af7221,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/db547ae7e6666e38b7841619905fd1672e58e0a9,0,2026-11-24
+F0bb7913,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-39847-6_17,0,2026-11-24
+F0bf1f5b,pdf,https://jisem-journal.com/index.php/journal/article/download/14553/7008,27757,2026-11-24
+F0c4e461,falha: só a página do editor ou o resumo,https://doi.org/10.18429/jacow-icalepcs2025-thcr003,0,2026-11-24
+F0c79845,falha: só a página do editor ou o resumo,https://dspace.lib.ntua.gr/xmlui/handle/123456789/65003,0,2026-11-24
+F0c983eb,falha: sem endereço,,0,2026-11-24
+F0ca8498,falha: sem endereço,,0,2026-11-24
+F0ce34ea,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.17797276,0,2026-11-24
+F0d2fce8,falha: text/html,https://www.ijstr.org/final-print/jan2020/Review-Of-Nosql-Databases-And-Performance-Comparison-Between-Multimodel-And-Polyglot-Persistence-Approach.pdf,0,2026-11-24
+F0debd1b,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/3ec8888ef180df808cfe391f931870016e553f45,0,2026-11-24
+F0e1a220,falha: sem endereço,,0,2026-11-24
+F0e86445,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-58965-7_13,0,2026-11-24
+F0e9390a,pdf,https://www.mdpi.com/2227-7390/9/17/2146/pdf?version=1630642917,67056,2026-11-24
+F0ef343c,falha: HTTP 418,https://repozitorij.unidu.hr/en/islandora/object/unidu%3A1334,0,2026-11-24
+F0f2c29b,pdf,https://www.ijsrp.org/research-paper-0226/ijsrp-p17035.pdf,43620,2026-11-24
+F0f66d4b,pdf,https://doi.org/10.15292//geodetski-vestnik.2017.03.412-426,48081,2026-11-24
+F101851b,falha: sem endereço,,0,2026-11-24
+F1071715,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/289c13d92b434fd093fde96901cdfeca26902e7a,0,2026-11-24
+F10a0f17,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-252266,0,2026-11-24
+F11442ed,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/6eed0a42f33f2456d146bae64cd9b108ea51bfad,0,2026-11-24
+F122e89d,pdf,https://journal.idscipub.com/index.php/digitus/article/download/2031/1254,70329,2026-11-24
+F123b6f0,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/1dfdd9f42b5510f28ed40063fe769b88f61864f0,0,2026-11-24
+F138e4af,pdf,https://ir.cwi.nl/pub/21772/1900000024-Abadi-Vol5-DBS-024.pdf,166302,2026-11-24
+F13a70a1,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/2e78aa060840b6436bb69b0d34cdf83a528ad481,0,2026-11-24
+F13eca8e,pdf,https://ijmcr.in/index.php/ijmcr/article/download/1215/934,22086,2026-11-24
+F140b806,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/57d00a262ad417bfd7bdf769b8745da524e5b87f,0,2026-11-24
+F142c90c,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.20355228,0,2026-11-25
+F143279a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/8aee5e17830a12b917422ceff5f5abf264a4e6e3,0,2026-11-24
+F15584a8,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.24368342,0,2026-11-25
+F15b657b,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:umu:diva-255387,0,2026-11-25
+F160ef23,falha: só a página do editor ou o resumo,https://doi.org/10.29327/9786527216209.1098506,0,2026-11-24
+F163b659,falha: sem endereço,,0,2026-11-24
+F163eb33,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.17924956,0,2026-11-25
+F165c8ad,falha: HTTP 403,https://doi.org/10.1145/3331076.3331101,0,2026-11-24
+F166c072,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/049aaf11fa98525b663da18f39d5dcc5d345eb9a,0,2026-11-24
+F1693d97,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/bb9e97db622a3a1561e954437e45792671388102,0,2026-11-24
+F1761590,falha: só a página do editor ou o resumo,https://doi.org/10.5121/ijdms.2018.10100,0,2026-11-24
+F18468d6,falha: sem endereço,,0,2026-11-24
+F18a7baf,falha: verificação contra robôs,https://doi.org/10.1109/csicsse.2015.7369245,0,2026-11-24
+F191646c,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/11382964,0,2026-11-24
+F1a521a2,falha: text/html; charset=UTF-8,https://doi.org/10.1109/cset58993.2023.10346657,0,2026-11-24
+F1ad103c,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/6d486097a091a07b41669fba1780e6a470776648,0,2026-11-24
+F1ad82ea,falha: sem endereço,,0,2026-11-24
+F1b48a4d,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.procs.2019.05.040,0,2026-11-24
+F1b48f6b,falha: só a página do editor ou o resumo,https://doi.org/10.18429/jacow-icalepcs2025-tumr004,0,2026-11-24
+F1bb255f,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/36a57f8a7835cbf0c1a5833146d36b3bf9363914,0,2026-11-24
+F1bb7453,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/393caa4281318896f3c4c6f79171006e543ac576,0,2026-11-24
+F1c0e488,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/9e7aa962104b6807ffa21dbef84611a90ffe8814,0,2026-11-24
+F1cf4101,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.procs.2026.08.391,0,2026-11-24
+F1d01eb9,falha: só a página do editor ou o resumo,https://doi.org/10.58729/1941-6679.1032,0,2026-11-24
+F1d1a4e4,pdf,https://www.mdpi.com/2072-4292/14/11/2623/pdf?version=1654583795,42511,2026-11-24
+F1d892fd,falha: HTTP 403,https://doi.org/10.1145/1900008.1900067,0,2026-11-24
+F1dd280a,falha: sem endereço,,0,2026-11-24
+F1e2daf1,falha: HTTP 403,https://doi.org/10.14778/3611479.3611484,0,2026-11-25
+F1fd6eef,falha: sem endereço,,0,2026-11-24
+F2020054,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/675dc5e77323d767ca1b4ca7d1ddefad9ddaa6c3,0,2026-11-24
+F20a474d,falha: erro URLError,https://cdr.lib.unc.edu/record/uuid:d6311c1d-632d-4b57-a093-f6953e7ae399,0,2026-11-24
+F20ae248,pdf,https://arxiv.org/pdf/2608.24921,141082,2026-11-24
+F21a99db,falha: HTTP 404,http://repositorio.utfpr.edu.br/jspui/handle/1/40040,0,2026-11-24
+F21cbdc5,falha: HTTP 403,https://doi.org/10.1145/3472163.3472267,0,2026-11-24
+F21f36f5,falha: sem endereço,,0,2026-11-24
+F222f879,falha: sem endereço,,0,2026-11-24
+F2249a24,pdf,https://journalofcloudcomputing.springeropen.com/counter/pdf/10.1186/s13677-022-00323-4,78262,2026-11-24
+F2332723,falha: text/html,https://vb.kvk.lt/KVK:ELABAPDB307138475&prefLang=en_US,0,2026-11-24
+F238c8e0,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/5280c58f119b89db771bd5a978f70f8b683c3189,0,2026-11-24
+F23fdd3e,pdf,https://arxiv.org/pdf/1307.0191,29691,2026-11-24
+F2411894,falha: verificação contra robôs,https://doi.org/10.1109/icde65706.2026.00246,0,2026-11-24
+F244c88a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/fc0e27bce9f554b233067e455211ec7c08817ae7,0,2026-11-24
+F2553105,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-11434-3_33,0,2026-11-24
+F25d5584,falha: erro URLError,https://doi.org/10.5753/erbd.2025.7322,0,2026-11-24
+F2633842,pdf,https://doi.org/10.35219/eai15840409134,19917,2026-11-24
+F266bdcc,pdf,https://easychair.org/publications/open/bZcp,34343,2026-11-24
+F26cb319,pdf,https://www.jait.us/articles/2026/JAIT-V17N1-65.pdf,52392,2026-11-24
+F26d0ffa,pdf,https://link.springer.com/content/pdf/10.1007/s10707-020-00407-w.pdf,66731,2026-11-24
+F2700687,pdf,https://ijsrcseit.com/index.php/home/article/download/CSEIT241051016/CSEIT241051016,29180,2026-11-24
+F2703a35,falha: verificação contra robôs,https://doi.org/10.1109/icici68867.2026.11564930,0,2026-11-24
+F27bdc8d,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/c148025276374d043d4964d98e4ada0e6706f2fa,0,2026-11-24
+F27ee223,falha: só a página do editor ou o resumo,https://doi.org/10.26263/amitos-2110,0,2026-11-25
+F281fdf5,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/f7cc384c4d510ea84e4a5056862509b32d1eb24c,0,2026-11-24
+F284813c,falha: HTTP 405,https://doi.org/10.1556/606.2024.00990,0,2026-11-24
+F292330a,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/11302037,0,2026-11-24
+F299c6c3,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/9de653982af300cea5b82d2d27ea10d54657a84a,0,2026-11-24
+F29cc237,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/3438469a51e02a22ed7f92335ce5a04e7b2fdb66,0,2026-11-24
+F29ecaa2,falha: verificação contra robôs,https://doi.org/10.1109/csc.2011.6138544,0,2026-11-24
+F2ac23ba,pdf,https://etasr.com/index.php/ETASR/article/download/18578/6963,39805,2026-11-24
+F2b0a13a,falha: sem endereço,,0,2026-11-24
+F2b3c2d6,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-1-4842-1073-4_6,0,2026-11-24
+F2b6e4c1,falha: sem endereço,,0,2026-11-24
+F2b89a50,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/761a0b191791aa0a87bdf7dc565222bb20579155,0,2026-11-24
+F2bb69cc,falha: text/html; charset=utf-8,https://doi.org/10.5281/zenodo.18184286,0,2026-11-24
+F2c332c8,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/c4f384cfdb824eb78b60069b91f88ca7b81f296f,0,2026-11-24
+F2d37dba,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/cac0bb85b8d68db45057667f7c9c646b43b01e0c,0,2026-11-24
+F2d85188,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:bth-15758,0,2026-11-24
+F2db2b10,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/ebc179da554391499a28ca027c7a52312139bb91,0,2026-11-24
+F2e024ac,falha: verificação contra robôs,https://doi.org/10.1109/icgciot.2015.7380474,0,2026-11-24
+F2e09122,falha: HTTP 403,https://doi.org/10.1145/2513190.2513198,0,2026-11-24
+F2e88542,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/2720525d38becd4c67cbb520239f456654561c09,0,2026-11-24
+F2f0d719,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/4678cc75917e4aabd90d03e35feb91f347fde909,0,2026-11-24
+F3200b2a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/69d10ea099a2280639bdc43336fd8e4bd4d5ef92,0,2026-11-24
+F322e511,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/fc6a3ec83e37bb4f86fca1c3b38a0cdf419c2de0,0,2026-11-24
+F32e08b6,falha: verificação contra robôs,https://doi.org/10.1109/mc.2010.58,0,2026-11-24
+F332d034,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/d8306dad13c9e9193c6c66ae345f588a08914ae8,0,2026-11-24
+F335b4ba,pdf,https://www.vldb.org/pvldb/vol16/p3363-khelifati.pdf,86584,2026-11-24
+F33f06ff,pdf,https://arxiv.org/pdf/2510.20582,73475,2026-11-24
+F3468bd7,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/83ca9ca2dc9a479c47a910b01152cbd27e8ce620,0,2026-11-24
+F34ed3f6,falha: HTTP 403,https://doi.org/10.2174/2666255813999200612113208,0,2026-11-24
+F34fa381,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/5754fa883887a80c6641a2d040983b69e30ab02e,0,2026-11-24
+F34fe9d1,falha: HTTP 403,https://doi.org/10.1145/3448016.3457550,0,2026-11-24
+F352326c,falha: verificação contra robôs,https://doi.org/10.1109/comnetsat63286.2024.10862087,0,2026-11-24
+F3575317,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/96662308eaf20ece8193927d6bbbbd5b6b58ab89,0,2026-11-24
+F35b156f,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.23470880,0,2026-11-24
+F3717f82,pdf,https://doi.org/10.17148/iarjset.2025.12210,77015,2026-11-24
+F37528d1,falha: text/html,https://doi.org/10.1504/ijwet.2011.043440,0,2026-11-24
+F3774ed9,falha: só a página do editor ou o resumo,http://hdl.handle.net/1842/35474,0,2026-11-24
+F38573c6,pdf,https://doi.org/10.35219/eai15840409128,22346,2026-11-24
+F38f7c94,pdf,http://arxiv.org/pdf/2301.12561,88066,2026-11-24
+F394419b,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-98287-3_28,0,2026-11-24
+F394b182,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/fe9233d95908e6d94c219890b11c03f97a1bc6ea,0,2026-11-24
+F39c344b,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/3a96e1aa43516fa80fa7543fcf0f99349ee3ceab,0,2026-11-24
+F39fc6a5,pdf,https://arxiv.org/pdf/2109.00141,22914,2026-11-24
+F39ffda0,falha: HTTP 418,http://repozitorij.fer.unizg.hr/islandora/object/fer:6402,0,2026-11-24
+F3a01b3b,falha: sem endereço,,0,2026-11-24
+F3a13f3d,pdf,https://www.jisem-journal.com/index.php/journal/article/download/14413/6925,45106,2026-11-24
+F3a401b5,falha: verificação contra robôs,https://doi.org/10.1109/access.2025.3572059,0,2026-11-24
+F3a45296,falha: verificação contra robôs,https://doi.org/10.1109/bigdata.2018.8622353,0,2026-11-24
+F3a4683f,falha: só a página do editor ou o resumo,https://doi.org/10.48550/arxiv.1701.00072,0,2026-11-24
+F3aab868,pdf,https://www.mdpi.com/2220-9964/9/5/331/pdf?version=1590501181,76192,2026-11-24
+F3bf36e1,falha: HTTP 418,https://repozitorij.fer.unizg.hr/islandora/object/fer:5732,0,2026-11-24
+F3c4cb2c,pdf,https://zenodo.org/records/6562532/files/IJISRT22APR1087.pdf,20326,2026-11-24
+F3c7b137,falha: erro URLError,https://doi.org/10.30630/joiv.2.2.58,0,2026-11-24
+F3cfaf34,pdf,https://www.mdpi.com/1999-5903/18/1/53/pdf,95535,2026-11-24
+F3d24fc0,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/48b87ea017a8e22309aab96833f77acfef2c6a4f,0,2026-11-24
+F3d7c2c7,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.jss.2020.110633,0,2026-11-24
+F3d84572,falha: HTTP 403,https://doi.org/10.1201/9781003688549-4,0,2026-11-24
+F3ddc21a,falha: HTTP 404,http://repositorio.utfpr.edu.br/jspui/handle/1/41234,0,2026-11-24
+F3dee78e,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/652310a934d95b377692196d51af4b431986df98,0,2026-11-24
+F3e075a7,pdf,http://www.mecs-press.org/ijitcs/ijitcs-v8-n12/IJITCS-V8-N12-7.pdf,42219,2026-11-24
+F3e36cfc,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/53c47a4f79971a8dc97cbf3db9a04028eda3f1c5,0,2026-11-24
+F3ea790a,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/0b2b8ef1da5352ad01d98cfc0bae7cb2723dd16d,0,2026-11-24
+F3f43397,pdf,https://isprs-annals.copernicus.org/articles/X-4-W5-2024/137/2024/isprs-annals-X-4-W5-2024-137-2024.pdf,48461,2026-11-24
+F3fadea2,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/ce85195661c0c87ba843a1b209f32bf3737df7b3,0,2026-11-24
+F40bdec7,falha: erro URLError,https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=025242940&sequence=000003&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA,0,2026-11-24
+F417d590,falha: HTTP 403,https://doi.org/10.1145/3766671.3766877,0,2026-11-24
+F4197fc3,pdf,https://repositorio.inesctec.pt/server/api/core/bitstreams/254a89d3-503f-4656-9718-4dff383d054c/content,159197,2026-11-24
+F41c2ad6,falha: sem endereço,,0,2026-11-24
+F41e6e2f,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.24282172,0,2026-11-25
+F422e342,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.23410157,0,2026-11-24
+F428ae2f,pdf,https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1819991/pdf,113848,2026-11-24
+F4430808,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/3ae6c43ddd06a35154f1613f1ede18a60282d67a,0,2026-11-24
+F45a67b2,falha: só a página do editor ou o resumo,https://ir.lib.vntu.edu.ua/handle/123456789/51550,0,2026-11-24
+F461e079,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/beab79b514b4b27db9343b2180e4d1d2d924ff65,0,2026-11-24
+F46ac64d,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/8c46999461a5c0bccec3d1f65b538f370603bcbd,0,2026-11-24
+F46d9d38,falha: HTTP 403,https://doi.org/10.14778/2733004.2733057,0,2026-11-24
+F4724a58,pdf,https://eastpublication.com/index.php/ejcs/article/download/76/34,22586,2026-11-24
+F47f955a,pdf,https://arxiv.org/pdf/2608.01459,65973,2026-11-24
+F48107ce,pdf,https://ieeexplore.ieee.org/ielx7/6287639/8948470/09116940.pdf,53291,2026-11-24
+F486387f,falha: HTTP 403,https://doi.org/10.14778/3685800.3685875,0,2026-11-24
+F48714d6,falha: sem endereço,,0,2026-11-24
+F48773b3,pdf,https://bdm.ufmt.br/bitstream/1/267/1/TCCP_2017_Cleiton%20Vitor%20Fernandes.pdf,101446,2026-11-24
+F49b22a9,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.17607985,0,2026-11-24
+F49b99ce,pdf,https://ejournal.uigm.ac.id/index.php/IG/article/download/7316/3129,43910,2026-11-24
+F49d0d4e,falha: sem endereço,,0,2026-11-24
+F49d8480,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/04fd232fbd4db205436a44afad3d8b2b56891a7b,0,2026-11-24
+F4aeaead,falha: só a página do editor ou o resumo,https://cyberleninka.ru/article/n/sravnitelnyy-analiz-proizvoditelnosti-sql-i-nosql-subd/pdf,0,2026-11-24
+F4b07e2b,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/0b38d6d4394058b99f334d902a25462270285cfc,0,2026-11-24
+F4b5bb81,falha: text/html; charset=utf-8,https://doi.org/10.5281/zenodo.23463205,0,2026-11-24
+F4b9d8ee,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/1caa280eacbb29ea4ef47f6987a1656617c06e93,0,2026-11-24
+F4c25351,falha: HTTP 403,https://doi.org/10.1145/3411564.3411629,0,2026-11-24
+F4c25ac8,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/cefa8a4c4a9346ff45ddf265df9af1349e34f26a,0,2026-11-24
+F4cc69c6,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-82636-8_6,0,2026-11-24
+F4d62eca,pdf,https://arxiv.org/pdf/2401.17482,45110,2026-11-24
+F4db5d91,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/4064bbd8d0648e10dce79605441bfd78a112ce45,0,2026-11-24
+F4dec923,pdf,http://www.iadisportal.org/components/com_booklibrary/ebooks/202015C029.pdf,15047,2026-11-24
+F4e291f1,falha: sem endereço,,0,2026-11-24
+F4f88ec2,falha: só a página do editor ou o resumo,https://doi.org/10.5121/ijdms.2017.9400,0,2026-11-24
+F4fdb0fa,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/0d548126f97414f014e7f5a7b3bcc91e6864c76d,0,2026-11-24
+F501fd60,falha: sem endereço,,0,2026-11-24
+F5029cf2,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/ebd1baa5e27795b7e11af323a2a6cc1a9a45fc37,0,2026-11-24
+F502a71f,falha: verificação contra robôs,https://doi.org/10.1109/bigdia60676.2023.10429609,0,2026-11-24
+F5131351,falha: só a página do editor ou o resumo,http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06240868?q=%5B%EB%B0%95%EC%8A%B9%EB%B2%94%C2%A7coldb%C2%A77%C2%A726%C2%A73%5D&Multimedia=0&SearchAuthor=%EB%B0%95%EC%8A%B9%EB%B2%94&isFullText=0&specificParam=0&SearchMethod=0&Sort=1&SortType=desc,0,2026-11-24
+F51398a1,falha: sem endereço,,0,2026-11-24
+F51bdd91,pdf,https://www.ijsr.net/archive/v13i11/MS241126103744.pdf,62902,2026-11-24
+F5229256,falha: HTTP 403,http://hdl.handle.net/10211.3/140416,0,2026-11-24
+F524aee0,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/8009037,0,2026-11-24
+F5268395,falha: erro URLError,https://doi.org/10.15623/ijret.2014.0315080,0,2026-11-24
+F53096b7,falha: HTTP 403,https://doi.org/10.52058/2786-6025-2026-4(58)-4118-4131,0,2026-11-24
+F53a760a,falha: sem endereço,,0,2026-11-24
+F53e88fd,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/901d55cc9ad2cb57a0a517bbbff2bd028c10da92,0,2026-11-24
+F54093e3,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/7095288b55def8475b8248d62e0be1eabc34d522,0,2026-11-24
+F5437ed3,falha: HTTP 403,https://doi.org/10.2139/ssrn.6301151,0,2026-11-24
+F546f303,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/70688edb8b5536eb96a6c24e6c6806c921c93b98,0,2026-11-24
+F5558147,falha: text/html; charset=UTF-8,https://www.semanticscholar.org/paper/af49e50b35cf700940a0c764e16b7db7d9763de0,0,2026-11-24
+F56571c2,falha: só a página do editor ou o resumo,https://doi.org/10.18522/2311-3103-2025-6-105-121,0,2026-11-24
+F5681aa5,falha: HTTP 403,https://doi.org/10.14778/3484224.3484232,0,2026-11-24
+F571b50b,pdf,https://www.mdpi.com/2072-4292/13/16/3208/pdf?version=1629855472,76424,2026-11-24
+F57dd29a,pdf,https://arxiv.org/pdf/2602.11443,112730,2026-11-24
+F5933f1b,falha: sem endereço,,0,2026-11-24
+F59d612c,falha: só a página do editor ou o resumo,https://doi.org/10.31891/2307-5732-2026-365-67,0,2026-11-24
+F59f4d3e,falha: só a página do editor ou o resumo,https://doi.org/10.24846/v28i2y201906,0,2026-11-24
+F5a220ee,pdf,https://www.mdpi.com/2220-9964/6/1/21/pdf?version=1484816605,69247,2026-11-24
+F5a33e47,falha: verificação contra robôs,https://doi.org/10.1109/icraie.2018.8710439,0,2026-11-24
+F5aacbb1,pdf,https://arxiv.org/pdf/2608.12812,23503,2026-11-24
+F5acac31,pdf,https://doi.org/10.22214/ijraset.2025.67101,30012,2026-11-24
+F5b4a227,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:his:diva-21370,0,2026-11-24
+F5bb4205,falha: só a página do editor ou o resumo,https://doi.org/10.59350/6jena-v1040,0,2026-11-24
+F5c4de13,falha: HTTP 403,https://doi.org/10.1145/3269206.3274269,0,2026-11-24
+F5e0e820,falha: verificação contra robôs,https://doi.org/10.1109/icssa70263.2026.11765829,0,2026-11-24
+F5e5b6a3,pdf,https://www.mdpi.com/2076-3417/12/13/6490/pdf?version=1656314810,64910,2026-11-24
+F5e5f6e3,falha: só a página do editor ou o resumo,https://doi.org/10.5703/1288284317069,0,2026-11-24
+F5e777e4,falha: verificação contra robôs,https://doi.org/10.1109/access.2025.3641384,0,2026-11-24
+F5edf19b,falha: só a página do editor ou o resumo,https://doi.org/10.5753/eradrs.2021.14771,0,2026-11-24
+F5f30401,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/9810936,0,2026-11-24
+F5f48803,falha: verificação contra robôs,https://doi.org/10.1109/mdm55031.2022.00087,0,2026-11-24
+F5fdb388,falha: HTTP 405,http://hdl.handle.net/10356/70573,0,2026-11-25
+F5fe6b9d,falha: verificação contra robôs,https://doi.org/10.1109/wincom62286.2024.10657040,0,2026-11-24
+F5fef0c7,pdf,https://arxiv.org/pdf/2605.06817,216213,2026-11-24
+F6074b94,html,https://doi.org/10.1007/978-3-319-46295-0_40,29501,2026-11-24
+F61442c5,falha: verificação contra robôs,https://doi.org/10.1109/wincom65874.2025.11313464,0,2026-11-24
+F616eeb4,falha: HTTP 403,https://doi.org/10.22028/d291-47861,0,2026-11-24
+F61c7f08,pdf,https://arxiv.org/pdf/2605.03275,22779,2026-11-24
+F627087c,falha: sem endereço,,0,2026-11-24
+F6298cd3,falha: verificação contra robôs,https://doi.org/10.1109/csci58124.2022.00125,0,2026-11-24
+F62deffa,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-29983-5_2,0,2026-11-24
+F63bea2e,falha: só a página do editor ou o resumo,https://doi.org/10.1007/s41324-016-0059-1,0,2026-11-24
+F6418455,pdf,https://www.mdpi.com/1999-5903/12/5/78/pdf?version=1589093495,84225,2026-11-24
+F649737b,falha: sem endereço,,0,2026-11-24
+F659627f,falha: só a página do editor ou o resumo,https://cyberleninka.ru/article/n/sravnitelnyy-analiz-realizatsii-modeli-klyuch-znachenie-v-postgresql-i-redis-otsenka-zaderzhek-i-propusknoy-sposobnosti,0,2026-11-24
+F65d9139,falha: sem endereço,,0,2026-11-24
+F662f75f,pdf,https://journals.mriindia.com/index.php/ijacte/article/download/1315/1269,46697,2026-11-24
+F66d3c99,falha: sem endereço,,0,2026-11-24
+F66e3185,falha: só a página do editor ou o resumo,https://doi.org/10.28925/2663-4023.2026.34.1327,0,2026-11-24
+F66eea38,falha: HTTP 403,https://doi.org/10.1145/3323214,0,2026-11-24
+F6719175,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.20846079,0,2026-11-25
+F682203e,falha: verificação contra robôs,https://doi.org/10.1109/dta.2015.14,0,2026-11-24
+F6827d3d,pdf,https://arxiv.org/pdf/2608.15994,80338,2026-11-24
+F687fb47,pdf,https://arxiv.org/pdf/2301.01095,117074,2026-11-24
+F68c4155,falha: HTTP 403,https://doi.org/10.59535/jece.v2i1.257,0,2026-11-24
+F691b23a,pdf,https://www.mdpi.com/2073-431X/15/5/282/pdf?version=1777453639,107995,2026-11-24
+F6986a01,pdf,https://etasr.com/index.php/ETASR/article/download/10620/5153,34789,2026-11-24
+F69fe177,falha: HTTP 403,https://doi.org/10.1145/3339311.3339320,0,2026-11-24
+F6a273f9,falha: só a página do editor ou o resumo,https://doi.org/10.5121/ijdms.2017.9100,0,2026-11-24
+F6a79fd8,falha: HTTP 403,https://doi.org/10.29121/granthaalayah.v7.i7.2019.777,0,2026-11-24
+F6aea25a,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-58274-0_13,0,2026-11-24
+F6b0e205,falha: verificação contra robôs,http://dx.doi.org/10.1109/iceccme57830.2023.10253446,0,2026-11-24
+F6b436a9,falha: HTTP 429,https://doi.org/10.4018/ijaci.2019010101,0,2026-11-24
+F6c2f89b,pdf,http://ijece.iaescore.com/index.php/IJECE/article/download/22577/14700,77517,2026-11-24
+F6d0e987,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.24359723,0,2026-11-24
+F6d4d71c,falha: text/html; charset=utf-8,https://doi.org/10.13053/cys-24-4-3292,0,2026-11-24
+F6e9ccd6,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-15-3242-9_15,0,2026-11-24
+F6ebc2d4,html,https://doi.org/10.69849/revistaft/pa10202410281113,24001,2026-11-24
+F6edd0b8,pdf,https://globalmainstreamjournal.com/index.php/IJMISDS/article/download/208/173,72315,2026-11-24
+F6ee54e6,falha: sem endereço,,0,2026-11-24
+F6fc91e3,falha: sem endereço,,0,2026-11-24
+F700b25a,falha: HTTP 403,https://doi.org/10.1145/2882903.2903731,0,2026-11-24
+F702610c,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-032-14964-0_20,0,2026-11-24
+F704c7aa,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-82636-8_2,0,2026-11-24
+F71c59c3,falha: sem endereço,,0,2026-11-24
+F72227fe,falha: HTTP 403,https://doi.org/10.1145/2345316.2345346,0,2026-11-24
+F72bb7f0,falha: HTTP 403,https://doi.org/10.18260/1-2-1153-54263,0,2026-11-24
+F72c4b84,pdf,https://iopscience.iop.org/article/10.1088/1757-899X/263/4/042055/pdf,28632,2026-11-24
+F7369e55,falha: sem endereço,,0,2026-11-24
+F7383561,falha: só a página do editor ou o resumo,https://doi.org/10.5753/bresci.2024.244119,0,2026-11-24
+F74387fb,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.20464384,0,2026-11-24
+F74cdb90,falha: sem endereço,,0,2026-11-24
+F74d644b,falha: verificação contra robôs,https://doi.org/10.1109/icrest51555.2021.9331044,0,2026-11-24
+F754d7f9,falha: sem endereço,,0,2026-11-24
+F75dedb7,falha: só a página do editor ou o resumo,https://doi.org/10.58532/nbennurv6b3401c15,0,2026-11-24
+F769af34,falha: text/html; charset=utf-8,http://hdl.handle.net/10400.22/31059,0,2026-11-24
+F76f5450,falha: HTTP 404,https://doi.org/10.33107/ubt-ic.2019.256,0,2026-11-24
+F7763bcd,falha: sem endereço,,0,2026-11-24
+F77cb840,falha: HTTP 404,http://repositorio.utfpr.edu.br/jspui/handle/1/4718,0,2026-11-24
+F77e8aba,pdf,https://www.mdpi.com/2078-2489/13/4/190/pdf?version=1649664451,53487,2026-11-24
+F7822a4e,falha: sem endereço,,0,2026-11-24
+F7836092,pdf,https://www.ijirmps.org/papers/2021/3/232851.pdf,72141,2026-11-24
+F7960b5a,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-75420-8_4,0,2026-11-24
+F79b90d8,falha: text/html;charset=UTF-8,https://doi.org/10.15199/48.2023.11.02,0,2026-11-24
+F7a20ed0,pdf,http://thesai.org/Downloads/Volume13No5/Paper_99-Revisiting_Polyglot_Persistence_From_Principles_to_Practice.pdf,62156,2026-11-24
+F7a23352,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-97-3745-1_12,0,2026-11-24
+F7a387b7,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.future.2022.05.012,0,2026-11-24
+F7a4b6f7,falha: verificação contra robôs,https://doi.org/10.1109/bigdata.2017.8258324,0,2026-11-24
+F7a66b0d,pdf,https://doi.org/10.22364/bjmc.2020.8.4.06,24700,2026-11-24
+F7a79d4f,pdf,http://www.cattell.net/datastores/Datastores.pdf,72619,2026-11-24
+F7ae2054,falha: sem endereço,,0,2026-11-24
+F7af7bea,falha: text/html; charset=utf-8,https://doi.org/10.5220/0012089200003541,0,2026-11-24
+F7b78807,falha: HTTP 404,http://repositorio.utfpr.edu.br/jspui/handle/1/33263,0,2026-11-24
+F7c9870a,falha: HTTP 403,https://doi.org/10.1145/1721654.1721659,0,2026-11-24
+F7cb2691,pdf,https://repositum.tuwien.at/bitstream/20.500.12708/227729/1/Strobl%20Sebastian%20-%202026%20-%20Internet%20Measurements%20A%20study%20on%20efficient%20long-term...pdf,138889,2026-11-24
+F7d766de,pdf,https://periodicos.utfpr.edu.br/rbgeo/article/download/15927/9805,59282,2026-11-24
+F7e4d72e,falha: text/html; charset=utf-8,https://doi.org/10.5220/0011018300003200,0,2026-11-24
+F7e6e468,falha: sem endereço,,0,2026-11-24
+F7ff9da6,pdf,http://arxiv.org/pdf/1901.08304,48276,2026-11-24
+F8003918,pdf,https://doi.org/10.32782/2663-5941/2026.1.2,1898527,2026-11-24
+F80b00d7,pdf,http://aircconline.com/ijdms/V10N6/10618ijdms01.pdf,42618,2026-11-24
+F80b45c6,falha: só a página do editor ou o resumo,https://doi.org/10.18429/jacow-icalepcs2015-wepgf052,0,2026-11-24
+F80e229e,falha: HTTP 403,https://doi.org/10.1145/2095536.2095583,0,2026-11-24
+F80ee422,pdf,https://doi.org/10.5121/ijdms.2017.9601,52173,2026-11-24
+F80fc4aa,falha: sem endereço,,0,2026-11-24
+F8103c31,pdf,https://doi.org/10.48786/edbt.2027.05,83967,2026-11-25
+F816c2a2,html,https://doi.org/10.1007/978-3-030-43506-6_7,41756,2026-11-24
+F81bc41e,pdf,https://arxiv.org/pdf/1208.4166,69807,2026-11-24
+F824b324,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-19-7874-6_68,0,2026-11-24
+F82a4cf8,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/7027627,0,2026-11-24
+F82eae29,falha: HTTP 403,https://doi.org/10.1145/3828183.3828345,0,2026-11-24
+F83046f4,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:his:diva-15482,0,2026-11-24
+F835a23a,falha: sem endereço,,0,2026-11-24
+F83f9761,pdf,https://rfos.fon.bg.ac.rs/bitstream/123456789/3134/1/A%20SYSTEMATIC%20REVIEW%20OF%20VECTOR%20DATABASE%20USE%20IN%20RETRIEVAL-AUGMENTED%20GENERATION%20FOR%20LLM-BASED%20EDUCATIONAL%20PLATFORMS.pdf,24597,2026-11-25
+F8416dcf,falha: verificação contra robôs,https://doi.org/10.1109/elit61488.2023.10310719,0,2026-11-24
+F844aa6a,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/10147153,0,2026-11-24
+F84d3d9b,falha: verificação contra robôs,https://doi.org/10.1109/meco70748.2026.11579246,0,2026-11-24
+F853ed91,pdf,https://arxiv.org/pdf/2301.01095,117074,2026-11-24
+F85c499f,falha: HTTP 403,https://doi.org/10.32877/bt.v8i2.3198,0,2026-11-24
+F861296e,falha: só a página do editor ou o resumo,https://doi.org/10.14311/gi.7.3,0,2026-11-24
+F861e0ce,falha: sem endereço,,0,2026-11-24
+F861f034,falha: verificação contra robôs,https://doi.org/10.1109/icces.2014.7030935,0,2026-11-24
+F866778d,falha: verificação contra robôs,https://doi.org/10.1109/icics49469.2020.239513,0,2026-11-24
+F86c2237,falha: só a página do editor ou o resumo,https://doi.org/10.1007/s12518-013-0104-x,0,2026-11-24
+F86c76e6,falha: HTTP 403,https://doi.org/10.1145/2814710.2814713,0,2026-11-24
+F872d1ea,falha: verificação contra robôs,https://doi.org/10.1109/sgre53517.2022.9774225,0,2026-11-24
+F876758d,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.datak.2021.101950,0,2026-11-24
+F87b1557,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-60952-8_5,0,2026-11-24
+F89ecc34,falha: sem endereço,,0,2026-11-24
+F8a8ae7d,falha: só a página do editor ou o resumo,https://doi.org/10.1007/s10619-021-07322-5,0,2026-11-24
+F8b61602,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.18759185,0,2026-11-25
+F8c005ef,falha: sem endereço,,0,2026-11-24
+F8c9a34f,falha: HTTP 403,https://doi.org/10.1145/3685980.3685984,0,2026-11-24
+F8d75d8c,falha: HTTP 403,https://doi.org/10.1145/2498328.2500047,0,2026-11-24
+F8d8956d,falha: sem endereço,,0,2026-11-24
+F8e3c30e,pdf,https://iopscience.iop.org/article/10.1088/1757-899X/1339/1/012007/pdf,31291,2026-11-24
+F8e96291,falha: text/html; charset=utf-8,https://digi.lib.ttu.ee/i/?2983,0,2026-11-24
+F8e9c31d,falha: só a página do editor ou o resumo,https://doi.org/10.14529/cmse200406,0,2026-11-24
+F8ecdc27,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.19647088,0,2026-11-25
+F8ef37ce,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.5541640,0,2026-11-24
+F8ef7ec1,falha: text/html; charset=utf-8,https://doi.org/10.5281/zenodo.23481288,0,2026-11-24
+F8f261e1,falha: sem endereço,,0,2026-11-24
+F8f97c8e,pdf,https://www.int-arch-photogramm-remote-sens-spatial-inf-sci.net/XLII-2-W13/1531/2019/isprs-archives-XLII-2-W13-1531-2019.pdf,38714,2026-11-24
+F8faa566,falha: verificação contra robôs,https://doi.org/10.1109/iisa59645.2023.10345871,0,2026-11-24
+F904c256,falha: verificação contra robôs,https://doi.org/10.1109/ri2c51727.2021.9559822,0,2026-11-24
+F9053acc,falha: sem endereço,,0,2026-11-24
+F90ef595,falha: erro URLError,https://doi.org/10.24143/2072-9502-2026-2-41-52,0,2026-11-24
+F90fddd0,falha: verificação contra robôs,https://doi.org/10.1109/sist58284.2023.10223568,0,2026-11-24
+F9108ce5,falha: HTTP 403,https://doi.org/10.1145/2588555.2595628,0,2026-11-24
+F9146c83,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-51982-6_25,0,2026-11-25
+F91b1ade,falha: sem endereço,,0,2026-11-24
+F91cf4df,pdf,https://ph.pollub.pl/index.php/jcsi/article/download/7260/5020,31730,2026-11-24
+F91d8327,pdf,https://www.mdpi.com/2076-3417/10/23/8524/pdf,85398,2026-11-24
+F926f10d,falha: só a página do editor ou o resumo,https://repository.kpi.kharkov.ua/handle/KhPI-Press/97618,0,2026-11-24
+F9328501,falha: só a página do editor ou o resumo,https://doi.org/10.2991/mbdasm-19.2019.14,0,2026-11-24
+F9342b3c,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.jbi.2016.10.015,0,2026-11-24
+F93674a0,falha: verificação contra robôs,https://doi.org/10.3390/electronics15225209,0,2026-11-24
+F93688c6,falha: só a página do editor ou o resumo,https://doi.org/10.1201/9781003674818-17,0,2026-11-24
+F9391ea3,falha: sem endereço,,0,2026-11-24
+F93d0b98,falha: verificação contra robôs,https://hal.science/hal-05764420v1,0,2026-11-24
+F93d14e9,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-11404-6_2,0,2026-11-24
+F943bc86,falha: HTTP 429,https://doi.org/10.4018/jdm.321756,0,2026-11-24
+F945b7b6,falha: HTTP 403,https://doi.org/10.3233/web-160344,0,2026-11-24
+F94709f6,pdf,https://actainnovations.com/index.php/pub/article/download/3128/1703,60664,2026-11-24
+F95d1140,falha: só a página do editor ou o resumo,https://doi.org/10.2478/pcr-2019-0014,0,2026-11-24
+F95d5802,falha: só a página do editor ou o resumo,https://digitalcommons.wayne.edu/oa_theses/327,0,2026-11-24
+F95e5ec6,falha: text/html;charset=UTF-8,https://doi.org/10.1016/bs.adcom.2017.08.003,0,2026-11-24
+F96616f7,falha: verificação contra robôs,https://doi.org/10.1109/cascon66301.2025.00050,0,2026-11-24
+F96a4619,falha: sem endereço,,0,2026-11-24
+F96a9f19,pdf,https://aijcst.org/index.php/aijcst/article/download/305/287,26516,2026-11-24
+F9703f1b,pdf,https://www.amresearchjournal.com/index.php/Journal/article/download/697/730,56780,2026-11-24
+F9754da8,falha: só a página do editor ou o resumo,http://cidrdb.org/cidr2017/gongshow/abstracts/cidr2017_20.pdf,0,2026-11-24
+F97e3fdc,falha: só a página do editor ou o resumo,https://doi.org/10.1007/s13222-015-0194-1,0,2026-11-24
+F986b377,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.18084838,0,2026-11-24
+F98cd11a,falha: verificação contra robôs,https://doi.org/10.1109/miltechs.2015.7153736,0,2026-11-24
+F9a93831,falha: verificação contra robôs,https://doi.org/10.1109/asea.2015.19,0,2026-11-24
+F9b73a97,falha: HTTP 403,https://doi.org/10.14778/3554821.3554891,0,2026-11-24
+F9c1a6aa,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-27908-9,0,2026-11-24
+F9c9e374,falha: text/html; charset=utf-8,https://doi.org/10.5281/zenodo.23185865,0,2026-11-24
+F9e1f6e6,falha: HTTP 404,http://repositorio.utfpr.edu.br/jspui/handle/1/19842,0,2026-11-24
+F9e54e7d,pdf,https://www.ijcttjournal.org/2025/Volume-73/Issue-3/IJCTT-V73I3P113.pdf,50824,2026-11-24
+F9eb3d9e,falha: verificação contra robôs,https://doi.org/10.3390/info10040141,0,2026-11-24
+F9facc3e,falha: só a página do editor ou o resumo,http://resolver.tudelft.nl/uuid:7f9209f7-248f-4c93-9ba3-5866655e6040,0,2026-11-24
+F9fc6789,falha: verificação contra robôs,https://doi.org/10.1109/iitcee67948.2026.11394158,0,2026-11-24
+Fa194340,falha: erro URLError,http://repositorio.roca.utfpr.edu.br/jspui/handle/1/7402,0,2026-11-24
+Fa29870c,pdf,https://jbdai.org/index.php/JBDAI/article/download/80/34,53234,2026-11-24
+Fa2b6e59,falha: text/html; charset=UTF-8,https://hdl.handle.net/1920/11656,0,2026-11-24
+Fa2ef3d9,falha: HTTP 403,https://doi.org/10.1145/1978542.1978546,0,2026-11-24
+Fa33f765,pdf,https://link.springer.com/content/pdf/10.1007/978-3-032-18765-9_5.pdf,83038,2026-11-24
+Fa3818e7,falha: sem endereço,,0,2026-11-24
+Fa3d4d10,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:hj:diva-43763,0,2026-11-24
+Fa3e32a9,falha: HTTP 403,https://doi.org/10.1145/2366316.2366319,0,2026-11-24
+Fa4362b1,falha: sem endereço,,0,2026-11-24
+Fa44ea2e,falha: só a página do editor ou o resumo,https://doi.org/10.35784/jcsi.6688,0,2026-11-24
+Fa48bccd,falha: sem endereço,,0,2026-11-24
+Fa50a508,falha: só a página do editor ou o resumo,https://doi.org/10.46973/0201-727x_2026_3_258,0,2026-11-24
+Fa5315e6,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-642-39467-6_14,0,2026-11-24
+Fa57dccc,falha: erro URLError,http://www.nusl.cz/ntk/nusl-782592,0,2026-11-24
+Fa5eec8a,falha: verificação contra robôs,https://doi.org/10.23919/cisti.2017.7975999,0,2026-11-24
+Fa643fa6,falha: erro URLError,https://doi.org/10.2298/csis241024034b,0,2026-11-24
+Fa68c018,falha: sem endereço,,0,2026-11-24
+Fa718373,pdf,https://doi.org/10.22214/ijraset.2021.39263,15229,2026-11-24
+Fa828a3f,falha: verificação contra robôs,https://doi.org/10.1109/icaecc.2014.7002444,0,2026-11-24
+Fa8bc116,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-032-23241-0_5,0,2026-11-24
+Fa908113,falha: verificação contra robôs,https://doi.org/10.1109/roedunet64292.2024.10722556,0,2026-11-24
+Fa98e62e,falha: sem endereço,,0,2026-11-24
+Fa9b8632,pdf,https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-019-0262-8,41232,2026-11-24
+Fa9d6f96,falha: só a página do editor ou o resumo,https://doi.org/10.1134/s1064562426700018,0,2026-11-24
+Fab0d3ae,pdf,https://rsdjournal.org/rsd/article/download/49768/38931,84421,2026-11-24
+Fab98db7,falha: sem endereço,,0,2026-11-24
+Fabe791d,pdf,http://www.aimspress.com/aimspress-data/era/2026/12/PDF/era-34-12-397.pdf,71996,2026-11-24
+Fac11c5c,falha: verificação contra robôs,https://doi.org/10.1109/icsitech49800.2020.9392041,0,2026-11-24
+Fac78d49,falha: text/html; charset=utf-8,https://journal.kasu.edu.ng/index.php/kjms/article/download/474/389,0,2026-11-24
+Fac94770,pdf,https://doi.org/10.5441/002/edbt.2017.80,21882,2026-11-24
+Faccb8f9,falha: erro URLError,https://doi.org/10.5753/erbd.2025.7340,0,2026-11-24
+Facee5b0,falha: HTTP 403,https://doi.org/10.30645/kesatria.v6i1.561,0,2026-11-24
+Fad02754,falha: só a página do editor ou o resumo,https://doi.org/10.5121/ijdms.2017.9200,0,2026-11-24
+Fad50371,pdf,https://arxiv.org/pdf/2310.11703,129152,2026-11-24
+Faf90b3c,falha: sem endereço,,0,2026-11-24
+Fafa9192,pdf,https://ijecs.in/index.php/ijecs/article/view/5556/5556,17476,2026-11-24
+Faff9d8a,falha: text/html;charset=UTF-8,http://ch.whu.edu.cn/en/article/doi/10.13203/j.whugis20140774,0,2026-11-24
+Fb03adc9,falha: sem endereço,,0,2026-11-24
+Fb05b66e,falha: verificação contra robôs,https://doi.org/10.1109/iceccme55909.2022.9988333,0,2026-11-24
+Fb112318,falha: verificação contra robôs,https://doi.org/10.1109/icces63552.2024.10859633,0,2026-11-24
+Fb113b12,pdf,https://ijirt.org/publishedpaper/IJIRT206592_PAPER.pdf,33252,2026-11-25
+Fb177fa2,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-22849-5_14,0,2026-11-24
+Fb1dabb2,falha: sem endereço,,0,2026-11-24
+Fb25f6f3,pdf,https://ijci.uoitc.edu.iq/index.php/ijci/article/download/684/295,46264,2026-11-24
+Fb2fb6a1,falha: erro URLError,https://doi.org/10.5753/sbbd.2021.17899,0,2026-11-24
+Fb36f243,pdf,https://www.researchsquare.com/article/rs-10065662/latest.pdf,68192,2026-11-24
+Fb42dba1,falha: text/html; charset=utf-8,http://cds.cern.ch/record/2846240,0,2026-11-24
+Fb4d15dd,falha: text/html; charset=utf-8,https://doi.org/10.5220/0015194100004091,0,2026-11-24
+Fb4e639d,falha: só a página do editor ou o resumo,https://doi.org/10.1088/1748-0221/18/12/p12015,0,2026-11-24
+Fb4eebfb,pdf,https://arxiv.org/pdf/2405.02506,21594,2026-11-24
+Fb6bf5df,falha: verificação contra robôs,https://doi.org/10.1109/ficloud62933.2024.00045,0,2026-11-24
+Fb7da575,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-658-24549-8,0,2026-11-24
+Fb80382d,falha: text/html; charset=utf-8,https://hdl.handle.net/11300/31632,0,2026-11-24
+Fb8bd13d,falha: só a página do editor ou o resumo,https://doi.org/10.46299/isg.2026.mono.tech.2.4.1,0,2026-11-24
+Fb8cb7e7,falha: sem endereço,,0,2026-11-24
+Fb8fe9a2,falha: HTTP 403,https://doi.org/10.1145/3312614.3312637,0,2026-11-24
+Fb96c20b,falha: verificação contra robôs,https://doi.org/10.1109/bigdata.2017.8257934,0,2026-11-24
+Fb99a963,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.19763839,0,2026-11-24
+Fb9a325f,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-14177-6_2,0,2026-11-24
+Fb9dddcb,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.21660774,0,2026-11-25
+Fb9df123,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-64474-5_39,0,2026-11-24
+Fba6d399,falha: só a página do editor ou o resumo,https://doi.org/10.24002/jbi.v8i2.1079,0,2026-11-24
+Fbaff847,falha: sem endereço,,0,2026-11-24
+Fbb9b53b,falha: verificação contra robôs,https://doi.org/10.1109/ice3is66769.2025.11281116,0,2026-11-24
+Fbbd3dbb,pdf,https://doisrpska.nub.rs/index.php/ZREFB/article/download/10189/9847,44332,2026-11-24
+Fbc3a2fb,pdf,https://aircconline.com/ijdms/V10N6/10618ijdms01.pdf,42618,2026-11-24
+Fbc5fde0,pdf,https://link.springer.com/content/pdf/10.1007%2F978-3-030-50426-7_28.pdf,30794,2026-11-24
+Fbc87647,pdf,https://journal.hmjournals.com/index.php/IJITC/article/download/4820/3393,39534,2026-11-24
+Fbd428d2,falha: só a página do editor ou o resumo,https://doi.org/10.5753/sbbd.2024.240532,0,2026-11-24
+Fbe394f8,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.23489070,0,2026-11-24
+Fbead352,falha: HTTP 403,https://doi.org/10.1093/nsr/nwt020,0,2026-11-24
+Fbeb057c,falha: sem endereço,,0,2026-11-24
+Fbebd2a4,pdf,https://aclanthology.org/2025.emnlp-industry.33.pdf,37522,2026-11-24
+Fbf3cb4f,falha: HTTP 418,https://doi.org/10.5821/dissertation-2117-413897,0,2026-11-24
+Fbf9af0d,falha: sem endereço,,0,2026-11-24
+Fbfc59c4,pdf,https://www.ijesrt.com/index.php/J-ijesrt/article/download/293/227,32973,2026-11-24
+Fc09ce5e,pdf,https://doi.org/10.5121/ijdms.2018.10601,42618,2026-11-24
+Fc09d578,falha: só a página do editor ou o resumo,https://doi.org/10.1007/979-8-8688-1826-4_5,0,2026-11-24
+Fc0e9172,falha: só a página do editor ou o resumo,https://bibdigital.epn.edu.ec/handle/15000/27618,0,2026-11-24
+Fc109582,falha: só a página do editor ou o resumo,https://doi.org/10.23939/jcpee2025.02.021,0,2026-11-24
+Fc1d15cb,falha: sem endereço,,0,2026-11-24
+Fc2fd395,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-99-0333-7_7,0,2026-11-24
+Fc401c87,falha: só a página do editor ou o resumo,https://doi.org/10.5626/jok.2016.43.12.1385,0,2026-11-24
+Fc41697e,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-16181-1_57,0,2026-11-24
+Fc435bd6,falha: sem endereço,,0,2026-11-24
+Fc49ac68,falha: sem endereço,,0,2026-11-24
+Fc49d820,pdf,https://arxiv.org/pdf/2309.11322,45965,2026-11-24
+Fc4d61a7,pdf,https://arxiv.org/pdf/1901.08304,48276,2026-11-24
+Fc5c27a0,falha: sem endereço,,0,2026-11-24
+Fc5da032,pdf,https://www.espjournals.org/IJACT/2024/Volume2-Issue4/IJACT-V2I4P118.pdf,36986,2026-11-24
+Fc681aef,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.18107915,0,2026-11-24
+Fc68d88a,pdf,https://science.lpnu.ua/sites/default/files/journal-paper/2026/may/42793/15osiichuk-acps-11-185-90.pdf,29462,2026-11-24
+Fc736275,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-42529-5_26,0,2026-11-24
+Fc75fb5c,falha: verificação contra robôs,https://doi.org/10.1109/clei.2018.00062,0,2026-11-24
+Fc782bbf,falha: sem endereço,,0,2026-11-24
+Fc7f1c6c,pdf,https://doi.org/10.12948/issn14531305/17.2.2013.04,63098,2026-11-24
+Fc82461e,falha: só a página do editor ou o resumo,https://doi.org/10.30574/wjaets.2025.15.1.0193,0,2026-11-24
+Fc88292e,falha: HTTP 403,https://doi.org/10.13140/rg.2.2.34717.27366,0,2026-11-24
+Fc8eb78a,falha: sem endereço,,0,2026-11-24
+Fca0494f,falha: só a página do editor ou o resumo,https://doi.org/10.32782/2663-5941/2026.1.2/56,0,2026-11-24
+Fcaadab9,falha: text/html;charset=UTF-8,https://doi.org/10.1016/j.compind.2020.103257,0,2026-11-24
+Fcb92ce8,falha: text/html; charset=utf-8,https://doi.org/10.5281/zenodo.22784502,0,2026-11-25
+Fcb95140,pdf,https://jart.icat.unam.mx/index.php/jart/article/download/1169/905,46478,2026-11-24
+Fcc5ee08,falha: sem endereço,,0,2026-11-24
+Fcc8f8aa,pdf,https://arxiv.org/pdf/2310.14021,113658,2026-11-24
+Fcd310dc,falha: verificação contra robôs,https://doi.org/10.1109/infosci.2016.7845291,0,2026-11-24
+Fcdba745,falha: sem endereço,,0,2026-11-24
+Fcdbeb62,pdf,https://sol.sbc.org.br/journals/index.php/jidm/article/download/2513/2025,54148,2026-11-24
+Fce9840f,falha: verificação contra robôs,https://doi.org/10.1109/icit58233.2024.10540811,0,2026-11-24
+Fcf0b246,pdf,https://worldcometresearchgroup.com/index.php/ijadsmc/article/download/150/140,45103,2026-11-24
+Fcf32b36,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.22076089,0,2026-11-25
+Fcf446a7,falha: verificação contra robôs,https://doi.org/10.1109/pacrim.2013.6625441,0,2026-11-24
+Fcf4fb6e,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-84924-5_5,0,2026-11-24
+Fcfb42af,pdf,https://revistas.udistrital.edu.co/index.php/tia/article/download/8771/pdf,18239,2026-11-24
+Fcfc5ae9,falha: verificação contra robôs,https://doi.org/10.20944/preprints202611.1473.v1,0,2026-11-24
+Fcfd5bd3,falha: só a página do editor ou o resumo,https://www.amazon.com/RDBMS-vs-ORDBMS-NoSQL/dp/3659680974,0,2026-11-24
+Fd00ad3d,falha: HTTP 403,https://doi.org/10.1145/3555776.3577645,0,2026-11-24
+Fd12c498,falha: HTTP 403,https://doi.org/10.22541/au.172498858.84181818/v1,0,2026-11-24
+Fd17a76c,falha: sem endereço,,0,2026-11-24
+Fd1effd9,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.23046736,0,2026-11-25
+Fd1f54fc,falha: text/html; charset=utf-8,https://sol.sbc.org.br/index.php/erbd/article/view/3043,0,2026-11-24
+Fd291d41,falha: HTTP 403,https://doi.org/10.30929/1995-0519.2019.6.60-67,0,2026-11-24
+Fd2b0210,falha: só a página do editor ou o resumo,https://doi.org/10.30574/wjarr.2025.25.2.0586,0,2026-11-24
+Fd407d08,falha: sem endereço,,0,2026-11-24
+Fd4211f0,pdf,https://ijiee.org/index.php/ijiee/article/download/1054/1032,38095,2026-11-24
+Fd43af6f,falha: sem endereço,,0,2026-11-24
+Fd4a8d45,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-032-21499-7_11,0,2026-11-25
+Fd56c023,falha: HTTP 403,https://doi.org/10.1145/3318464.3389732,0,2026-11-24
+Fd6227d3,falha: verificação contra robôs,https://doi.org/10.1109/cloud.2012.18,0,2026-11-24
+Fd7cbea4,html,https://doi.org/10.1007/978-3-319-46547-0_10,49609,2026-11-24
+Fd807270,falha: verificação contra robôs,https://doi.org/10.1109/cais.2018.8441979,0,2026-11-24
+Fd864658,falha: só a página do editor ou o resumo,https://doi.org/10.59350/1fkt7-e7492,0,2026-11-24
+Fda2dd98,falha: text/html,https://osf.io/qbd27,0,2026-11-24
+Fda9e2a7,pdf,https://arxiv.org/pdf/2509.08014,38346,2026-11-24
+Fdb45f16,falha: verificação contra robôs,https://doi.org/10.1109/icccnt.2013.6726734,0,2026-11-24
+Fdc6d42a,pdf,https://doi.org/10.51219/jaimld/utpal-barma/633,52512,2026-11-24
+Fdc79894,falha: erro URLError,http://dx.doi.org/10.5753/erbd.2024.238848,0,2026-11-24
+Fdcd5480,falha: sem endereço,,0,2026-11-24
+Fdce9d87,pdf,https://arxiv.org/pdf/2308.14963,32984,2026-11-24
+Fdcfc469,falha: sem endereço,,0,2026-11-24
+Fdd46fbe,falha: verificação contra robôs,https://doi.org/10.1109/bigdata.2018.8622589,0,2026-11-24
+Fdd604e6,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-032-29627-6_6,0,2026-11-24
+Fdd6beed,pdf,https://arxiv.org/pdf/2504.14322,76609,2026-11-24
+Fdda7bad,falha: só a página do editor ou o resumo,http://hdl.handle.net/1842/10353,0,2026-11-24
+Fde454fa,pdf,https://arxiv.org/pdf/2508.02508,59356,2026-11-24
+Fdea736f,falha: só a página do editor ou o resumo,https://doi.org/10.58830/ozgur.pub1128.c4608,0,2026-11-24
+Fdeda0d9,falha: verificação contra robôs,https://ieeexplore.ieee.org/document/11277736,0,2026-11-24
+Fe0ae9de,falha: text/html,https://doi.org/10.1504/ijguc.2021.114820,0,2026-11-24
+Fe0cfa87,pdf,https://arxiv.org/pdf/2603.23710v1,96381,2026-11-24
+Fe156ecf,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-79150-6_56,0,2026-11-24
+Fe1f9e34,pdf,https://doi.org/10.5121/ijdkp.2025.15206,80039,2026-11-24
+Fe2249ad,falha: sem endereço,,0,2026-11-24
+Fe52d4ec,falha: sem endereço,,0,2026-11-24
+Fe58b8bf,falha: sem endereço,,0,2026-11-24
+Fe5a0574,falha: HTTP 403,https://doi.org/10.14778/3685800.3685911,0,2026-11-24
+Fe6365bc,falha: verificação contra robôs,https://doi.org/10.1109/icictm.2016.7890788,0,2026-11-24
+Fe65ee81,falha: só a página do editor ou o resumo,https://www.amazon.com/Data-Access-Highly-Scalable-Solutions-Persistence-ebook/dp/B00FJA11HW,0,2026-11-24
+Fe66fdcc,falha: erro URLError,http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-375338,0,2026-11-25
+Fe76e1b6,pdf,https://arxiv.org/pdf/2608.31027,83980,2026-11-24
+Fe7df001,falha: verificação contra robôs,https://doi.org/10.1109/acroset62108.2024.10743284,0,2026-11-24
+Fe81ae0f,falha: HTTP 403,https://doi.org/10.29121/shodhkosh.v5.i1.2024.5914,0,2026-11-24
+Fe89774c,pdf,https://www.mdpi.com/2504-2289/7/2/97/pdf?version=1686627571,179570,2026-11-24
+Fea01f14,falha: HTTP 403,https://doi.org/10.9734/ajrcos/2019/v4i230108,0,2026-11-24
+Feae127e,falha: HTTP 429,https://doi.org/10.4018/979-8-3373-1360-3.ch004,0,2026-11-24
+Feb0520a,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-95-8447-5_25,0,2026-11-24
+Feb98400,falha: sem endereço,,0,2026-11-24
+Febd6430,pdf,https://doi.org/10.18509/gbp.2019.64,23266,2026-11-24
+Fec4c345,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-72651-5_41,0,2026-11-24
+Fec76373,falha: verificação contra robôs,https://doi.org/10.1109/edge72783.2026.00032,0,2026-11-24
+Fec7cb0d,pdf,https://doi.org/10.56726/irjmets86067,50148,2026-11-24
+Fec97761,falha: HTTP 403,https://doi.org/10.1145/3318464.3386131,0,2026-11-24
+Fece2c2a,pdf,https://publikationen.bibliothek.kit.edu/1000151117/149771427,59880,2026-11-24
+Fed0ca60,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-981-19-2394-4_25,0,2026-11-24
+Fee20b0d,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-030-21803-4_82,0,2026-11-24
+Fee9c4a8,pdf,https://www.fugus-ijsgs.com.ng/index.php/ijsgs/article/download/644/420,22357,2026-11-24
+Fef0b911,falha: sem endereço,,0,2026-11-24
+Fef115e5,falha: verificação contra robôs,https://doi.org/10.1109/mpcon66082.2025.11256766,0,2026-11-24
+Fefd6455,falha: HTTP 403,https://crust.ust.edu.ua/handle/123456789/21799,0,2026-11-24
+Fefe1876,falha: só a página do editor ou o resumo,http://dx.doi.org/10.31979/etd.fvh4-xkxs,0,2026-11-24
+Fefeb8ff,pdf,https://arxiv.org/pdf/2504.18793,26575,2026-11-24
+Ff117bef,falha: HTTP 403,https://doi.org/10.1080/23270012.2019.1700401,0,2026-11-24
+Ff1c36ea,falha: text/html; charset=utf-8,https://doi.org/10.36962/etm21032024-04,0,2026-11-24
+Ff230c15,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-319-58274-0_12,0,2026-11-24
+Ff25ac8f,falha: só a página do editor ou o resumo,https://doi.org/10.18127/j19997493-202202-05,0,2026-11-24
+Ff2eb277,pdf,https://www.mdpi.com/2504-2289/10/2/66/pdf?version=1771582945,69717,2026-11-24
+Ff4df25d,falha: sem endereço,,0,2026-11-24
+Ff54b44b,falha: sem endereço,,0,2026-11-24
+Ff5d9c32,falha: verificação contra robôs,https://aaltodoc.aalto.fi/handle/123456789/47370,0,2026-11-24
+Ff5e531a,pdf,https://www.mdpi.com/2076-3417/12/12/6189/pdf?version=1655812136,138599,2026-11-24
+Ff656dd6,falha: só a página do editor ou o resumo,https://cyberleninka.ru/article/n/primenenie-vektornyh-baz-dannyh-dlya-semanticheskogo-poiska-po-tekstovym-dokumentam,0,2026-11-25
+Ff6cabfa,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-37717-4_13,0,2026-11-24
+Ff734064,pdf,https://www.mdpi.com/2073-431X/11/2/29/pdf?version=1645609455,93716,2026-11-24
+Ff88bfc5,falha: verificação contra robôs,https://doi.org/10.20944/preprints202410.1792.v1,0,2026-11-24
+Ff923dce,pdf,https://doi.org/10.30534/ijatcse/2025/021462025,24212,2026-11-24
+Ff97dc17,falha: só a página do editor ou o resumo,https://doi.org/10.25140/2411-5363-2022-3(29)-94-101,0,2026-11-24
+Ff9a678a,falha: verificação contra robôs,https://doi.org/10.1109/sisy71351.2026.11738543,0,2026-11-24
+Ff9e13f6,falha: verificação contra robôs,https://doi.org/10.1109/cloud.2014.86,0,2026-11-24
+Ff9f04f8,pdf,https://www.researchsquare.com/article/rs-7234064/latest.pdf,87199,2026-11-24
+Ffb966cd,falha: só a página do editor ou o resumo,https://doi.org/10.5281/zenodo.24026268,0,2026-11-25
+Ffca5809,falha: só a página do editor ou o resumo,https://doi.org/10.48550/arxiv.2606.24896,0,2026-11-24
+Ffcd6c68,falha: verificação contra robôs,https://doi.org/10.1109/acit53391.2021.9677042,0,2026-11-24
+Ffd26bec,falha: só a página do editor ou o resumo,https://doi.org/10.1007/s00450-016-0334-3,0,2026-11-24
+Ffd5b402,falha: sem endereço,,0,2026-11-24
+Ffd837e9,pdf,https://ijcjournal.org/InternationalJournalOfComputer/article/download/2476/920,31208,2026-11-24
+Ffdd10a4,falha: só a página do editor ou o resumo,https://doi.org/10.1007/978-3-031-91334-1_29,0,2026-11-24
+Fff37433,falha: só a página do editor ou o resumo,https://doi.org/10.58532/nbennuramls2b2c5,0,2026-11-24
+Fff54739,falha: verificação contra robôs,https://doi.org/10.1109/southeastcon63549.2026.11476662,0,2026-11-24

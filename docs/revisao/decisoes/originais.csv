@@ -1,0 +1,15 @@
+codigo,pagina_lida,original,situacao
+C4da3599,https://app.daily.dev/posts/the-reason-your-pgvector-benchmark-is-lying-to-you-deuqnlu3d,https://thenewstack.io/why-pgvector-benchmarks-lie/,duplicata de Cdbb1cea
+Cd8e69e9,https://app.daily.dev/posts/pgvector-vs-pinecone-vs-turbopuffer-vs-qdrant-2026--m1dot7ras,https://www.alexcloudstar.com/blog/vector-database-comparison-2026,texto do original obtido
+C43c194a,https://www.plushcap.com/content/confident-ai/blog/confident-ai-why-we-replaced-pinecone-with-pgvector,https://www.confident-ai.com/blog/why-we-replaced-pinecone-with-pgvector,duplicata de C68514c7
+Ca31d6ad,https://www.plushcap.com/content/dagster/blog/dagster-skip-kafka-use-postgres-message-queue,https://dagster.io/blog/skip-kafka-use-postgres-message-queue,duplicata de C6c7ba9f
+C8a4a648,https://plushcap.com/analysis/timescale/how-to-collapse-your-stack-using-postgresql-for-everything,https://www.tigerdata.com/blog/how-to-collapse-your-stack-using-postgresql-for-everything,duplicata de C38c5f3b
+C02e3456,https://fooqux.com/article/3231,http://amattn.com/p/just_use_postgres.html,texto do original obtido
+C0798a8a,https://simon-frey.com/links/category/reads/just-use-postgres-for-everything,https://www.amazingcto.com/postgres-for-everything/,duplicata de C824c028
+Ce50a23d,https://dev.to/supabase/pgvector-vs-pinecone-cost-and-performance-22g5/comments,https://dev.to/supabase/pgvector-vs-pinecone-cost-and-performance-22g5,duplicata de C671223d
+Cc04357b,https://dev.to/polliog/i-replaced-redis-with-postgresql-and-its-faster-4942/comments,https://dev.to/polliog/i-replaced-redis-with-postgresql-and-its-faster-4942,texto do original obtido
+Ccb6afff,https://vldb.org/cidrdb/2026/fast-vector-search-in-postgresql-a-decoupled-approach.html,https://vldb.org/cidrdb/papers/2026/p2-liu.pdf,texto do original obtido (PDF baixado de novo: o primeiro pedido falhou na conexão)
+Cc851296,https://app.daily.dev/posts/just-use-postgres-ueffslq3a,,sem original identificável
+C8a56850,https://tembo.io/blog/paradedb-search,,sem original identificável
+Caad4c47,https://hashnode.com/tag/typesense,,sem original identificável
+C3582570,https://www.tigerdata.com/blog/author/raja,,sem original identificável

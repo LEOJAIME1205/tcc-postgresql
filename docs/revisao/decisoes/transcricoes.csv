@@ -1,0 +1,13 @@
+codigo,endereco,publicado_por,observacao
+C88ff606,https://postgres.fm/episodes/when-not-to-use-postgres/transcript,site do podcast (Postgres.FM),transcrição
+Ca791184,https://talkingpostgres.com/episodes/how-i-went-from-oracle-to-postgres-with-a-big-nosql-detour-with-gwen-shapira/transcript,site do podcast (Talking Postgres),transcrição
+Cb498120,https://talkingpostgres.com/episodes/why-python-developers-just-use-postgres-with-dawn-wages/transcript,site do podcast (Talking Postgres),transcrição
+C08ff146,https://www.scalingpostgres.com/episodes/390-1.2-million-messages-per-second/,site do programa (Scaling Postgres),transcrição na página do episódio
+C4967ece,https://www.scalingpostgres.com/episodes/181-connection-scaling-cached-sequences-message-queuing-harmful-subtransactions/,site do programa (Scaling Postgres),transcrição na página do episódio
+C8c371a2,https://themachineroom.dev/v/openai-postgres-800m/,site do canal (Machine Room),transcrição na página do episódio
+C6942818,https://gist.github.com/stanislavkozlovski/a8a38f9557486086bae2f3b81a1ad835,o autor do canal (gist citado na descrição),transcrição
+C6addfae,http://www.luiztools.com.br/post/persistencia-poliglota-indo-alem-do-sql/,o autor (blog citado na descrição como transcrição),versão escrita da palestra
+C86cf752,https://zencastr.com/z/omqYKziK,plataforma do podcast (Developer Voices),transcrição
+C1ee9580,https://www.firebolt.io/blog/postgres-vs-elasticsearch-the-unexpected-winner-in-high-stakes-search-for-instacart,site do produtor (Firebolt),transcrição
+Cb82632d,https://my-weird-prompts.vercel.app/723454,site do podcast (My Weird Prompts),transcrição; o site declara roteiro e vozes gerados automaticamente
+C4b7538d,https://my-weird-prompts.vercel.app/511326,site do podcast (My Weird Prompts),transcrição; o site declara roteiro e vozes gerados automaticamente

@@ -1,0 +1,220 @@
+codigo,fase_titulo,fase_resumo,criterio,justificativa
+F00669b0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F00b8dc8,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F00f0685,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0231aa6,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F02ab427,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F02be891,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F040e7f9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F042231a,excluir,,E1,tutorial de PostgreSQL no Kubernetes
+F043e608,excluir,,I3,texto em russo
+F046d912,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0556076,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F05e38de,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F065e6f2,excluir,,E2,BTrDB so de motor especializado
+F0771483,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F07828ed,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F07c26d8,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0a02370,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0a41902,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0a45ee2,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0a990dd,excluir,,E2,compara dois NoSQL
+F0a9ad54,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0aab371,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0cf7713,excluir,,I3,texto em espanhol
+F0d38606,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0db0dd7,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0e7333c,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0ed2d4e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F0fc258e,excluir,,I3,texto em indonesio
+F1075249,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F107b963,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F10a7fa0,excluir,,I3,texto em ucraniano
+F10f48e6,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F112605b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1276152,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F12f4548,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F138e4af,segue,incluir,,bancos colunares contra de linha; na duvida segue
+F13a3cf8,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F149e94a,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1529416,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F15fd8a4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F160ef23,segue,incluir,,sem resumo; series temporais com pilha aberta; na duvida segue
+F16328ee,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F16c5611,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F17addfa,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F196f061,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F19ddcc8,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1a521a2,segue,incluir,,compara SQL e NoSQL em analitica de negocio
+F1aa8a04,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1aabbbb,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1b04c62,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1dd0c8e,excluir,,I3,texto em espanhol
+F1ecbbce,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F1fc6699,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F205364b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2143bd4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F21a99db,segue,incluir,,compara relacional e NoSQL com criterios de custo e escala
+F21cbdc5,segue,incluir,,discute bancos multimodelo
+F222995e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2255884,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F232adcd,excluir,,I3,texto em indonesio
+F23899e4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F23dfab1,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F241fe39,excluir,,I3,texto em grego
+F2473d48,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F248ac1d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F256dea6,excluir,,I3,texto em indonesio
+F25d5584,segue,incluir,,trata persistencia poliglota
+F2633842,segue,incluir,,pros e contras de relacional contra NoSQL
+F27f006f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F28b743b,excluir,,I3,texto em indonesio
+F29818d9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2a3d27c,excluir,,I3,texto em espanhol
+F2a7831f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2ab50a1,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2ae27b4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2b7e87a,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2c87990,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2e35f19,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2e37481,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2e63d04,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2f5a793,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F2fcaa1f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3145223,excluir,,E2,compara so NoSQL
+F32c8bac,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F32effde,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3352040,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F35f0bb9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F363fca0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F373e559,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F38d3753,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F38eaf81,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F38f8cc7,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F39c6e36,excluir,,I3,texto em frances
+F3bd08a5,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3c4cb2c,segue,incluir,,compara SQL e NoSQL para dados grandes
+F3ca6770,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3d24449,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3d562f0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3d7359c,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3d7be27,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3de4f91,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F3eedc02,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F4170929,segue,excluir,I3,resumo em sueco
+F417d590,segue,incluir,,fusao de series temporais e relacional; na duvida segue
+F41f090a,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F42b90af,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F45ce4c4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F4724a58,segue,incluir,,revisao comparando SQL e NoSQL para IoT
+F472b4f2,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F48ae921,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F499f0d4,excluir,,I3,texto em russo
+F49b99ce,segue,incluir,,trade-offs entre arquiteturas de bancos; na duvida segue
+F4aaf844,excluir,,I3,texto em finlandes
+F4c25351,segue,incluir,,multistore em microsservicos; persistencia poliglota
+F4c73f97,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F4d340bd,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F4dd0c5f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F4e15fd9,excluir,,I3,texto em espanhol
+F4f19c00,excluir,,I3,texto em frances
+F4f5ca73,excluir,,I3,texto em alemao
+F4fd905e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F502a71f,segue,incluir,,survey de bancos vetoriais; na duvida segue
+F507dd8e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F51c43c0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F529be9f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F52c8347,excluir,,I3,texto em espanhol
+F52d06b0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F534da60,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F54045ff,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F540693f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5595891,excluir,,E2,configuracoes do proprio PostgreSQL
+F55c22cb,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F55f4b18,excluir,,I3,texto em indonesio
+F5681aa5,segue,incluir,,gestao de dados e especializacao de bancos em microsservicos
+F579f811,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F59d612c,segue,incluir,,compara PostgreSQL com ClickHouse e outros em IoT
+F5ab1046,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5ab6e51,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5acac31,segue,incluir,,bancos de series temporais em IoT; na duvida segue
+F5b2b707,excluir,,I3,texto em ucraniano
+F5b4713b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5bb0738,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5bc3953,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5be0af4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5bff52d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5c4a765,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5c5f33e,excluir,,I3,texto em ucraniano
+F5c6b0fd,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5ca0c2d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5cb99b7,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5ce6c54,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5e5b6a3,segue,incluir,,compara bancos de grafos e relacionais
+F5e5f6e3,segue,incluir,,relacional contra NoSQL em bibliotecas; na duvida segue
+F5f631b7,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5f74fc9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F5f9d05c,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F605efc9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F60bbf17,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F611aefa,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F616eeb4,segue,incluir,,compara key-value e relacionais
+F6390e8d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F64b33d1,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6580600,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F66739a5,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F66c5883,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6782fce,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6789f32,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F687d6ed,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6a0016e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6a015ea,excluir,,I3,texto em ucraniano
+F6aa4df2,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6aa576f,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6ad84a9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6b0e205,segue,incluir,,benchmark de series temporais com relacional e NoSQL
+F6b1644d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6be21d4,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6cb6b81,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6ce9dc7,excluir,,I3,texto em uzbeque
+F6f7bbf1,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F6fa56e3,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F702610c,segue,incluir,,sem resumo; arquitetura de dados IoT; na duvida segue
+F72749b0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F72ef88b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F73aa5e9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F73cc7eb,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F741a4ec,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F742abb7,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F74d644b,segue,incluir,,compara NoSQL e SQL em desempenho
+F7578c6b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F75de2c9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F77e470e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7828d72,excluir,,E2,descreve um unico motor especializado
+F79a20bc,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F79c0a85,excluir,,E2,compara dois bancos de grafos
+F7a1704e,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7a387b7,segue,incluir,,sem resumo; repositorio de sensores para IoT; na duvida segue
+F7a4b6f7,segue,incluir,,compara SQL e NoSQL para geoespacial
+F7ac9089,excluir,,I3,texto em indonesio
+F7af7bea,segue,incluir,,compara SQL e NoSQL para busca textual
+F7bdd6fc,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7c91154,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7d3f2a9,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7d76033,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7d766de,segue,incluir,,relacional contra NoSQL em geoprocessamento; na duvida segue
+F7dde292,excluir,,E2,compara so produtos NoSQL
+F7f5dedb,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F7fba2ec,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F8003918,segue,incluir,,sem titulo nem resumo; na duvida segue
+F8028b7b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F804042b,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F812546d,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F8180eaa,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F8193d5c,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F82523ef,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F827f002,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F82bbd44,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F82d61f0,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F84931af,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado
+F84f9451,excluir,,I1,nao discute escolha entre PostgreSQL e motor especializado

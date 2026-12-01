@@ -1,0 +1,108 @@
+codigo,data,como,autoria,endereco
+C011245a,2024-06-03,metadado article:published_time,Tiger Data Blog (og:site_name),https://timescale.com/learn/postgresql-for-everything-industrial-iot-data
+C02f43c9,2017-04-20,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.timescale.com/blog/time-series-data-why-and-how-to-use-a-relational-database-instead-of-nosql-d0cd6975e87c
+C039650f,2024-08-13,metadado article:published_time,,https://www.besthub.dev/articles/how-postgresql-can-replace-kafka-redis-mongodb-and-more-in-your-stack-4c8a95204254
+C04093da,2019-07-08,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/why-sql-beating-nosql-what-this-means-for-future-of-data-time-series-database-348b777b847a/?utm_source=timescale-influx-benchmark&utm_medium=blog&utm_campaign=july-2020-advocacy&utm_content=why-sql-v-nosql-blog
+C059c9e2,2026-02-26,JSON-LD,,https://dev.to/olucasandrade/you-just-need-postgres-2jf5
+C0831ce2,2025-02-18,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.timescale.com/blog/stop-over-engineering-ai-apps
+C0a09a3f,2024-10-07,metadado article:published_time,,https://www.ibm.com/think/insights/choosing-the-right-databases-for-microservices
+C0acfeb2,2024-09-13,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/rag-is-more-than-just-vector-search
+C0c033b3,2020-12-17,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/how-to-store-time-series-data-mongodb-vs-timescaledb-postgresql-a73939734016
+C0d8267d,2026-07-21,JSON-LD,,https://www.prisma.io/blog/you-dont-need-elasticsearch-postgres-already-has-full-text-search
+C168b303,2025-01-24,JSON-LD,Ariel Pérez (JSON-LD),https://www.tinybird.co/blog/outgrowing-postgres-handling-increased-user-concurrency
+C168bc9c,2026-10-20,elemento time,,https://www.svix.com/resources/guides/postgres-message-queue/
+C1786201,2024-10-22,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/how-to-choose-a-vector-database
+C181b9e6,2026-04-12,JSON-LD,,https://dev.to/kencho/vector-database-performance-compared-pgvector-vs-pinecone-vs-qdrant-vs-weaviate-2b4h
+C1a63568,2025-01-31,JSON-LD,Ariel Pérez (JSON-LD),https://www.tinybird.co/blog/outgrowing-postgres-how-to-run-olap-workloads-on-postgres
+C1c1f218,2010-06-26,JSON-LD,Slideshare (og:site_name),http://www.slideshare.net/jwoodslideshare/polyglot-persistence-two-great-tastes-that-taste-great-together-4625004?ref=
+C1c434dd,2026-05-20,JSON-LD,,https://dbos.dev/blog/postgres-is-all-you-need-for-durable-execution
+C1de1eba,2024-10-29,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/vector-databases-are-the-wrong-abstraction
+C1e3126b,2026-03-18,JSON-LD,,https://dev.to/adamthedeveloper/no-redis-no-kafka-just-postgres-i-built-chat-28ie
+C2a7b00b,2021-05-16,metadado article:published_time,,https://fueled.com/blog/fulltext-search-postgresql-vs-elasticsearch/
+C2d1ec87,2019-05-16,metadado article:published_time,,https://severalnines.com/?p=12343
+C30f5daf,2024-08-16,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/vector-database-options-for-aws
+C32c2603,2024-03-12,metadado article:published_time,Tiger Data Blog (og:site_name),https://timescale.com/learn/migrating-a-low-code-iot-platform-storing-20m-records-day
+C3525252,,não achada,@mcfunley (twitter:creator),https://mcfunley.com/choose-boring-technology
+C36c7829,2026-03-10,"criação do repositório do livro (API do GitHub, cloudstreet-dev/Postgres-is-Enough)",cloudstreet-dev (organização no GitHub),https://cloudstreet-dev.github.io/Postgres-is-Enough/ch20-the-stack.html
+C36ef4c8,2026-06-09,JSON-LD,,https://answers.databricks.com/integrated-vector-search-transactional-databases
+C37cb56e,2026-03-19,JSON-LD,,https://dev.to/software_mvp-factory/replacing-your-message-queue-with-postgresql-listennotify-skip-locked-queues-and-when-kafka-is-khb
+C38c5f3b,2024-05-14,metadado article:published_time,,https://www.tigerdata.com/blog/how-to-collapse-your-stack-using-postgresql-for-everything/
+C3bacd90,2025-04-13,JSON-LD,,https://dev.to/simplr_sh/forget-the-kitchen-sink-why-postgresql-might-be-all-the-backend-you-need-1hdl
+C3c8b092,2026-07-17,JSON-LD,Prisma (og:site_name),https://www.prisma.io/blog/you-dont-need-a-job-queue-postgres-already-has-skip-locked
+C3d5727f,2026-02-19,JSON-LD,,https://dev.to/antoniodipinto/full-text-search-in-postgresql-when-you-can-skip-elasticsearch-4ael
+C3de3c60,2023-01-08,metadado article:published_time,https://hashnode.com/@Blockost (article:author),https://blog.blockost.com/why-we-replaced-elasticsearch-with-postgres-full-text-search
+C41f9881,2025-01-22,JSON-LD,,https://dev.to/mehmetakar/pinecone-vs-pgvector-vs-upstash-vector-db-benchmark-3l73
+C424fab0,2026-02-14,JSON-LD,,https://mixpeek.com/comparisons/pinecone-vs-pgvector
+C428cebc,2026-05-04,JSON-LD,Prisma (og:site_name),https://www.prisma.io/blog/you-dont-need-redis-postgres-already-has-pub-sub
+C42bc62b,2017-04-04,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/when-boring-is-awesome-building-a-scalable-time-series-database-on-postgresql-2900ea453ee2/?utm_source=timescale-influx-benchmark&utm_medium=blog&utm_campaign=july-2020-advocacy&utm_content=timescale-launch-blog
+C441185b,,não achada,,https://www.tigerdata.com/compare/influxdb
+C4a6a847,2026-02-17,JSON-LD,@ (twitter:creator),https://dev.to/actiandev/whats-changing-in-vector-databases-in-2026-3pbo
+C4db8577,2024-05-23,metadado datePublished,,https://kensho.com/news/postgres-and-opensearch-mature-data-storage-technologies-and-high-performance-vector-search
+C529d8db,,não achada,,https://www.conduktor.io/glossary/kafka-vs-postgres.md
+C55d34d8,2022-10-20,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/how-united-manufacturing-hub-is-introducing-open-source-to-manufacturing-and-using-time-series-data-for-predictive-maintenance
+C5b1a649,2025-06-24,JSON-LD,,https://dev.to/mongodb/no-pre-filtering-in-pgvector-means-reduced-ann-recall-1aa1
+C5c06af2,2025-01-07,JSON-LD,,https://dev.to/tigerdata/the-best-time-series-databases-compared-2f64
+C5fba8e2,2014-01-02,metadado article:published_time,"Java, SQL and jOOQ. (og:site_name)",https://blog.jooq.org/why-your-data-will-outlast-your-sexy-new-technology/
+C6104949,2014-09-26,metadado article:published_time,,https://blog.jooq.org/using-your-rdbms-for-messaging-is-totally-ok/?amp=1
+C63e1dfd,2018-05-31,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/cassandra-vs-timescaledb
+C6756b28,2026-05-13,JSON-LD,,https://dev.to/james12345000/full-text-search-at-scale-our-indexing-choice-33ai
+C6addfae,2021-05-24,data do vídeo de que o texto é a versão escrita (página do YouTube),LuizTools (og:site_name),http://www.luiztools.com.br/post/persistencia-poliglota-indo-alem-do-sql/
+C6ee1d3f,2026-11-14,JSON-LD,DBOS (JSON-LD),https://dbos.dev/durable-execution
+C6f6df17,2023-02-28,metadado article:published_time,Tiger Data Blog (og:site_name),https://timescale.com/learn/how-ndustrial-is-providing-fast-real-time-queries-and-safely-storing-client-data-with-97-compression
+C72a38d8,2026-04-28,JSON-LD,,https://dev.to/software_mvp-factory/replacing-your-message-queue-with-postgresql-10dn
+C750518b,2026-04-23,JSON-LD,Peter Kraft (JSON-LD),https://dbos.dev/blog/benchmarking-workflow-execution-scalability-on-postgres
+C7551345,2026-05-14,metadado article:published_time,,https://www.paradedb.com/learn/postgresql/pgvector-limitations
+C77d9c3a,2025-02-10,JSON-LD,,https://dev.to/simplr_sh/vector-databases-vs-postgresql-with-pgvector-for-rag-setups-1lg2
+C7847048,2026-11-04,metadado article:published_time,Ming Ying (article:author),https://www.paradedb.com/customers/superscan
+C7af387c,2026-04-27,JSON-LD,,https://dev.to/michael_sun_18a5c4c96768d/postgres-skip-locked-at-5k-messagessecond-vs-rabbitmq-our-production-benchmark-numbers-36h
+C7d7d320,2026-04-14,metadado article:published_time,ronney otieno (author),https://0tieno.github.io/Blog/full-text-search-and-elasticsearch-for-backend-engineers/
+C7d938d1,2026-07-25,JSON-LD,,https://dev.to/kapil/vector-db-cost-at-scale-when-pgvector-beats-dedicated-stores-24fm
+C812c11a,2026-03-10,"criação do repositório do livro (API do GitHub, cloudstreet-dev/Postgres-is-Enough)",cloudstreet-dev (organização no GitHub),https://cloudstreet-dev.github.io/Postgres-is-Enough/ch07-job-queue.html
+C828f917,2024-08-12,metadado article:modified_time (data de modificação),,https://www.dremio.com/?p=15553
+C8302063,2020-07-22,elemento time,,https://blog.metabrainz.org/?p=8142
+C89139aa,2025-05-02,JSON-LD,,https://dev.to/tigerdata/postgresql-vs-qdrant-for-vector-search-50m-embedding-benchmark-3hhe
+C8da1d85,2026-05-01,JSON-LD,,https://dev.to/michael_sun_18a5c4c96768d/duckdb-full-text-search-vs-postgresql-fts-vs-meilisearch-100-million-document-index-build-time-bcj
+C90f0e97,2026-09-29,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/agent-memory-search-problem-not-storage-problem
+C93acfeb,,não achada,,https://docs.datahub.com/docs/pgqueue-design
+C9a8bf60,2018-02-20,JSON-LD,Adrian Bridgwater (JSON-LD),https://www.computerweekly.com/blog/Open-Source-Insider/Can-one-multi-model-database-rule-them-all
+Ca15f326,2020-12-02,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/learn/timescaledb-vs-amazon-timestream-6000x-higher-inserts-175x-faster-queries-220x-cheaper
+Ca16c4e8,2024-12-13,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.timescale.com/blog/how-different-databases-handle-high-cardinality-data
+Ca5114f1,2012-07-21,JSON-LD,Slideshare (og:site_name),http://www.slideshare.net/PolymathicCoder/the-rise-of-nosql-and-polyglot-persistence
+Ca7d41b7,2026-07-22,JSON-LD,,https://dev.to/philip_mcclarence_2ef9475/for-transactional-job-queues-just-use-postgres-k10
+Ca898c97,2025-06-18,JSON-LD,,https://dev.to/e_b680bbca20c348/what-working-with-vector-databases-taught-me-about-semantic-search-architectures-26mn
+Ca9a79ce,2026-03-23,JSON-LD,@ (twitter:creator),https://dev.to/rahul_patwa_f99f19cd1519b/no-redis-no-kafka-i-built-a-real-time-auction-system-with-just-postgresql-4kk4
+Caa3a780,2017-06-19,JSON-LD,,https://www.slideshare.net/slideshow/making-postgresgreatagaincolettebiervlietschranz/77082999
+Cac51886,2026-02-25,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/postgres-optimization-treadmill
+Caded7ab,2018-08-02,metadado article:published_time,Tiger Data Blog (og:site_name),https://blog.timescale.com/blog/sql-vs-flux-influxdb-query-language-time-series-database-290977a01a8a/
+Caebd70d,2024-04-06,elemento time,,https://myscale.com/blog/pgvector-vs-pinecone-cost-performance-comparison
+Caf51d80,2026-07-25,JSON-LD,,https://dev.to/theophilus_frimpong_a092c/you-might-not-need-kafka-building-a-job-queue-with-postgresql-30nd
+Caf749f3,2026-07-30,JSON-LD,autor do perfil no DEV (endereço),https://dev.to/aditigroverexperts/postgresql-pgvector-vs-standalone-vector-database-a-cost-comparison-for-production-ai-applications-57c9
+Cb8cf3c0,2026-06-16,JSON-LD,,https://dev.to/tigerdata/when-postgresql-isnt-the-right-fit-recognizing-workloads-that-need-different-architecture-5871
+Cb9f7103,2026-03-31,JSON-LD,,https://dev.to/software_mvp-factory/postgresql-listennotify-as-a-lightweight-job-queue-replacing-redis-for-your-startups-background-4g8j
+Cbdf6153,2026-07-06,JSON-LD,,https://dev.to/poojang/you-probably-dont-need-kafka-a-durable-outbox-and-job-queue-in-plain-postgres-4791
+Cbeff55a,2022-08-09,metadado article:published_time,Jeremy Theocharis (article:author),https://www.umh.app/post/historians-vs-open-source-databases
+Cbf8a743,2026-01-26,JSON-LD,@questdb (twitter:creator),https://questdb.com/blog/top-five-influxdb-alternatives/
+Cc007d0b,2025-10-31,metadado article:modified_time (data de modificação),,https://www.instaclustr.com/education/vector-database/pgvector-vs-opensearch-for-vector-databases-5-differences-and-how-to-choose/
+Cc04357b,2025-10-31,elemento time,@SoPolliog (twitter:creator),https://dev.to/polliog/i-replaced-redis-with-postgresql-and-its-faster-4942/comments
+Cc2c7ee4,,não achada,,https://ianwold.github.io/Posts/just_use_postgresql.html
+Cc9849be,2026-05-23,JSON-LD,autor do perfil no DEV (endereço),https://dev.to/dancodingbr/polyglot-persistence-in-microservices-let-the-domain-choose-the-database-3o7f
+Ccbe0d17,2026-03-04,metadado article:published_time,Aditya Badramraju (author),https://devblogs.microsoft.com/azure-sql/the-polyglot-tax-part-2/
+Cce3882c,2016-08-10,elemento time,@redmonk (twitter:creator),https://redmonk.com/sogrady/2016/08/10/database-market/
+Ccebbe0c,2026-01-30,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/10-elasticsearch-production-issues-how-postgres-avoids-them
+Cd04aa17,2026-06-02,JSON-LD,Qian Li (JSON-LD),https://dbos.dev/blog/making-postgres-queues-scale
+Cd0a6142,2025-12-04,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/how-flogistix-by-flowco-reduced-infrastructure-management-costs-by-66-with-tiger-data
+Cd1efcfd,2025-09-28,elemento time,,https://topicpartition.io/definitions/small-data
+Cd4f5ba5,2024-02-05,metadado article:published_time,Tiger Data Blog (og:site_name),https://timescale.com/learn/storing-iot-data-8-reasons-why-you-should-use-postgresql
+Cd6bb695,2025-07-08,metadado article:published_time,Cloudflare Blog (og:site_name),https://blog.cloudflare.com/timescaledb-art/
+Cd7a10da,2026-03-10,"criação do repositório do livro (API do GitHub, cloudstreet-dev/Postgres-is-Enough)",cloudstreet-dev (organização no GitHub),https://cloudstreet-dev.github.io/Postgres-is-Enough/ch19-limits.html
+Cd8e69e9,2026-04-23,JSON-LD,daily.dev (og:site_name),https://app.daily.dev/posts/pgvector-vs-pinecone-vs-turbopuffer-vs-qdrant-2026--m1dot7ras
+Cdf31119,2025-12-23,metadado article:published_time,,https://www.tigerdata.com/blog/you-dont-need-elasticsearch-bm25-is-now-in-postgres
+Ce514b37,2025-10-29,metadado article:published_time,Alex Jacobs (author),https://alex-jacobs.com/posts/the-case-against-pgvector/
+Ce736b1c,2023-10-05,metadado article:published_time,,https://www.tigerdata.com/blog/what-influxdb-got-wrong
+Cebfd2ec,2025-11-19,metadado article:published_time,,https://www.simplethread.com/redis-solidqueue/
+Ced6363f,2024-06-11,metadado article:published_time,Tiger Data Blog (og:site_name),https://www.tigerdata.com/blog/making-postgresql-a-better-ai-database
+Cf03fb35,2021-04-13,metadado article:published_time,Robert Sheldon (author),https://www.red-gate.com/simple-talk/databases/nosql/how-to-choose-between-sql-and-nosql-databases/
+Cf355a10,2015-07-22,JSON-LD,Slideshare (og:site_name),https://www.slideshare.net/mongodb/webinar-mongodb-and-polyglot-persistence-architecture
+Cf45c794,,não achada,,https://luke-snaw.github.io/notes/rbvc7to4emhgev54r1gbc50
+Cf8672bc,2025-07-28,metadado article:published_time,Ming Ying (article:author),https://www.paradedb.com/customers/bilt
+Cfd5657f,2026-07-10,JSON-LD,autor do perfil no DEV (endereço),https://dev.to/kornilovconstru/avoiding-over-engineering-simplifying-tech-stacks-to-reduce-complexity-and-operational-overhead-58a8

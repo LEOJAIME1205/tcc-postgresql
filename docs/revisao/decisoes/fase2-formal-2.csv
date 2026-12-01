@@ -1,0 +1,200 @@
+codigo,decisao,criterio,justificativa
+F82a4cf8,incluir,I1,resumo truncado; reengenharia da camada de dados; na dúvida segue
+F82eae29,incluir,I1,especialização contra fusão; compara TimescaleDB e MongoDB
+F8304f8d,excluir,I1,usa TimescaleDB com espelho Cassandra sem pesar a escolha
+F8369b71,excluir,I1,otimização de consultas multimodelo sem comparar com poliglota
+F8416dcf,incluir,I1,compara PostgreSQL Redis MongoDB para rastreamento com guia de escolha
+F8423c5b,excluir,I1,arquitetura de data warehouse só com PostgreSQL
+F844aa6a,incluir,I1,comparação de bancos temporais; resumo truncado; na dúvida segue
+F84d3d9b,incluir,I1,escrita direta no PostgreSQL contra fila RabbitMQ medida
+F856a6ca,excluir,I3,título em russo; sem resumo
+F85c499f,incluir,I1,Chroma contra pgvector com medições
+F861296e,incluir,I1,PostGIS para sensores; pontos fortes e fracos contra NoSQL
+F86159d2,excluir,I3,texto em espanhol; sem resumo
+F861e0ce,incluir,I1,sem resumo; comparação de modelos; na dúvida segue
+F86c2237,incluir,I1,sem resumo; benchmark PostGIS; na dúvida segue
+F872d1ea,incluir,I1,compara PostgreSQL InfluxDB MongoDB em consultas
+F876758d,incluir,I1,seleção de bancos em persistência poliglota
+F8773ad8,excluir,I3,título em coreano
+F8c9de8e,excluir,I3,texto em espanhol
+F8d8956d,incluir,I1,bancos multimodelo multiplataforma; sem resumo; na dúvida segue
+F8dd2e56,excluir,I1,migração Oracle para Cosmos DB sem escolha contra PostgreSQL
+F8e262f2,excluir,I1,estratégias de consulta entre serviços poliglotas sem PostgreSQL
+F8e3c30e,incluir,I1,compara serverless PostgreSQL MongoDB com guia de seleção
+F8e9c31d,incluir,I1,visão de bancos temporais incluindo TimescaleDB contra relacionais
+F8ef7ec1,incluir,I1,benchmark multimodelo contra bancos especialistas
+F8f261e1,incluir,I1,persistência poliglota; sem resumo; na dúvida segue
+F8f97c8e,incluir,I1,PostgreSQL contra MongoDB em consulta espacial
+F8faa566,incluir,I1,critérios para escolher banco temporal incluindo TimescaleDB
+F904c256,incluir,I1,benchmark de bancos temporais com TimescaleDB
+F9053acc,incluir,I1,critérios de seleção de banco entre relacional e NoSQL poliglota
+F90ef595,incluir,I1,compara Elasticsearch PostgreSQL ClickHouse em busca textual
+F90fddd0,incluir,I1,compara MongoDB Cassandra e PostgreSQL com custo
+F914a87f,excluir,I1,poliglota com MongoDB e MySQL sem PostgreSQL
+F91cf4df,incluir,I1,PostgreSQL contra MongoDB com desempenho
+F9328501,incluir,I1,PostgreSQL contra MongoDB para dados não estruturados
+F933e3cb,excluir,I1,planejamento de capacidade poliglota sem escolha contra PostgreSQL
+F9342b3c,incluir,I1,relacional contra NoSQL em anotações genômicas; sem resumo
+F93674a0,incluir,I1,PostgreSQL contra cinco motores especializados com benchmark
+F93688c6,incluir,I1,SQL contra NoSQL e poliglota em e-commerce
+F9391ea3,incluir,I1,relacional contra NoSQL; sem resumo
+F93d14e9,incluir,I1,benchmark de bancos multimodelo; sem resumo
+F943bc86,incluir,I1,multimodelo contra persistência poliglota com benchmark
+F94709f6,incluir,I1,relacional contra NoSQL e poliglota em CRM
+F94f2447,excluir,I3,capítulo de livro em alemão
+F95b9041,excluir,I1,arquitetura IoT sem discutir escolha de motor
+F95e5ec6,incluir,I1,persistência poliglota NoSQL; sem resumo; na dúvida segue
+F95fdf3f,excluir,I1,busca só com NoSQL sem PostgreSQL
+F96a4619,incluir,I1,séries temporais em ORDBMS; sem resumo; na dúvida segue
+F96a9f19,incluir,I1,persistência poliglota contra multimodelo com trade-offs
+F9736292,excluir,I1,arquitetura com Kafka e PostgreSQL sem pesar escolha
+F9754da8,incluir,I1,benchmark de bancos multimodelo
+F97e3fdc,incluir,I1,persistência poliglota; sem resumo; na dúvida segue
+F9a983d0,excluir,I1,metodologia de migração PostgreSQL para MongoDB sem pesar escolha
+F9b039fa,excluir,E2,compara só bancos multimodelo entre si
+F9cfc9a7,excluir,I1,otimizador de consultas vetoriais sem escolha entre motores
+F9e1f6e6,incluir,I1,compara banco relacional único com poliglota medindo recursos
+F9e832f8,excluir,I3,texto em polonês
+F9eb3d9e,incluir,I1,revisão de persistência poliglota contra bancos únicos
+F9f57e8f,excluir,I1,ferramenta de descoberta de esquemas sem pesar escolha
+Fa098f86,excluir,I1,geração de dados para benchmark multimodelo sem comparação
+Fa144ed3,excluir,I1,decomposição de consultas por modelo de linguagem sem escolha
+Fa29870c,incluir,I1,benchmark de bancos vetoriais incluindo PGVector
+Fa311e37,excluir,E2,compara só MongoDB e Redis
+Fa3818e7,incluir,I1,RDBMS contra NoSQL; sem resumo; na dúvida segue
+Fa4362b1,incluir,I1,bancos temporais industriais; sem resumo; na dúvida segue
+Fa44ea2e,incluir,I1,PostgreSQL contra MongoDB e Neo4j em C#
+Fa48bccd,incluir,I1,MongoDB contra PostgreSQL em dados espaço-temporais
+Fa51398b,excluir,I1,linguagem de consulta multimodelo sem pesar escolha
+Fa5315e6,incluir,I1,relacional e documentos; sem resumo; na dúvida segue
+Fa57dccc,incluir,I1,compara alternativas PostgreSQL MongoDB Neo4j por carga
+Fa5eec8a,incluir,I1,Neo4j contra PostgreSQL em dados geográficos
+Fa828a3f,incluir,I1,argumenta que um só banco não atende cargas de energia
+Fa88c2e6,excluir,I1,arquitetura MS SQL com Elasticsearch sem PostgreSQL
+Fa8bc116,incluir,I1,persistência poliglota; sem resumo; na dúvida segue
+Fa908113,incluir,I1,PostgreSQL Citus contra MongoDB em OLAP
+Fa9b8632,incluir,I1,PostGIS relacional contra layout de documentos NoSQL
+Fa9d6f96,incluir,I1,compara ClickHouse InfluxDB TimescaleDB e PostgreSQL
+Faaf3aca,excluir,I1,consulta federada sobre repositórios poliglotas sem pesar escolha
+Fab0d3ae,incluir,I1,compara bancos vetoriais incluindo pgvector
+Fab98db7,incluir,I1,busca vetorial no PostgreSQL; sem resumo; na dúvida segue
+Faba487b,excluir,I1,sistema que usa PostgreSQL e Lucene juntos
+Fac11c5c,incluir,I1,compara Neo4j MongoDB e PostgreSQL
+Fac78d49,incluir,I1,compara NoSQL relacional e multimodelo
+Facee5b0,incluir,I1,PostgreSQL contra MongoDB em microsserviços
+Fad2c723,excluir,I1,middleware SQL para bancos poliglotas sem pesar escolha
+Faee8062,excluir,I1,middleware de consistência para bancos heterogêneos
+Faf947da,excluir,I1,interoperabilidade de serviços espaciais sem pesar escolha
+Fb4d15dd,incluir,I1,benchmark de seis bancos incluindo TimescaleDB
+Fb4e639d,incluir,I1,compara TimescaleDB InfluxDB MongoDB Cassandra HBase
+Fb600472,excluir,I1,propõe sistema multimodelo sem comparar com poliglota
+Fb6332bb,excluir,I1,linguagem de busca sobre dois bancos usados juntos
+Fb812f4e,excluir,I1,evolução de esquemas poliglota sem pesar escolha por PostgreSQL
+Fb8ae0cd,excluir,I1,sem resumo; título não mostra a escolha entre motores
+Fb8bd13d,incluir,I1,poliglota e bancos vetoriais contra relacional
+Fb8cb7e7,incluir,I1,SQL contra MongoDB; sem resumo
+Fb8fe9a2,incluir,I1,avalia bancos temporais incluindo TimescaleDB com atributos de qualidade
+Fb96c20b,incluir,I1,benchmark de sistemas analíticos; resumo truncado; na dúvida segue
+Fb9a325f,incluir,I1,multimodelo; sem resumo; na dúvida segue
+Fba6d399,incluir,I1,compara PostgreSQL MongoDB e Neo4j
+Fbaff847,incluir,I1,benchmark relacional contra NoSQL; sem resumo
+Fbc5fde0,incluir,I1,compara TimescaleDB InfluxDB Riak TS e PostgreSQL
+Fbd428d2,incluir,I1,compara TimescaleDB TDengine e Druid por carga
+Fbe394f8,incluir,I1,benchmark de PostgreSQL contra MongoDB e ScyllaDB na ingestão
+Fbebd2a4,incluir,I1,bancos relacionais como alternativa a bancos vetoriais dedicados
+Fbf3cb4f,incluir,I1,bancos de uso geral contra temporais; resumo truncado; na dúvida segue
+Fbfc59c4,incluir,I1,índices no MongoDB contra PostgreSQL
+Fc09ce5e,incluir,I1,compara MongoDB MySQL e PostgreSQL em IoT
+Fc109582,incluir,I1,critérios de escolha de banco temporal incluindo TimescaleDB
+Fc2346fe,excluir,I1,conjunto de dados de artigo sobre otimização multimodelo
+Fc34e08f,excluir,I1,arquitetura poliglota com modelos de linguagem sem pesar PostgreSQL
+Fc392395,excluir,E1,nota de correção sem conteúdo
+Fc401c87,incluir,I1,PostgreSQL contra MongoDB com YCSB
+Fc435bd6,incluir,I1,persistência poliglota; sem resumo; na dúvida segue
+Fc49ac68,incluir,I1,PostgreSQL contra MongoDB para metadados; sem resumo
+Fc4d61a7,incluir,I1,benchmark de bancos temporais incluindo TimescaleDB
+Fc598543,excluir,I3,título em sueco
+Fc646a70,excluir,I1,banco centralizado de saúde sem comparar motores
+Fc681aef,incluir,I1,seleção entre Redis MongoDB e PostgreSQL com trade-offs
+Fc68d88a,incluir,I1,poliglota contra arquitetura monolítica com justificativas por motor
+Fc711be1,excluir,I1,integração formal relacional e grafo sem pesar escolha
+Fc75fb5c,incluir,I1,PostgreSQL contra MonetDB colunar em OLAP
+Fc7f1c6c,incluir,I1,MongoDB contra PostgreSQL em aplicações móveis
+Fc82461e,incluir,I1,NoSQL e NewSQL contra relacional com poliglota
+Fc88292e,incluir,I1,PostgreSQL com InfluxDB contra configuração só relacional
+Fc8eb78a,incluir,I1,impacto de bancos na energia; sem resumo; na dúvida segue
+Fcb345a1,excluir,I1,replicação em poliglota para fog sem pesar escolha
+Fcb7723b,excluir,I1,arquivador de séries temporais; sem resumo; sem sinal da escolha
+Fcb95140,incluir,I1,MongoDB contra PostgreSQL em busca de empregos
+Fcc3b92e,excluir,I1,gestão geoespacial multimodelo em sistema próprio
+Fcd310dc,incluir,I1,poliglota contra relacional em e-commerce
+Fcdbeb62,incluir,I1,compara PostgreSQL Elasticsearch MonetDB Spark e Drill
+Fce9840f,incluir,I1,compara poliglota gerenciado e multimodelo em carga real
+Fcf0b246,incluir,I1,revisão com trade-offs entre bancos e poliglota
+Fcfc5ae9,incluir,I1,PostgreSQL com pgvector consolidado contra pilha poliglota
+Fd00ad3d,incluir,I1,multimodelo contra linha de base poliglota equivalente
+Fd210b46,excluir,E2,compara só bancos multimodelo e MongoDB
+Fd291d41,incluir,I1,PostGIS contra MongoDB; sem resumo
+Fd2b0210,incluir,I1,PostgreSQL contra MongoDB com critérios de escolha
+Fd367d6a,excluir,I1,framework de API unificada sem pesar escolha
+Fd4211f0,incluir,I1,seleção adaptativa entre PostgreSQL Oracle MySQL e MongoDB
+Fd590acf,excluir,I3,texto em ucraniano
+Fd5abafa,excluir,I1,transformação de dados entre motores sem pesar escolha
+Fd60d23b,excluir,I1,otimização de consultas multimodelo sem comparação
+Fd6227d3,incluir,I1,SQL contra NoSQL para dados de sensores
+Fd68a3df,excluir,I1,manutenibilidade sem escolha entre motores
+Fd7e5aa2,excluir,I1,transações entre bancos poliglotas sem pesar escolha
+Fd807270,incluir,I1,compara PostgreSQL MySQL e NoSQL na ingestão de sensores
+Fd864658,incluir,I1,padrões de persistência poliglota; resumo curto; na dúvida segue
+Fda9e2a7,incluir,I1,poliglota em microsserviços com comparativo de bancos
+Fdb45f16,incluir,I1,poliglota contra banco único em saúde
+Fdc6d42a,incluir,I1,poliglota contra modelo único com desafios
+Fdcd5480,incluir,I1,Couchbase contra PostgreSQL com JSONB; sem resumo
+Fdd604e6,incluir,I1,critérios para escolher SGBD; sem resumo; na dúvida segue
+Fde454fa,incluir,I1,multimodelo contra persistência poliglota
+Fdeda0d9,incluir,I1,desempenho exigido de bancos; resumo truncado; na dúvida segue
+Fdf5313f,excluir,I1,projeto de banco para microsserviços sem comparar motores
+Fdfc703f,excluir,I1,propõe framework multimodelo sem comparar com especializados
+Fe0cfa87,incluir,I1,busca vetorial filtrada no PostgreSQL contra bibliotecas especializadas
+Fe156ecf,incluir,I1,PostgreSQL contra MongoDB com critérios de recomendação
+Fe2249ad,incluir,I1,séries temporais em banco relacional; sem resumo; na dúvida segue
+Fe35c161,excluir,I1,compara data warehouses relacionais e em nuvem
+Fe65ee81,incluir,I1,selecionar entre SQL NoSQL e poliglota
+Fe76e1b6,incluir,I1,compara extensões relacionais e sistemas de grafos dedicados
+Fe7df001,incluir,I1,desempenho de multimodelo contra persistência poliglota
+Fe9ea05a,excluir,I1,modelagem conceitual para poliglota sem pesar escolha
+Fea7f076,excluir,I1,método de projeto em NewSQL sem comparar motores
+Feb0520a,incluir,I1,benchmark multimodelo; sem resumo; na dúvida segue
+Febd6430,incluir,I1,PostgreSQL contra bancos NoSQL em dados geoespaciais
+Fec76373,incluir,I1,benchmark de TimescaleDB ClickHouse e QuestDB
+Fec97761,incluir,I1,extensão vetorial do PostgreSQL contra soluções especializadas
+Fece2c2a,incluir,I1,benchmark temporal com PostgreSQL TimescaleDB ClickHouse InfluxDB
+Feedc5f8,excluir,I3,título em indonésio; sem resumo
+Fef0b911,incluir,I1,gestão de dados em microsserviços; sem resumo; na dúvida segue
+Fef115e5,incluir,I1,compara PostgreSQL MySQL e MongoDB
+Fefeb8ff,incluir,I1,bancos em nuvem incluindo pgvector com benchmarks
+Ff1c36ea,incluir,I1,prós e contras de grafos e multimodelo; na dúvida segue
+Ff2006c2,excluir,I1,atualizações em polystores sem pesar escolha
+Ff230c15,incluir,I1,revisão multimodelo; sem resumo; na dúvida segue
+Ff24d021,excluir,I1,camada de consulta unificada sem pesar escolha
+Ff281f22,excluir,I1,recuperação em MySQL com cache sem escolha entre motores
+Ff29d5cd,excluir,I1,cache de nuvem; sem resumo; sem sinal da escolha
+Ff2eb277,incluir,I1,PostgreSQL contra MongoDB em e-commerce
+Ff3a5d14,excluir,I3,título em indonésio; sem resumo
+Ff4df25d,incluir,I1,avaliações em SQL e NoSQL; sem resumo; na dúvida segue
+Ff5e531a,incluir,I1,monolito contra poliglota multimodelo com qualidade medida
+Ff6cabfa,incluir,I1,abordagem poliglota; sem resumo; na dúvida segue
+Ff7aaec6,excluir,I1,compara chaves primárias e não a escolha de motor
+Ff923dce,incluir,I1,embeddings no PostgreSQL com pgvector em ambiente único
+Ff97dc17,incluir,I1,bancos multimodelo e poliglota com trade-offs
+Ff9a678a,incluir,I1,TimescaleDB com PostGIS contra MongoDB
+Ffa3c234,excluir,E3,código de artigo já presente no conjunto
+Ffc53ebc,excluir,I1,conceito multiplataforma de bancos sem pesar PostgreSQL
+Ffca5809,incluir,I1,sustentabilidade de projetos como critério incluindo PostgreSQL
+Ffd961c3,excluir,I1,arquitetura poliglota aplicada sem pesar escolha
+Ffdb872c,excluir,E1,livro de recursos do PostgreSQL 18
+Ffdd10a4,incluir,I1,revisão de big data; sem resumo; na dúvida segue
+Fff0a981,excluir,I1,cache de baixa latência sobre NoSQL sem escolha
+Fff37433,incluir,I1,compara bancos relacionais e multimodelo em revisão
+Fff54739,incluir,I1,benchmark de bancos temporais com TimescaleDB
+Fff6cad8,excluir,I1,pipelines com multimodelo; sem resumo; sem sinal da escolha

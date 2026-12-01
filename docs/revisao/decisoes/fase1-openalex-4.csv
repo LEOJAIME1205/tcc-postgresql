@@ -1,0 +1,241 @@
+codigo,fase_titulo,fase_resumo,criterio,justificativa
+F004f1ae,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F007fde2,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F012fd85,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F0158b27,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F020e929,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F0260d23,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F02b9449,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F02d3302,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F03ddcb7,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F03ee3f6,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F04850c0,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F055cd8d,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F05f187f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F066e376,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F06efa99,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F070b693,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F075d9fc,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F096e6a7,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F09b5db7,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F09e2323,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F09fc920,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F0a10f0f,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F0a8efad,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F0b641db,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F0bb13ad,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F0bfd6a4,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F0c4b1f0,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F0cb59b5,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F0fc5344,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F11e7640,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F121facc,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F122c181,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F1302f0c,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F1306e66,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F1355832,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F141e833,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F142c90c,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F1516e56,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F15584a8,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F15b657b,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F15ddf42,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F163eb33,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F1665641,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F16f808a,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F18be34c,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F18f5f91,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F193fb6b,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F1a76596,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F1b21c87,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F1be00c2,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F1c1d6ed,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F1c8c82d,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F1e2daf1,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F1e637cf,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F1e81484,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F1f6f03b,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F1fc3645,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F200244f,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F2039b20,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2084807,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F211ce7e,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F22a4ef1,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F230cc5e,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F2429db8,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F24756b1,segue,excluir,I3,Resumo e texto em idioma fora de ingles e portugues
+F249e427,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F24a2ee7,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F24fcaac,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F2522677,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F2539101,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2548d7a,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F25fd674,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F263e2d3,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F2746431,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F279d38b,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F27aeac9,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F27ee223,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F296a76d,excluir,,E3,Codigo do preprint ja presente como 123
+F29d1870,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F29e4427,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F29f1b29,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F29fa5fa,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F2a9d42d,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F2b0f238,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F2b86484,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F2bf1d73,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2bf6f60,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2c16014,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2c74e40,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F2cff4c5,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F2d9d374,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2e51c79,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F2eb8643,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F2f5723a,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F2fb9900,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F30c2f0f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F30d3187,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F30d94bd,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F30eb0b7,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F31dc453,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F33617ae,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F35cc76f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F35e44d5,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F364f04a,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F365069f,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F369224c,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F36d3a39,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F3716ceb,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F3790c16,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F3804b6f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F38b7d1b,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F396ae90,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F39b138b,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F3a72fcf,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F3a7e1ee,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F3c2300d,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F3d9239c,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F3de2622,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F3f86579,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4082b6c,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F40c1dc7,segue,excluir,I3,Resumo e texto em idioma fora de ingles e portugues
+F414ba7c,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F41e6e2f,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F4287297,segue,excluir,I3,Resumo e texto em idioma fora de ingles e portugues
+F42b5afc,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F4321319,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4396ea0,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F43f69d2,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4538b93,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F4671cd5,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F46a53c7,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F47ca16f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4850ae1,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4856626,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F497b4b8,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F49b7df0,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F49bc4c9,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F49c6b49,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4a6aee4,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4a923f4,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4a93c83,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4abdea6,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F4bde88d,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4c8f7ff,segue,excluir,I3,Resumo e texto em idioma fora de ingles e portugues
+F4e29a91,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F4ee22bd,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F4eef4f3,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F4f05b00,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F4f39cc8,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F51a42d0,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F53b1fd8,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F53e05fe,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F540910c,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F542d121,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F54d2a68,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F5526234,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F561e246,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F569acf5,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F57093c7,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F57fb3d2,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F587e9b8,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F59b0c39,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F59e244b,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F5a096d3,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F5a7f509,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F5aa5817,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F5c9261f,segue,excluir,E1,Tutorial ou capitulo de uso ou caso de arquitetura conjunta sem discutir a escolha
+F5d9534d,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F5dcb312,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F5e3dc99,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F5fdb388,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F6051fb3,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F60b717a,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F60bae64,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F60c5328,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F61a5ad0,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F61b8555,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F6281cb4,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F62d82af,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F62fccba,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F634555b,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F63473a5,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F63a73c9,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F63b6ee0,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F6481ff2,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F6485038,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F6528922,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F658879b,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F6669cc6,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F66759a0,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F6719175,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F678972c,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F67cc3a2,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F67f32d0,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F6910c55,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F691f460,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F692d35f,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F6a32b5f,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F6a40c12,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F6a43585,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F6b1a3fe,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F6b4edd3,segue,excluir,E2,Compara apenas configuracoes do PostgreSQL ou sistemas de mesmo tipo
+F6bf4ebe,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F6daf4bd,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F6deb102,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F6ed62d6,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F6fd6b55,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7085449,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F71008b9,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F71bce42,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F71e7af4,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F72f1c91,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7305eaf,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F754cef3,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F76e1756,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7717e5e,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F77e3614,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F78355b1,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F783695d,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F79701f4,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F79ef8a6,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F7a7bc16,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7b1b536,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7b5083c,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7bb0b63,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7ca7082,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7d6ecf7,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7d9b109,excluir,,I1,Titulo mostra aplicacao ou tema sem escolha entre PostgreSQL e motor especializado
+F7db1f8e,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7dda018,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7dedb96,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7e2c598,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7e57a47,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7e82d8e,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7f07925,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F7fa8787,excluir,,E1,Software release ou conjunto de dados sem discussao de escolha
+F80a7a50,excluir,,I3,Titulo em idioma fora de ingles e portugues
+F8103c31,segue,incluir,,Compara ou discute PostgreSQL contra motor especializado ou banco unico contra poliglota
+F813682e,segue,excluir,I1,Usa PostgreSQL ou motor especializado como componente sem discutir a escolha entre eles
+F81b4b54,excluir,,I3,Titulo em idioma fora de ingles e portugues

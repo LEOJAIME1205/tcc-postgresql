@@ -1,0 +1,5 @@
+codigo,decisao_revista,motivo
+F86c2237,resumo,benchmark do PostGIS pode comparar com outro motor geoespacial; na dúvida segue
+F0debd1b,resumo,event sourcing com Kafka contra CRUD pode pesar a escolha; na dúvida segue
+F3468bd7,resumo,multimodelo contra especializados equivalentes atende a segunda parte do I1
+F508cff7,resumo,bancos multimodelo contra MongoDB pode atender a segunda parte do I1

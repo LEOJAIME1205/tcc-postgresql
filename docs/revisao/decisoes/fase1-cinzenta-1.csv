@@ -1,0 +1,704 @@
+codigo,decisao,criterio,justificativa
+C00184dd,excluir,E1,documentação de produto
+C00a0660,excluir,E1,agregador DB-Engines
+C00aa8d4,excluir,E1,resumo semanal de notícias
+C00ba581,incluir,I1,compara pgvector e Weaviate
+C0129697,excluir,E1,introdução ao RabbitMQ
+C01545c3,excluir,E1,documentação oficial
+C01c4e97,incluir,I1,Postgres substituindo MongoDB e filas
+C01ef3a6,excluir,E1,explicação de mensageria sem comparação
+C026574d,excluir,E2,só busca textual do Postgres
+C02b6dc5,excluir,E1,documentação oficial
+C02e3456,incluir,I1,defende usar só Postgres
+C02ee1fc,excluir,E2,compara extensões dentro do Postgres
+C0325e2d,excluir,E3,duplicata de C52ee476
+C037caf0,incluir,I1,Postgres no lugar de Redis e filas
+C039650f,incluir,I1,Postgres substitui Kafka Redis MongoDB
+C04204b7,incluir,I1,persistência de dados na modernização
+C045533d,incluir,I1,pgvector no lugar do Pinecone
+C0480faa,excluir,E1,verbete enciclopédico
+C04cd4dd,excluir,E1,apresentação de produto
+C05399f6,excluir,E1,dica operacional curta
+C056f710,incluir,I2,limites do LISTEN/NOTIFY em escala
+C058bf2e,incluir,I1,TimescaleDB contra InfluxDB
+C059c9e2,incluir,I1,defende usar só Postgres
+C05a061f,excluir,E1,revisão de estudo
+C05a7f1c,excluir,E2,compara só brokers
+C05b73a8,incluir,I1,escolha de banco por carga
+C05c50ed,excluir,E2,particionamento no Postgres
+C06011d3,incluir,I1,InfluxDB contra Timescale
+C0611785,incluir,I1,persistência poliglota
+C0628c2c,incluir,I1,pgvector contra Qdrant
+C0633891,excluir,E1,sincronização técnica sem discussão
+C06a59e1,excluir,E1,demonstração de uso
+C06d5923,excluir,E1,página de produto
+C06d7c2b,incluir,I1,persistência poliglota
+C06dd5e7,incluir,I1,Elasticsearch contra Postgres
+C06ef46a,incluir,I1,persistência poliglota
+C06fab32,excluir,E1,documentação oficial
+C074bef3,incluir,I1,benchmark vetorial com Postgres
+C077f940,incluir,I1,pgvector contra Pinecone e Qdrant
+C078dcf7,incluir,I1,argumento sobre bancos relacionais
+C0798a8a,incluir,I1,defende Postgres para tudo
+C080a7ab,excluir,E1,explicação de broker
+C087ae1b,excluir,E1,problema técnico do RabbitMQ
+C08a2cf8,incluir,I1,persistência poliglota
+C08ff146,incluir,I1,fila no Postgres em escala
+C0920fca,excluir,E1,tutorial em coreano
+C0954d03,incluir,I1,persistência poliglota
+C09af5c5,incluir,I1,Postgres para tudo
+C09dffb0,incluir,I1,Postgres na busca
+C0a034db,excluir,E1,tutorial
+C0a09a3f,incluir,I1,escolha de bancos em microsserviços
+C0a17de5,incluir,I1,fila no Postgres
+C0a2e171,excluir,E1,tutorial RabbitMQ
+C0a3cd93,incluir,I1,ascensão do Postgres
+C0ad7e37,incluir,I1,escolha de banco distribuído
+C0afb2df,excluir,E1,arquitetura de exemplo
+C0b1afaf,incluir,I1,Just Use Postgres
+C0b5ce4e,excluir,E1,demonstração de dados temporais
+C0b77fd8,excluir,E2,ajuste dentro do Postgres
+C0b8c427,incluir,I1,Postgres substitui Redis e Kafka
+C0bd6059,excluir,E2,Timescale contra Postgres puro
+C0be7b94,incluir,I1,Elasticsearch para Postgres
+C0beb2cc,excluir,3.3,espelho de fórum
+C0c02ecb,excluir,E1,guia de uso
+C0c82f1c,excluir,E1,tutorial
+C0cbda17,excluir,E2,extensões do Postgres entre si
+C0cc7cd3,excluir,E3,duplicata de C0628c2c
+C0cf906f,excluir,E2,ajuste do pgvector
+C0d02091,incluir,I1,TimescaleDB contra InfluxDB
+C0d8267d,incluir,I1,Postgres no lugar do Elasticsearch
+C0db3e75,excluir,E1,guia de uso
+C0dc8790,excluir,E1,nota técnica de recurso
+C0ddd0cc,excluir,E1,explicação básica SQL e NoSQL
+C0e112ef,incluir,I1,benchmark de bancos vetoriais
+C0e12206,incluir,I1,escolha de dados em microsserviços
+C0e1cbde,incluir,I1,pg_search contra Elasticsearch
+C0e398ee,incluir,I1,panorama de bancos vetoriais
+C0e3cd29,excluir,E1,apresentação de produto
+C0e4a86b,incluir,I1,Postgres na busca
+C0e4b137,excluir,3.3,espelho de fórum
+C0ea8d6a,incluir,I1,um só banco
+C0ebdbf6,excluir,E2,compara pilhas do Postgres
+C0ecdd53,excluir,E1,sessão de produto
+C0ef686a,excluir,E1,padrão técnico sem escolha
+C0efc117,excluir,E1,explicação introdutória
+C0f0f746,incluir,I1,Postgres para tudo
+C0f37661,excluir,E1,ferramenta de editor
+C0f3a2a8,incluir,I1,Postgres no lugar de banco vetorial
+C0f62c43,excluir,E2,Postgres contra SQLite
+C0f7238c,excluir,E3,duplicata de C0d02091
+C0f7a302,incluir,I1,limites da busca textual no Postgres
+C0fa16fc,incluir,I1,persistência poliglota
+C0fb26ce,excluir,E3,duplicata de C0628c2c
+C0fe20fb,excluir,E1,fora do tema
+C0fe88b4,excluir,E1,anúncio de produto
+C0ff05fd,excluir,E2,compara só brokers
+C10b57d0,incluir,I1,busca no banco contra Elastic
+C10c1307,incluir,I1,pgvector no lugar do Pinecone
+C10d66d3,incluir,I1,Just Use Postgres
+C111f2b6,excluir,E1,agregador DB-Engines
+C11582b4,excluir,E3,duplicata de C647168f
+C1158df5,excluir,E1,perfil do LinkedIn
+C1170410,incluir,I1,pgvector contra alternativa dedicada
+C118bacb,incluir,I1,pgvector no lugar do Pinecone
+C11e8c73,excluir,E1,desenvolvimento do próprio Postgres
+C11fc67e,excluir,E1,tutorial
+C1227d60,excluir,I3,texto em coreano
+C124dbe5,incluir,I1,bancos vetoriais contra SQL
+C13c6046,incluir,I1,benchmark de séries temporais
+C13f76d7,incluir,I1,ClickHouse contra TimescaleDB
+C13fd685,incluir,I1,SQL distribuído contra poliglota
+C14231f9,incluir,I1,fila no Postgres
+C1427452,excluir,E1,relatório de uso
+C1470c42,excluir,E1,guia de início
+C14b9157,excluir,E1,documentação de produto
+C1561f16,incluir,I1,busca no Postgres contra servidores dedicados
+C156398b,incluir,I1,quando sair do Postgres para OLAP
+C15cc198,excluir,E1,pergunta técnica
+C15dff52,excluir,E1,apresentação de ferramenta
+C161e512,excluir,E2,MySQL contra Postgres
+C163a888,incluir,I1,Postgres contra Elasticsearch
+C166eee8,excluir,E1,anúncio de produto
+C168bc9c,incluir,I1,fila no Postgres
+C168d1b7,incluir,I1,por que o Postgres vence
+C16afd36,incluir,I1,excesso de tecnologias na pilha
+C16c0351,incluir,I1,banco compartilhado em engenharia
+C16e8b97,incluir,I1,persistência poliglota
+C1724c18,incluir,I1,pgvector contra Pinecone e Weaviate
+C17b3ed1,excluir,E1,tutorial RabbitMQ
+C17ca078,excluir,3.3,espelho de fórum
+C180d753,excluir,E1,tutorial de vetores
+C180f21d,excluir,E2,compara bancos relacionais
+C181b9e6,incluir,I1,desempenho pgvector contra dedicados
+C19365a7,incluir,I1,TimescaleDB contra NoSQL temporal
+C194084f,incluir,I1,Postgres como fila
+C194a8cf,incluir,I1,crítica ao pgvector
+C197e0a6,excluir,E1,documentação de produto
+C1a0eabb,incluir,I1,ClickHouse contra PostgreSQL
+C1a1fe09,excluir,3.3,lista de e-mail
+C1a82e89,excluir,E1,agregador DB-Engines
+C1a9beca,excluir,E3,duplicata de C53bc7cf
+C1b2b94a,incluir,I1,quando não usar Postgres
+C1b4a72b,excluir,E3,duplicata de C51e835f
+C1b7f8cc,incluir,I1,JSON no Postgres contra NoSQL
+C1b804d5,incluir,I1,Postgres em qualquer escala
+C1b983f3,excluir,E1,fora do tema
+C1bba983,excluir,E1,caso de uso sem comparação
+C1c20de0,incluir,I1,benchmark TimescaleDB contra QuestDB
+C1c228fa,excluir,E1,opinião sobre produto
+C1c434dd,incluir,I1,Postgres para fluxos duráveis
+C1c4b2a1,excluir,E1,índice RSS
+C1c99a42,incluir,I1,pgvector contra Pinecone
+C1c9d117,incluir,I1,just use pg
+C1caa801,incluir,I1,inclui fila no Postgres contra brokers
+C1cb80d0,excluir,E1,tutorial
+C1cbdb08,incluir,I1,escala vetorial no Postgres
+C1d32cad,incluir,I1,consolidação de pilha de dados
+C1d85c7f,excluir,E3,duplicata de C00ba581
+C1db5f9e,excluir,E1,anúncio de produto
+C1dc355c,incluir,I1,Postgres contra Kafka
+C1e2fa18,incluir,I1,NoSQL dentro do Postgres
+C1e3126b,incluir,I1,sem Redis nem Kafka
+C1e6e627,incluir,I1,Meilisearch contra PostgreSQL
+C1e96f3c,incluir,I1,pgvector contra dedicados
+C1e9c858,excluir,E1,ajuste de fila no Postgres
+C1ee9580,incluir,I1,Postgres contra Elasticsearch
+C1f17b78,excluir,E1,documentação de produto
+C1f48d6f,excluir,E1,operação do Postgres
+C1f691a1,incluir,I1,migração de TimescaleDB para ClickHouse
+C1fb352a,excluir,E1,apresentação do QuestDB
+C1fb3c9e,excluir,E1,perfil de comentários
+C1fd88e1,excluir,E1,fora do tema
+C1fe544a,excluir,E2,Timescale contra relacional
+C201a629,excluir,I3,vídeo em coreano
+C20577e1,excluir,E1,tutorial
+C2057ca7,incluir,I1,capítulo de livro Just Use Postgres
+C207f094,excluir,E2,compara só motores especializados
+C2091e44,excluir,E1,roteiro de versão
+C20a6241,excluir,E1,ferramenta de importação
+C20be71a,incluir,I1,crítica aos bancos vetoriais
+C212ffa6,excluir,E1,ferramenta de produto
+C2144f32,excluir,E1,casos de uso de RabbitMQ
+C219a257,incluir,I1,outbox contra broker
+C219fa6e,excluir,E1,tutorial
+C21a8cc8,excluir,E2,compara índices do Postgres
+C21dc015,incluir,I1,pgvector contra Pinecone
+C21ff457,excluir,E2,benchmark só do pgvector
+C2202f54,excluir,E1,explicação introdutória
+C2268b14,excluir,E1,agregador DB-Engines
+C2277f58,excluir,E1,página de produto
+C22ab094,incluir,I1,episódio de podcast sobre Postgres
+C22bbe55,excluir,E1,agregador DB-Engines
+C22f682e,excluir,E1,resumo de livro
+C22f6969,incluir,I1,lista de bancos temporais
+C230b646,incluir,I1,artigo acadêmico sobre vetores no Postgres
+C23368c2,incluir,I1,pgvector contra bancos vetoriais
+C235abcf,excluir,E1,documentação de extensão
+C235dfbc,excluir,3.3,fórum
+C23af281,excluir,E1,demonstração de produto
+C23bacb9,excluir,E3,duplicata de C00ba581
+C241e17d,excluir,E3,duplicata de C21dc015
+C2420496,incluir,I1,modelo de dados temporais
+C247d6dc,excluir,E1,agregador DB-Engines
+C248a664,excluir,3.3,Hacker News
+C24cb932,excluir,E1,infraestrutura sem comparação
+C252e41c,incluir,I1,editorial sobre bancos
+C253c433,excluir,E1,explicação introdutória
+C253d6c0,excluir,E1,página de produto
+C25b7cba,incluir,I1,SQL contra NoSQL medido
+C25feb3a,excluir,E1,curso introdutório
+C2605460,incluir,I1,desacoplar persistência
+C266b1ca,incluir,I1,pgvector contra bancos vetoriais
+C266cf47,incluir,I1,Postgres contra Kafka
+C26a9c86,excluir,E1,explicação de RabbitMQ
+C26c6dea,incluir,I1,bancos de séries temporais
+C26dc9d8,excluir,E3,duplicata de C7f18fe9
+C271a512,excluir,I3,texto em russo
+C27608e7,incluir,I1,persistência poliglota
+C278ec8a,incluir,I1,compara pgvector e bancos vetoriais
+C27db79b,incluir,I1,pgvector contra Qdrant
+C281aabb,incluir,I1,precisa de banco vetorial
+C28f56a7,excluir,E1,dica de índice
+C2922db7,excluir,E1,tabela de características
+C296cf1a,excluir,E3,duplicata de C33af4cd
+C2977cb0,excluir,E1,event sourcing sem comparação
+C298ad9a,excluir,E1,anúncio de produto
+C2a05f56,excluir,E3,duplicata de C2b82575
+C2a11633,excluir,E1,documentação de produto
+C2a2d3f2,incluir,I1,migrar para Postgres
+C2a47d9d,incluir,I1,escolha SQL NoSQL poliglota
+C2a75ca1,incluir,I1,quando não usar Postgres
+C2a7b00b,incluir,I1,busca textual contra Elasticsearch
+C2aa285e,excluir,E3,duplicata de C5399a4f
+C2ad5647,excluir,E1,tutorial de padrão
+C2b173cf,excluir,E1,apresentação de produto
+C2b2209f,excluir,3.3,espelho de fórum
+C2b33525,incluir,I1,banco como fila
+C2b34c96,excluir,E1,agregador StackShare
+C2b3e337,incluir,I1,pgvector contra Chroma
+C2b4898d,excluir,E2,compara só brokers
+C2b82575,incluir,I1,post de blog sobre bancos
+C2bea227,incluir,I1,banco como fila
+C2c751cf,incluir,I1,pgvector no lugar do Pinecone
+C2cacc26,excluir,E1,demonstração patrocinada
+C2cb0f6f,excluir,E1,agregador DB-Engines
+C2cf503c,incluir,I1,ParadeDB contra Elasticsearch
+C2cf6618,excluir,E2,compara índices no Postgres
+C2cfcdf4,incluir,I1,pgvector contra turbopuffer
+C2d1ec87,incluir,I1,texto de blog sobre bancos
+C2d58248,incluir,I1,série de blog sobre Postgres
+C2d7fdac,excluir,E1,explicação básica
+C2d9ed70,incluir,I1,persistência poliglota
+C2da9c20,incluir,I1,persistência poliglota
+C2dd995f,incluir,I1,de quatro bancos para um
+C2e36795,incluir,I1,MongoDB trocado por Postgres
+C2e3fa58,incluir,I1,InfluxDB contra TimescaleDB
+C2e84f86,excluir,E1,demonstração de uso
+C2e88ce2,excluir,E1,introdução ao produto
+C2ecc915,excluir,E1,documentação de produto
+C2ee7901,incluir,I1,limites do pgvector
+C2ee8087,incluir,I1,extensão contra Elasticsearch
+C2efb508,excluir,E1,lista de extensões
+C2f0cc07,excluir,E1,explicação de RabbitMQ
+C2f2cc5b,excluir,E1,tutorial de extensão
+C2f34d88,excluir,E2,compara só motores de busca
+C2f84eb5,incluir,I1,just use postgres
+C2f977b4,excluir,E1,demonstração de versão
+C2fc5717,excluir,E1,estatísticas de uso
+C2fea7eb,incluir,I1,Postgres para tudo
+C301521d,excluir,E2,compara recursos do Redis
+C302217d,excluir,E1,apresentação de produto
+C306717b,excluir,E2,migração entre motores especializados
+C31bf18f,incluir,I1,dispensar banco vetorial dedicado
+C31c3eb3,incluir,I1,entrevista sobre banco temporal
+C31f4b25,excluir,E1,documentação de produto
+C322109d,incluir,I1,busca textual contra Elasticsearch
+C323a68d,incluir,I1,just use postgres
+C3316501,incluir,I1,quando usar SQL ou NoSQL
+C3343402,incluir,I1,Postgres substitui seis bancos
+C3366182,excluir,E1,migração de instância
+C337c75b,incluir,I1,banco temporal contra Postgres
+C338ca23,excluir,E2,página comparativa de motor de busca
+C33af4cd,incluir,I1,Postgres engolindo bancos
+C33b3798,incluir,I1,artigo acadêmico sobre arquiteturas
+C33fb799,incluir,I1,InfluxDB contra TimescaleDB
+C342eab0,incluir,I1,pgvector contra Pinecone
+C342fc22,excluir,E1,sessão de produto
+C3435469,incluir,I1,análise de mercado sobre Postgres
+C3442c9f,incluir,I1,Postgres substitui a pilha
+C345a630,excluir,E1,perfil do LinkedIn
+C34672ad,excluir,E1,agregador StackShare
+C34f56a0,excluir,3.3,espelho de fórum
+C353c350,excluir,E1,agregador DB-Engines
+C3548a79,excluir,E1,agregador StackShare
+C356eb5f,excluir,E1,guia de migração
+C357f509,incluir,I1,Postgres para tudo
+C3582570,incluir,I1,BM25 no Postgres contra Elasticsearch
+C35a757f,excluir,E1,explicação genérica
+C35b32dc,incluir,I1,persistência poliglota
+C367d7ab,incluir,I1,pgvector contra banco dedicado
+C36a7887,excluir,E1,slides técnicos curtos
+C36c7829,incluir,I1,capítulo de livro Postgres is Enough
+C36d3e56,excluir,E2,compara só brokers
+C36ef4c8,incluir,I1,busca vetorial em banco transacional
+C3744634,excluir,E1,perfil do LinkedIn
+C37a152c,excluir,E1,documentação de produto
+C37b40c1,incluir,I1,pgvector contra bancos vetoriais
+C37cb56e,incluir,I1,fila no Postgres contra Kafka
+C38068ff,incluir,I1,projeto de banco simples
+C3860b25,incluir,I1,Manticore contra PostgreSQL
+C3867cbe,excluir,E1,tutorial
+C3870510,incluir,I1,evolução das arquiteturas de banco
+C38b04ef,incluir,I1,TimescaleDB no lugar de InfluxDB
+C38c5f3b,incluir,I1,reduzir a pilha com Postgres
+C38e86c0,excluir,E1,explicação introdutória
+C3932733,incluir,I1,vetores no Postgres
+C39ede52,incluir,I1,persistência poliglota
+C3a07d9d,excluir,E1,agregador G2
+C3a1f07e,excluir,3.3,espelho de fórum
+C3a5b4a3,excluir,I3,vídeo em vietnamita
+C3a9f5f9,incluir,I1,InfluxDB contra PostgreSQL
+C3ab0ec7,excluir,E2,compara fila e log
+C3ad9029,excluir,E1,migração sem comparação
+C3afdd67,incluir,I1,InfluxDB contra TimescaleDB
+C3b1d594,incluir,I1,um ou vários bancos
+C3b20351,incluir,I1,debate Postgres para tudo
+C3b47e7a,incluir,I1,adoção do Postgres
+C3b51291,excluir,E3,duplicata de C0e1cbde
+C3b74fe2,incluir,I1,Pinecone contra pgvector
+C3bacd90,incluir,I1,Postgres como único backend
+C3bd244f,excluir,E3,duplicata de C078dcf7
+C3c074e8,excluir,E1,tutorial
+C3c72fea,incluir,I1,busca textual no Postgres
+C3c7fd68,incluir,I1,persistência poliglota
+C3cbdbf1,incluir,I1,ParadeDB para busca
+C3cf2acd,excluir,E1,palestra de versão
+C3d172ec,excluir,3.3,anexo de lista de e-mail
+C3d5727f,incluir,I1,dispensar Elasticsearch
+C3d9031e,incluir,I1,pgvector contra bancos vetoriais
+C3dce8e3,excluir,E1,agregador StackShare
+C3de7783,incluir,I1,texto de blog sobre bancos
+C3e0bbf8,excluir,E1,introdução ao produto
+C3e1a30c,incluir,I1,do Postgres para ClickHouse
+C3e59872,incluir,I1,Kafka contra Postgres
+C3ec66c0,incluir,I1,Postgres como base para IA
+C3ed9073,excluir,E1,agregador DB-Engines
+C3f07b6b,incluir,I1,bancos vetoriais ainda necessários
+C3f27043,excluir,E2,compara bancos especializados
+C3f70a30,incluir,I1,plataforma geral de banco
+C3f9b272,incluir,I1,ClickHouse contra TimescaleDB
+C3ff2583,incluir,I1,sair do Postgres ou ficar
+C3fff7e2,excluir,E1,agregador DB-Engines
+C4026a18,excluir,E1,demonstração de implantação
+C40e86c5,excluir,E1,palestra de versão
+C40ebe92,excluir,E1,pergunta técnica
+C40eefc1,incluir,I1,PostgreSQL contra Cassandra
+C40f62a5,incluir,I1,fila no Postgres contra brokers
+C4106a4d,excluir,E1,agregador StackShare
+C412f421,excluir,E1,repositório de extensão
+C4139a5f,excluir,E3,duplicata de C7f18fe9
+C41bffe7,excluir,E1,explicação introdutória
+C41d21d5,excluir,E1,guia técnico de instalação
+C41f9881,incluir,I1,benchmark Pinecone pgvector Upstash
+C420c2ce,incluir,I1,persistência poliglota
+C420d1fc,incluir,I1,Postgres no lugar de Kafka
+C424404d,excluir,E1,internas do InfluxDB
+C424fab0,incluir,I1,Pinecone contra pgvector
+C42a85ee,excluir,E2,compara só motores especializados
+C42c3d17,excluir,E1,tutorial de índices
+C42e9354,excluir,E1,documentação de produto
+C42ed545,incluir,I1,QuestDB TimescaleDB InfluxDB
+C4376cf1,excluir,E1,manutenção do Postgres
+C438840a,excluir,E2,compara só brokers
+C43a7d12,excluir,E1,introdução ao produto
+C43c194a,incluir,I1,trocaram Pinecone por pgvector
+C43c459b,incluir,I1,Postgres contra Pinecone
+C43f5ca8,incluir,I1,Postgres contra Qdrant
+C441185b,incluir,I1,InfluxDB contra Timescale
+C4412a62,excluir,E3,duplicata de C0bd6059
+C44294c3,excluir,E1,opinião sobre produto
+C44a907e,incluir,I1,banco único na era da IA
+C44fae26,excluir,E1,demonstração de uso
+C45309cd,excluir,E1,explicação de filas
+C458ae59,excluir,E1,ambiente local
+C45ecd0e,incluir,I1,just use postgres
+C463b559,excluir,E3,duplicata de C5399a4f
+C4671ed2,incluir,I1,conteúdo não identificado
+C4717c50,excluir,E1,receita de fila
+C4741665,excluir,E1,armazenamento interno
+C47516f8,excluir,E1,tutorial
+C4753262,excluir,E2,compara extensões do Postgres
+C4758250,incluir,I1,persistência poliglota
+C4762ccb,excluir,E1,ferramenta de sincronização
+C47c6ce7,incluir,I1,busca textual contra alternativas
+C4802402,excluir,3.3,lista de e-mail
+C483bb21,incluir,I1,pgvector contra bancos dedicados
+C48563bc,excluir,E1,tutorial
+C48b5bd3,excluir,E1,notas de versão
+C48b5c0e,incluir,I1,SQL contra os demais
+C48ff555,excluir,E1,tutorial
+C494dd57,incluir,I1,Postgres em vez de NoSQL
+C4967ece,incluir,I1,inclui filas no Postgres
+C4a20567,excluir,E1,introdução ao produto
+C4a2c803,excluir,E2,compara só brokers
+C4a567c8,incluir,I1,persistência poliglota
+C4abe78e,incluir,I1,como escolher banco temporal
+C4af3ce9,incluir,I1,persistência poliglota
+C4afedcc,incluir,I1,latência de bancos vetoriais
+C4b37101,excluir,E1,tutorial de sincronização
+C4b7538d,incluir,I1,explosão de bancos
+C4b76c20,excluir,E1,palestra geral
+C4b7d921,excluir,E1,tutorial
+C4b962d0,excluir,E1,funcionamento do Elasticsearch
+C4ba0d07,excluir,E1,documentação de produto
+C4bb72e1,excluir,E2,compara só motores especializados
+C4bb87d2,incluir,I1,estudo de desempenho temporal
+C4c403d7,incluir,I1,relacionais para IA
+C4c6de35,excluir,E1,verbete enciclopédico
+C4c7b59d,excluir,E1,agregador DB-Engines
+C4cb1a11,incluir,I1,pgvector contra Pinecone
+C4cde85e,incluir,I1,um banco para todos
+C4cf715e,excluir,E1,tutorial
+C4cf7c41,excluir,E1,tutorial RabbitMQ
+C4cfd887,incluir,I1,banco único contra poliglota
+C4d00090,incluir,I1,NoSQL e persistência poliglota
+C4d30499,incluir,I1,limite do Postgres contra Redis Kafka
+C4d73dc9,excluir,E1,explicação introdutória
+C4da3599,incluir,I1,crítica a benchmarks do pgvector
+C4db8577,incluir,I1,Postgres e OpenSearch
+C4dcee02,excluir,E2,Postgres contra MySQL
+C4dec054,excluir,E1,caso de cliente de produto
+C4df2a67,incluir,I1,trocar Pinecone por Neon
+C4e03406,incluir,I1,persistência poliglota
+C4e0d021,excluir,E3,duplicata de C306717b
+C4e9f1f2,excluir,E1,tutorial
+C4f118f2,excluir,E2,compara só motores de busca
+C4f1d0ca,excluir,E1,tutorial
+C4f6be3b,incluir,I1,critérios para escolher banco
+C5057e29,excluir,3.3,espelho de fórum
+C50fd5c0,excluir,E1,agregador StackShare
+C5149b52,incluir,I1,Elasticsearch junto ao SQL
+C51aafa4,excluir,E1,tutorial
+C51e835f,incluir,I1,extensões substituem bancos
+C527bc23,excluir,E1,ferramenta de migração
+C52814a6,excluir,E1,anúncio de produto
+C529d8db,incluir,I1,Kafka contra Postgres
+C52a49c7,incluir,I1,fila no Postgres
+C52ee476,incluir,I1,consolidar bancos de dados
+C53059cf,excluir,E1,particionamento no Postgres
+C532d034,incluir,I1,busca híbrida no Postgres
+C535daa9,incluir,I1,persistência poliglota
+C5371867,excluir,E1,curso
+C538c8d8,excluir,E1,tutorial
+C5399a4f,incluir,I1,busca textual contra Elasticsearch
+C53b5200,incluir,I1,como escolher SQL ou NoSQL
+C53bc7cf,incluir,I1,pgvector contra Pinecone
+C53f6e12,excluir,E1,explicação introdutória
+C53fdd91,incluir,I1,como escolher SQL ou NoSQL
+C541534c,incluir,I1,tipos de banco e escolha
+C542f7ca,excluir,E1,tutorial
+C5445673,excluir,E1,página de produto
+C54c13de,excluir,E1,trailer de curso
+C54e0524,incluir,I1,medir antes de comprar banco vetorial
+C54e2559,excluir,E1,explicação de recurso
+C54ea953,incluir,I1,newsletter de engenharia
+C552ba59,incluir,I1,quando parar de usar só Postgres
+C55fb3c6,incluir,I1,limites do Postgres
+C5660b07,excluir,E1,palestra geral
+C5682b04,excluir,E1,documentação oficial
+C56985c6,incluir,I1,pgvector contra bancos vetoriais
+C56b9ebb,incluir,I1,Solid Queue contra Sidekiq
+C5717162,excluir,E1,tutorial
+C57a311f,excluir,E1,agregador StackShare
+C57a928e,incluir,I1,escolha SQL NoSQL poliglota
+C57ce74d,incluir,I1,crítica aos bancos especializados
+C5839dbf,excluir,E1,explicação básica
+C58d3df7,incluir,I1,fila no Postgres contra Kafka
+C593da2c,incluir,I1,persistência poliglota
+C594bd99,incluir,I1,texto de blog sobre bancos
+C59595e1,excluir,E3,duplicata de C5399a4f
+C5982810,excluir,E1,lista de extensões
+C59ca962,excluir,E2,compara só bancos vetoriais
+C59d89ef,excluir,E2,Postgres contra Timescale
+C5a1d67b,excluir,E1,documentação de produto
+C5aba35b,excluir,E1,explicação de RabbitMQ
+C5ae4a1d,excluir,E1,explicação introdutória
+C5b12859,excluir,E3,duplicata de C181b9e6
+C5b1a649,incluir,I1,limite do pgvector contra Mongo
+C5b8d13a,excluir,3.3,lista de e-mail
+C5bb92ca,incluir,I1,busca textual contra Elasticsearch
+C5bc5ca6,excluir,E1,agregador Capterra
+C5bd2880,excluir,E1,repositório de extensão
+C5c06af2,incluir,I1,compara bancos temporais
+C5c1a73b,excluir,3.3,fórum de produto
+C5c2698d,incluir,I1,Postgres para tudo
+C5c6e2fd,excluir,E1,curso de BullMQ
+C5c77cde,excluir,E1,agregador DB-Engines
+C5c986c0,excluir,E1,tutorial de pipeline
+C5d4e49d,incluir,I1,poliglota contra multimodelo
+C5d4eae6,excluir,E2,só banco de documentos
+C5d7c87c,excluir,E2,compara extensões do Postgres
+C5dccfea,incluir,I1,SQL NoSQL e poliglota
+C5df0bf4,excluir,E1,agregador DB-Engines
+C5e190ec,excluir,E1,lógica de negócio no banco
+C5e25d02,excluir,3.3,espelho de fórum
+C5e2df80,excluir,E1,vídeo promocional
+C5e7bb5b,excluir,E1,tutorial curto
+C5ec12ca,incluir,I1,escolher SQL ou NoSQL por dados
+C5ec4419,incluir,I1,pgvector contra Pinecone e Qdrant
+C5ee6bf7,excluir,E1,documentação oficial
+C5f15cd7,excluir,E1,documentação de produto
+C5f50487,excluir,E1,página de produto
+C5f5a82e,excluir,E1,arquitetura de produto
+C5fa5b44,incluir,I1,Postgres como banco para tudo
+C5fc7751,incluir,I1,BM25 no Postgres
+C5fd83f0,excluir,E1,explicação de busca
+C60026c0,excluir,E1,tutorial de outbox
+C601ef6d,incluir,I1,compara bancos temporais
+C602c998,excluir,E1,replicação do Postgres
+C60a3792,incluir,I1,Kafka contra Postgres
+C60c6143,incluir,I1,busca no Postgres contra externos
+C60ee7a1,excluir,E1,agregador G2
+C60f5228,excluir,E1,funcionamento de produto
+C6104949,incluir,I1,banco relacional para mensagens
+C6134d27,incluir,I1,Postgres como pilha suficiente
+C6152079,excluir,E1,anúncio de produto
+C6166003,excluir,E3,duplicata de C212ffa6
+C61c1cac,excluir,E1,pool de conexões
+C61ca926,incluir,I1,custo oculto de escalar Postgres
+C62254cb,excluir,E3,duplicata de C074bef3
+C6280099,incluir,I1,escolha de banco vetorial
+C62e7174,excluir,E1,documentação de produto
+C6332dbc,incluir,I1,custo da persistência poliglota
+C633497e,incluir,I1,análise de mercado
+C6351795,incluir,I1,maximalismo do Postgres
+C636d9f7,incluir,I1,episódio de podcast sobre Postgres
+C63db2e1,incluir,I1,séries temporais para relacionais
+C63f40d0,incluir,I1,NOTIFY contra RabbitMQ
+C6413aab,incluir,I1,busca no Postgres contra Elastic
+C6424fbb,excluir,E1,documentação de produto
+C647168f,incluir,I1,Postgres como fila de jobs
+C6483208,excluir,E1,documentação de produto
+C648c0fd,incluir,I1,custo e desempenho pgvector Pinecone
+C64ef58f,excluir,E1,agregador DB-Engines
+C651392d,excluir,E3,duplicata de C420d1fc
+C6527f69,incluir,I1,prós e contras SQL NoSQL
+C65389d7,excluir,E1,padrão outbox técnico
+C6560e14,excluir,E1,agregador DB-Engines
+C656bfce,excluir,I3,vídeo em hindi
+C65cc31b,excluir,E1,tutorial
+C66b89ba,incluir,I1,estratégias relacional e NoSQL
+C671223d,excluir,E3,duplicata de C648c0fd
+C674073c,excluir,E3,duplicata de C0a09a3f
+C6756b28,incluir,I1,Elasticsearch contra Postgres
+C675dc6b,excluir,E3,duplicata de C43f5ca8
+C678056e,excluir,E1,guia de configuração
+C67a174c,incluir,I1,artigo sobre bancos
+C67ee6b4,excluir,E2,compara só brokers
+C683652a,incluir,I1,crítica a bancos vetoriais dedicados
+C68498c8,incluir,I1,Postgres como fila
+C68514c7,excluir,E3,duplicata de C43c194a
+C68e0983,excluir,3.3,espelho de fórum
+C6904606,excluir,E2,Postgres contra TimescaleDB
+C6942818,incluir,I1,Just Use Postgres
+C6970f85,excluir,E1,tutorial RabbitMQ
+C69ec776,excluir,E1,tutorial RabbitMQ
+C6a1515c,excluir,E1,ajuste do pgvector
+C6a7e511,excluir,E1,agregador DB-Engines
+C6a8634b,incluir,I1,um Postgres no lugar de cinco bancos
+C6addfae,incluir,I1,persistência poliglota
+C6b0486a,excluir,E1,projeto de extensão
+C6b0a4b6,excluir,E1,notas de versão
+C6b12728,incluir,I1,FAISS Chroma pgvector
+C6b948d2,excluir,E1,tutorial
+C6b9703a,incluir,I1,pgvector em vez de dedicados
+C6bcde44,excluir,E1,estratégias técnicas de outbox
+C6c1662b,incluir,I1,limites de Postgres para tudo
+C6c4bef0,incluir,I1,persistência poliglota
+C6c7ba9f,incluir,I1,Postgres no lugar de Kafka
+C6caf52a,incluir,I1,compara provedores vetoriais
+C6cb4df6,excluir,E1,ajuste de Logstash
+C6ccb0a3,excluir,3.3,espelho de fórum
+C6d6c5fc,excluir,E1,divulgação de consultoria
+C6d7db97,excluir,E2,compara só motores especializados
+C6da0c5e,incluir,I1,escala de séries temporais
+C6db01d2,excluir,E3,duplicata de C0d02091
+C6dc9380,incluir,I1,nota em blog sobre bancos
+C6e22083,excluir,E1,explicação de produto
+C6ec815a,excluir,E1,tutorial de produto
+C6f05233,excluir,E1,agregador StackShare
+C6f15aa1,incluir,I1,crítica ao pgvector
+C6feb48f,excluir,E2,SQLite contra Elasticsearch
+C6ffc6b1,excluir,E1,notas de versão
+C70808f2,incluir,I1,mensagens com Redis Postgres RabbitMQ
+C70a0c7c,incluir,I1,Postgres para tudo
+C70aa339,incluir,I1,Postgres para tudo
+C70d267d,excluir,E2,vetorial contra GraphRAG
+C714c11a,incluir,I1,crítica ao domínio do Postgres
+C7162f62,incluir,I1,Oban contra BullMQ
+C718bc21,excluir,E1,tutorial
+C719133c,excluir,E1,guia de migração
+C7198e1f,excluir,E1,ferramenta de sincronização
+C71a2d64,excluir,3.3,espelho de fórum
+C729aa47,excluir,E1,tutorial
+C72a38d8,incluir,I1,fila no Postgres
+C72b9c45,excluir,E3,duplicata de C648c0fd
+C72dd3af,excluir,E1,tutorial
+C72fe747,excluir,E2,compara formas de recuperação
+C737e146,incluir,I1,escalar fila no Postgres
+C73d4b7e,excluir,E1,tutorial
+C7414aa3,incluir,I1,quando banco vetorial é exagero
+C7441e89,excluir,E1,transmissão de desenvolvimento
+C746034e,excluir,E1,anúncio de produto
+C74ab9be,excluir,E1,agregador DB-Engines
+C74cf6bc,excluir,E1,melhorias do Postgres
+C74d9745,excluir,E2,compara só brokers
+C75024a0,incluir,I1,pgvector contra Pinecone
+C7513261,excluir,E1,anúncio de produto
+C7551345,incluir,I1,limitações do pgvector
+C755e542,excluir,E1,explicação introdutória
+C75a1323,incluir,I1,SQL contra NoSQL
+C75b44dc,incluir,I1,custos de Pinecone Weaviate pgvector
+C75c4a7d,excluir,E1,apresentação curta de extensão
+C762f0af,excluir,E1,explicação de filas
+C767e931,excluir,E3,duplicata de C1e6e627
+C7680d88,incluir,I1,pgvector contra Turbopuffer
+C76cd24e,excluir,E1,anúncio de produto
+C76ddf97,excluir,E3,duplicata de C27608e7
+C76fa373,incluir,I1,dados distribuídos em nuvem
+C7706ef7,excluir,E1,tutorial
+C7781a8c,incluir,I1,custo total de bancos vetoriais
+C779231b,excluir,E1,tutorial
+C77af388,incluir,I1,notícia sobre bancos
+C77cf0b0,incluir,I1,desempenho de Timescale
+C77d9c3a,incluir,I1,bancos vetoriais contra pgvector
+C77e3c5b,excluir,3.3,fórum
+C77f54f0,excluir,E1,tutorial de capítulo
+C782fd41,excluir,E3,duplicata de C714c11a
+C786d0c5,incluir,I1,QuestDB contra TimescaleDB
+C787efcf,excluir,E1,palestra de benchmark genérico
+C78b39f2,excluir,E2,compara fila e pub/sub
+C7923c09,excluir,E1,tutorial
+C796497a,incluir,I1,persistência poliglota
+C79daee6,incluir,I1,escolher SQL ou NoSQL
+C79e03e0,incluir,I1,escolher SQL ou NoSQL
+C79ed4d5,incluir,I1,como decidir o banco
+C79f649f,incluir,I1,trade-offs de bancos vetoriais
+C79f6c2f,excluir,E1,explicação de filas
+C79fbd13,incluir,I1,menciona Just use Postgres
+C7a35ffd,incluir,I1,Postgres versátil
+C7a50820,excluir,E3,duplicata de C45ecd0e
+C7a62a60,incluir,I1,pgvector contra dedicados
+C7a952bf,incluir,I1,persistência poliglota
+C7a9aee5,excluir,E1,notas de versão
+C7af387c,incluir,I1,SKIP LOCKED contra RabbitMQ
+C7b37c9f,excluir,3.3,espelho de fórum
+C7b60cab,excluir,E1,tutorial
+C7b64396,excluir,E1,dica técnica
+C7bc8099,incluir,I1,Weaviate OpenSearch pgvector
+C7bd91dc,excluir,E1,explicação introdutória
+C7bddd5d,excluir,E1,documentação oficial
+C7be4650,excluir,E1,manutenção de fila
+C7c0710c,excluir,E1,tutorial
+C7c19a26,incluir,I1,pgvector contra Vearch
+C7c19aaa,excluir,E1,agregador StackShare
+C7c43c9d,incluir,I1,persistência monolítica
+C7c954ac,excluir,E2,Postgres contra MySQL
+C7c9d2ff,excluir,E1,tutorial
+C7cde349,excluir,E1,perfil do LinkedIn
+C7d07d25,incluir,I1,persistência poliglota
+C7d7d320,incluir,I1,busca textual e Elasticsearch
+C7d82b6b,excluir,E1,página de programação
+C7d938d1,incluir,I1,custo de pgvector contra dedicados
+C7df69bd,incluir,I1,dispensar Elasticsearch
+C7e02030,excluir,E3,duplicata de C51e835f
+C7e20ec0,excluir,E1,explicação introdutória
+C7e9eac3,excluir,E1,anúncio de produto
+C7ea2974,excluir,I3,vídeo em indonésio
+C7ea2e31,excluir,E2,Postgres contra MySQL
+C7eb1976,incluir,I1,capítulo de livro Just Use Postgres
+C7eb2cb0,excluir,E1,tutorial
+C7f18fe9,incluir,I1,escalar vetores no Postgres
+C7f2c2d8,excluir,E3,duplicata de C5c2698d
+C7f829cc,excluir,E1,explicação introdutória
+C7f97500,excluir,E1,agregador StackShare
+C801dd1a,incluir,I1,escolha de banco e poliglota
+C8032772,excluir,E1,tutorial
+C8032b7e,incluir,I1,texto de blog técnico
+C8066584,incluir,I1,Postgres contra Kafka
+C8079221,incluir,I1,pilha trocada por Postgres
+C809dde7,excluir,E1,tutorial
+C812c11a,incluir,I1,fila no Postgres
+C8199d04,excluir,E1,demonstração de projeto
+C824c028,incluir,I1,Postgres para tudo
+C82793ac,excluir,E1,explicação de recurso
+C828e93a,excluir,E3,duplicata de C824c028
+C828f917,incluir,I1,persistência poliglota
+C82bb050,excluir,E1,documentação de produto
+C82bb747,excluir,E1,ferramenta de sincronização
+C82c944b,incluir,I1,just use postgres
+C82d3ed1,excluir,E1,dicas de recursos
+C8302063,incluir,I1,migração para TimescaleDB
+C8313291,incluir,I1,Postgres no lugar de 20 ferramentas

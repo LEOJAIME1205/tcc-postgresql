@@ -1,0 +1,1134 @@
+codigo,decisao,criterio,justificativa
+F81b8aa9,excluir,I1,título sem relação com a escolha
+F81b9084,excluir,I1,título sem relação com a escolha
+F81b94d2,excluir,I1,título sem relação com a escolha
+F81c3b41,excluir,I1,título sem relação com a escolha
+F81dc354,excluir,I1,título sem relação com a escolha
+F81e6cc0,excluir,I1,título sem relação com a escolha
+F82399c8,excluir,I1,título sem relação com a escolha
+F823ae36,excluir,I1,título sem relação com a escolha
+F824378d,excluir,I1,título sem relação com a escolha
+F824b324,resumo,I1-I4,persistência poliglota ou multimodelo
+F8252769,excluir,I1,título sem relação com a escolha
+F8263469,excluir,I1,título sem relação com a escolha
+F826dfb4,excluir,I1,título sem relação com a escolha
+F82a4cf8,resumo,I1-I4,título não resolve a relevância
+F82c8010,excluir,I1,título sem relação com a escolha
+F82e9944,excluir,I1,título sem relação com a escolha
+F82eae29,resumo,I1-I4,persistência poliglota ou multimodelo
+F8304f8d,resumo,I1-I4,título não resolve a relevância
+F83180da,excluir,I1,título sem relação com a escolha
+F8369b71,resumo,I1-I4,persistência poliglota ou multimodelo
+F838573b,excluir,I1,título sem relação com a escolha
+F839356a,excluir,I1,título sem relação com a escolha
+F83a130e,excluir,I1,título sem relação com a escolha
+F83c2d4b,excluir,I1,título sem relação com a escolha
+F8400b5a,excluir,I1,título sem relação com a escolha
+F840cd5a,excluir,I1,título sem relação com a escolha
+F8416dcf,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F8423c5b,resumo,I1-I4,título não resolve a relevância
+F8445c29,excluir,I1,título sem relação com a escolha
+F8447e58,excluir,I1,título sem relação com a escolha
+F844aa6a,resumo,I1-I4,séries temporais com possível comparação
+F846b2dd,excluir,I1,título sem relação com a escolha
+F847750c,excluir,I1,título sem relação com a escolha
+F8491efc,excluir,I1,título sem relação com a escolha
+F84c5feb,excluir,I1,título sem relação com a escolha
+F84d3d9b,resumo,I1-I4,fila ou mensageria com possível comparação
+F84e3360,excluir,I1,título sem relação com a escolha
+F8505c7a,excluir,I1,título sem relação com a escolha
+F851cd6a,excluir,I1,título sem relação com a escolha
+F851fb9b,excluir,I1,título sem relação com a escolha
+F856a6ca,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F856cd81,excluir,I1,título sem relação com a escolha
+F856d989,excluir,I1,título sem relação com a escolha
+F8594d73,excluir,I1,título sem relação com a escolha
+F85c499f,resumo,I1-I4,busca vetorial ou pgvector
+F85c8a02,excluir,I1,título sem relação com a escolha
+F85cfc7f,excluir,I1,título sem relação com a escolha
+F85dca76,excluir,I1,título sem relação com a escolha
+F861296e,resumo,I1-I4,título não resolve a relevância
+F86159d2,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F861e0ce,resumo,I1-I4,título não resolve a relevância
+F863e17a,excluir,I1,título sem relação com a escolha
+F8681d5d,excluir,I1,título sem relação com a escolha
+F869aece,excluir,I1,título sem relação com a escolha
+F869ee5d,excluir,I1,título sem relação com a escolha
+F86a885c,excluir,I1,título sem relação com a escolha
+F86af86c,excluir,I1,título sem relação com a escolha
+F86bea83,excluir,I1,título sem relação com a escolha
+F86c2237,excluir,I1,título sem relação com a escolha
+F870b2fa,excluir,I1,título sem relação com a escolha
+F872762f,excluir,I1,título sem relação com a escolha
+F872a9af,excluir,I1,título sem relação com a escolha
+F872d1ea,resumo,I1-I4,título não resolve a relevância
+F874d4d2,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+F875510f,excluir,I1,título sem relação com a escolha
+F876758d,resumo,I1-I4,persistência poliglota ou multimodelo
+F8773ad8,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F87af16a,excluir,I1,título sem relação com a escolha
+F87d7983,excluir,I1,título sem relação com a escolha
+F880b0b0,excluir,I1,título sem relação com a escolha
+F881d5e8,excluir,I1,título sem relação com a escolha
+F8823e23,excluir,I1,título sem relação com a escolha
+F883a042,excluir,I1,título sem relação com a escolha
+F886083a,excluir,I1,título sem relação com a escolha
+F886827c,excluir,I1,título sem relação com a escolha
+F8882f2c,excluir,I1,título sem relação com a escolha
+F88b05cb,excluir,I1,título sem relação com a escolha
+F88ddb9c,excluir,I1,título sem relação com a escolha
+F88ec22c,excluir,I1,título sem relação com a escolha
+F89635e8,excluir,I1,título sem relação com a escolha
+F896ef93,excluir,I1,título sem relação com a escolha
+F897e035,excluir,I1,título sem relação com a escolha
+F8988452,excluir,I1,título sem relação com a escolha
+F89ab8c2,excluir,I1,título sem relação com a escolha
+F8a2774b,excluir,I1,título sem relação com a escolha
+F8a7b30b,excluir,I1,título sem relação com a escolha
+F8a8baf7,excluir,I1,título sem relação com a escolha
+F8a95276,excluir,I1,título sem relação com a escolha
+F8abc409,excluir,I1,título sem relação com a escolha
+F8ad4a2d,excluir,I1,título sem relação com a escolha
+F8b1679e,excluir,I1,título sem relação com a escolha
+F8b41ace,excluir,I1,título sem relação com a escolha
+F8b54594,excluir,I1,título sem relação com a escolha
+F8bdc710,excluir,I1,título sem relação com a escolha
+F8bde07a,excluir,I1,título sem relação com a escolha
+F8c20347,excluir,I1,título sem relação com a escolha
+F8c215a6,excluir,I1,título sem relação com a escolha
+F8c2678f,excluir,I1,título sem relação com a escolha
+F8c2ce39,excluir,I1,título sem relação com a escolha
+F8c43f17,excluir,I1,título sem relação com a escolha
+F8c473aa,excluir,I1,título sem relação com a escolha
+F8c5b66a,excluir,I1,título sem relação com a escolha
+F8c66847,excluir,I1,título sem relação com a escolha
+F8c70de2,excluir,I1,título sem relação com a escolha
+F8c97ee9,excluir,I1,título sem relação com a escolha
+F8c9de8e,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F8cc2776,excluir,I1,título sem relação com a escolha
+F8ce7dd8,excluir,I1,título sem relação com a escolha
+F8d273d5,excluir,I1,título sem relação com a escolha
+F8d2d5ff,excluir,I1,título sem relação com a escolha
+F8d80802,excluir,I1,título sem relação com a escolha
+F8d8956d,resumo,I1-I4,persistência poliglota ou multimodelo
+F8d90419,excluir,I1,título sem relação com a escolha
+F8dbb818,excluir,I1,título sem relação com a escolha
+F8dbc552,excluir,I1,título sem relação com a escolha
+F8dc2e57,excluir,I1,título sem relação com a escolha
+F8dd2e56,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F8dd4a4d,excluir,I1,título sem relação com a escolha
+F8ddb0a6,excluir,I1,título sem relação com a escolha
+F8e0f8a9,excluir,I1,título sem relação com a escolha
+F8e262f2,resumo,I1-I4,persistência poliglota ou multimodelo
+F8e2d4d5,excluir,I1,título sem relação com a escolha
+F8e3c30e,resumo,I1-I4,título não resolve a relevância
+F8e7e8a6,excluir,E1,tutorial ou livro de uso
+F8e86678,excluir,I1,título sem relação com a escolha
+F8e9c31d,resumo,I1-I4,séries temporais com possível comparação
+F8e9f49a,excluir,I1,título sem relação com a escolha
+F8eb9289,excluir,I1,título sem relação com a escolha
+F8ec9ccb,excluir,I1,título sem relação com a escolha
+F8edc93e,excluir,I1,título sem relação com a escolha
+F8ee1806,excluir,I1,título sem relação com a escolha
+F8ef7ec1,resumo,I1-I4,persistência poliglota ou multimodelo
+F8f261e1,resumo,I1-I4,persistência poliglota ou multimodelo
+F8f42feb,excluir,I1,título sem relação com a escolha
+F8f7707f,excluir,I1,título sem relação com a escolha
+F8f97c8e,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F8fa49ae,excluir,I1,título sem relação com a escolha
+F8faa566,resumo,I1-I4,séries temporais com possível comparação
+F8fc65d6,excluir,I1,título sem relação com a escolha
+F901ae4b,excluir,I1,título sem relação com a escolha
+F903400e,excluir,I1,título sem relação com a escolha
+F904c256,resumo,I1-I4,séries temporais com possível comparação
+F9053acc,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F906289d,excluir,I1,título sem relação com a escolha
+F906d419,excluir,I1,título sem relação com a escolha
+F907087d,excluir,I1,título sem relação com a escolha
+F9090e35,excluir,I1,título sem relação com a escolha
+F90ad93c,excluir,I1,título sem relação com a escolha
+F90ef595,resumo,I1-I4,título não resolve a relevância
+F90f3ef6,excluir,I1,título sem relação com a escolha
+F90fddd0,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F91125e8,excluir,I1,título sem relação com a escolha
+F91167de,excluir,I1,título sem relação com a escolha
+F911de26,excluir,I1,título sem relação com a escolha
+F91344ca,excluir,I1,título sem relação com a escolha
+F914a87f,resumo,I1-I4,persistência poliglota ou multimodelo
+F916935e,excluir,I1,título sem relação com a escolha
+F91cf4df,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F9228337,excluir,I1,título sem relação com a escolha
+F9264a0a,excluir,I1,título sem relação com a escolha
+F927b6bc,excluir,I1,título sem relação com a escolha
+F92d4282,excluir,I1,título sem relação com a escolha
+F92d55e1,excluir,I1,título sem relação com a escolha
+F92f71cb,excluir,I1,título sem relação com a escolha
+F930c22a,excluir,I1,título sem relação com a escolha
+F9328501,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F933ab74,excluir,I1,título sem relação com a escolha
+F933e3cb,resumo,I1-I4,persistência poliglota ou multimodelo
+F9342b3c,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F935a410,excluir,I1,título sem relação com a escolha
+F935bbb9,excluir,I1,título sem relação com a escolha
+F935fedd,excluir,I1,título sem relação com a escolha
+F93674a0,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F93688c6,resumo,I1-I4,título não resolve a relevância
+F938929f,excluir,I1,título sem relação com a escolha
+F9391ea3,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F93d14e9,resumo,I1-I4,persistência poliglota ou multimodelo
+F940254b,excluir,I1,título sem relação com a escolha
+F9437a42,excluir,I1,título sem relação com a escolha
+F943bc86,resumo,I1-I4,persistência poliglota ou multimodelo
+F9464a9b,excluir,I1,título sem relação com a escolha
+F946b8d4,excluir,I1,título sem relação com a escolha
+F946cb41,excluir,I1,título sem relação com a escolha
+F94709f6,resumo,I1-I4,título não resolve a relevância
+F94cd714,excluir,I1,título sem relação com a escolha
+F94eff3e,excluir,I1,título sem relação com a escolha
+F94f2447,resumo,I1-I4,persistência poliglota ou multimodelo
+F9524d8d,excluir,I1,título sem relação com a escolha
+F9588d80,excluir,I1,título sem relação com a escolha
+F95a77ba,excluir,I1,título sem relação com a escolha
+F95b9041,resumo,I1-I4,séries temporais com possível comparação
+F95cd054,excluir,I1,título sem relação com a escolha
+F95d32bf,excluir,I1,título sem relação com a escolha
+F95e386c,excluir,I1,título sem relação com a escolha
+F95e5ec6,resumo,I1-I4,persistência poliglota ou multimodelo
+F95fdf3f,resumo,I1-I4,título não resolve a relevância
+F962b4c9,excluir,I1,título sem relação com a escolha
+F9674093,excluir,I1,título sem relação com a escolha
+F96a4619,resumo,I1-I4,séries temporais com possível comparação
+F96a9f19,resumo,I1-I4,persistência poliglota ou multimodelo
+F96f061e,excluir,I1,título sem relação com a escolha
+F970d000,excluir,I1,título sem relação com a escolha
+F972bda4,excluir,I1,título sem relação com a escolha
+F9736292,resumo,I1-I4,título não resolve a relevância
+F973a298,excluir,I1,título sem relação com a escolha
+F9740c85,excluir,I1,título sem relação com a escolha
+F974c10d,excluir,I1,título sem relação com a escolha
+F9754da8,resumo,I1-I4,persistência poliglota ou multimodelo
+F976c2e6,excluir,I1,título sem relação com a escolha
+F976f993,excluir,I1,título sem relação com a escolha
+F978e56a,excluir,I1,título sem relação com a escolha
+F97a965d,excluir,I1,título sem relação com a escolha
+F97bb6fb,excluir,I1,título sem relação com a escolha
+F97d1800,excluir,I1,título sem relação com a escolha
+F97e3fdc,resumo,I1-I4,persistência poliglota ou multimodelo
+F97ea316,excluir,I1,título sem relação com a escolha
+F97f7e68,excluir,I1,título sem relação com a escolha
+F980a90f,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+F9810a62,excluir,I1,título sem relação com a escolha
+F981d320,excluir,I1,título sem relação com a escolha
+F982d448,excluir,I1,título sem relação com a escolha
+F9845751,excluir,I1,título sem relação com a escolha
+F9859476,excluir,I1,título sem relação com a escolha
+F986d931,excluir,I1,título sem relação com a escolha
+F988a8c9,excluir,I1,título sem relação com a escolha
+F989d1b4,excluir,I1,título sem relação com a escolha
+F98d0b07,excluir,I1,título sem relação com a escolha
+F98d1cec,excluir,I1,título sem relação com a escolha
+F98d40fc,excluir,I1,título sem relação com a escolha
+F98d7d51,excluir,I1,título sem relação com a escolha
+F98ddd5b,excluir,I1,título sem relação com a escolha
+F98e5651,excluir,I1,título sem relação com a escolha
+F98f2351,excluir,I1,título sem relação com a escolha
+F993a6a5,excluir,I1,título sem relação com a escolha
+F9976889,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+F998bcb7,excluir,I1,título sem relação com a escolha
+F99e9e20,excluir,I1,título sem relação com a escolha
+F99efa3e,excluir,I1,título sem relação com a escolha
+F99efcb6,excluir,I1,título sem relação com a escolha
+F99fed55,excluir,I1,título sem relação com a escolha
+F9a060ee,excluir,I1,título sem relação com a escolha
+F9a6cabb,excluir,I1,título sem relação com a escolha
+F9a6de81,excluir,I1,título sem relação com a escolha
+F9a84a1c,excluir,I1,título sem relação com a escolha
+F9a983d0,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+F9aa0424,excluir,I1,título sem relação com a escolha
+F9af1ca1,excluir,I1,título sem relação com a escolha
+F9b039fa,resumo,I1-I4,persistência poliglota ou multimodelo
+F9b07375,excluir,I1,título sem relação com a escolha
+F9b58380,excluir,I1,título sem relação com a escolha
+F9bb23f4,excluir,I1,título sem relação com a escolha
+F9bb3020,excluir,I1,título sem relação com a escolha
+F9bb4aa8,excluir,I1,título sem relação com a escolha
+F9bb6e90,excluir,I1,título sem relação com a escolha
+F9bc7963,excluir,I1,título sem relação com a escolha
+F9bc8b45,excluir,I1,título sem relação com a escolha
+F9bef4ff,excluir,I1,título sem relação com a escolha
+F9c19b0f,excluir,I1,título sem relação com a escolha
+F9c879b1,excluir,I1,título sem relação com a escolha
+F9c94514,excluir,I1,título sem relação com a escolha
+F9ccae73,excluir,I1,título sem relação com a escolha
+F9cd52ae,excluir,I1,título sem relação com a escolha
+F9cfc9a7,resumo,I1-I4,busca vetorial ou pgvector
+F9d21bac,excluir,I1,título sem relação com a escolha
+F9d2e231,excluir,I1,título sem relação com a escolha
+F9d52897,excluir,I1,título sem relação com a escolha
+F9d6b949,excluir,I1,título sem relação com a escolha
+F9d6fbce,excluir,I1,título sem relação com a escolha
+F9dad6ab,excluir,I1,título sem relação com a escolha
+F9db28aa,excluir,I1,título sem relação com a escolha
+F9df92f6,excluir,I1,título sem relação com a escolha
+F9e11e7a,excluir,I1,título sem relação com a escolha
+F9e1f6e6,resumo,I1-I4,persistência poliglota ou multimodelo
+F9e742bc,excluir,I1,título sem relação com a escolha
+F9e832f8,resumo,I1-I4,título não resolve a relevância
+F9eb3d9e,resumo,I1-I4,persistência poliglota ou multimodelo
+F9ef5770,excluir,I1,título sem relação com a escolha
+F9f03561,excluir,I1,título sem relação com a escolha
+F9f16aae,excluir,I1,título sem relação com a escolha
+F9f48d58,excluir,I1,título sem relação com a escolha
+F9f57e8f,resumo,I1-I4,persistência poliglota ou multimodelo
+F9fd9c04,excluir,I1,título sem relação com a escolha
+Fa008644,excluir,I1,título sem relação com a escolha
+Fa014369,excluir,I1,título sem relação com a escolha
+Fa04c731,excluir,I1,título sem relação com a escolha
+Fa04fb04,excluir,I1,título sem relação com a escolha
+Fa06f8b2,excluir,I1,título sem relação com a escolha
+Fa098f86,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa0fe515,excluir,I1,título sem relação com a escolha
+Fa1101aa,excluir,I1,título sem relação com a escolha
+Fa11b9e9,excluir,I1,título sem relação com a escolha
+Fa144006,excluir,I1,título sem relação com a escolha
+Fa144ed3,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa15b3d1,excluir,I1,título sem relação com a escolha
+Fa16e274,excluir,I1,título sem relação com a escolha
+Fa18c24f,excluir,I1,título sem relação com a escolha
+Fa18fd9c,excluir,I1,título sem relação com a escolha
+Fa192e9e,excluir,I1,título sem relação com a escolha
+Fa1b688a,excluir,I1,título sem relação com a escolha
+Fa1c5c02,excluir,I1,título sem relação com a escolha
+Fa1cb798,excluir,I1,título sem relação com a escolha
+Fa1f9a47,excluir,I1,título sem relação com a escolha
+Fa23ff96,excluir,I1,título sem relação com a escolha
+Fa242500,excluir,I1,título sem relação com a escolha
+Fa270aa3,excluir,I1,título sem relação com a escolha
+Fa29870c,resumo,I1-I4,busca vetorial ou pgvector
+Fa2d6b8a,excluir,I1,título sem relação com a escolha
+Fa2dcfae,excluir,I1,título sem relação com a escolha
+Fa2e8512,excluir,I1,título sem relação com a escolha
+Fa2eb96d,excluir,I1,título sem relação com a escolha
+Fa311e37,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa319ff4,excluir,I1,título sem relação com a escolha
+Fa31d2f6,excluir,I1,título sem relação com a escolha
+Fa3818e7,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa38556f,excluir,I1,título sem relação com a escolha
+Fa39e698,excluir,I1,título sem relação com a escolha
+Fa404c68,excluir,I1,título sem relação com a escolha
+Fa42e8fd,excluir,I1,título sem relação com a escolha
+Fa4362b1,resumo,I1-I4,séries temporais com possível comparação
+Fa4482ae,excluir,I1,título sem relação com a escolha
+Fa44ea2e,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa48bccd,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa4964db,excluir,I1,título sem relação com a escolha
+Fa4c019c,excluir,I1,título sem relação com a escolha
+Fa4c0c82,excluir,I1,título sem relação com a escolha
+Fa4c525a,excluir,I1,título sem relação com a escolha
+Fa4cf16c,excluir,I1,título sem relação com a escolha
+Fa4dd38c,excluir,I1,título sem relação com a escolha
+Fa4e9f8c,excluir,I1,título sem relação com a escolha
+Fa4ef3ce,excluir,I1,título sem relação com a escolha
+Fa4f4daf,excluir,I1,título sem relação com a escolha
+Fa4f93ca,excluir,I1,título sem relação com a escolha
+Fa4fcc20,excluir,I1,título sem relação com a escolha
+Fa51398b,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa5291c4,excluir,I1,título sem relação com a escolha
+Fa5315e6,resumo,I1-I4,título não resolve a relevância
+Fa555ad2,excluir,I1,título sem relação com a escolha
+Fa56e6fd,excluir,I1,título sem relação com a escolha
+Fa573fc7,excluir,I1,título sem relação com a escolha
+Fa57dccc,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa592aac,excluir,I1,título sem relação com a escolha
+Fa59b974,excluir,I1,título sem relação com a escolha
+Fa5a992c,excluir,I1,título sem relação com a escolha
+Fa5ad05e,excluir,I1,título sem relação com a escolha
+Fa5cfafe,excluir,I1,título sem relação com a escolha
+Fa5e2fe8,excluir,I1,título sem relação com a escolha
+Fa5ecc04,excluir,I1,título sem relação com a escolha
+Fa5eec8a,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa5f2243,excluir,I1,título sem relação com a escolha
+Fa60999e,excluir,I1,título sem relação com a escolha
+Fa630cab,excluir,I1,título sem relação com a escolha
+Fa639dfd,excluir,I1,título sem relação com a escolha
+Fa667882,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fa679b04,excluir,I1,título sem relação com a escolha
+Fa6ba109,excluir,I1,título sem relação com a escolha
+Fa71ede4,excluir,I1,título sem relação com a escolha
+Fa734f00,excluir,I1,título sem relação com a escolha
+Fa7444e2,excluir,I1,título sem relação com a escolha
+Fa797e80,excluir,I1,título sem relação com a escolha
+Fa79d3ab,excluir,I1,título sem relação com a escolha
+Fa7ab9e6,excluir,I1,título sem relação com a escolha
+Fa7f28cb,excluir,I1,título sem relação com a escolha
+Fa7fc2bd,excluir,I1,título sem relação com a escolha
+Fa828a3f,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa833408,excluir,I1,título sem relação com a escolha
+Fa838d90,excluir,I1,título sem relação com a escolha
+Fa843b70,excluir,I1,título sem relação com a escolha
+Fa85bcd4,excluir,I1,título sem relação com a escolha
+Fa876076,excluir,I1,título sem relação com a escolha
+Fa88c2e6,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa8bc116,resumo,I1-I4,persistência poliglota ou multimodelo
+Fa908113,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fa93d2be,excluir,I1,título sem relação com a escolha
+Fa96a579,excluir,I1,título sem relação com a escolha
+Fa98102d,excluir,I1,título sem relação com a escolha
+Fa98a9a1,excluir,I1,título sem relação com a escolha
+Fa98d002,excluir,I1,título sem relação com a escolha
+Fa9b8632,resumo,I1-I4,título não resolve a relevância
+Fa9d157a,excluir,I1,título sem relação com a escolha
+Fa9d6f96,resumo,I1-I4,séries temporais com possível comparação
+Faa4d449,excluir,I1,título sem relação com a escolha
+Faa6c0a0,excluir,I1,título sem relação com a escolha
+Faa98b04,excluir,I1,título sem relação com a escolha
+Faab2568,excluir,I1,título sem relação com a escolha
+Faac24be,excluir,I1,título sem relação com a escolha
+Faac4a57,excluir,I1,título sem relação com a escolha
+Faaf25da,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Faaf3aca,resumo,I1-I4,persistência poliglota ou multimodelo
+Fab020b5,excluir,I1,título sem relação com a escolha
+Fab0d3ae,resumo,I1-I4,busca vetorial ou pgvector
+Fab5ab63,excluir,I1,título sem relação com a escolha
+Fab8c6ed,excluir,I1,título sem relação com a escolha
+Fab98db7,resumo,I1-I4,busca vetorial ou pgvector
+Faba487b,resumo,I1-I4,título não resolve a relevância
+Fabb098e,excluir,I1,título sem relação com a escolha
+Fabc4ade,excluir,I1,título sem relação com a escolha
+Fabca21a,excluir,I1,título sem relação com a escolha
+Fac08ce2,excluir,I1,título sem relação com a escolha
+Fac11c5c,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fac19cc2,excluir,I1,título sem relação com a escolha
+Fac4d6f4,excluir,I1,título sem relação com a escolha
+Fac54647,excluir,I1,título sem relação com a escolha
+Fac78d49,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fac80fb7,excluir,I1,título sem relação com a escolha
+Faca4732,excluir,I1,título sem relação com a escolha
+Facb4b0f,excluir,I1,título sem relação com a escolha
+Facc5478,excluir,I1,título sem relação com a escolha
+Facd3eff,excluir,I1,título sem relação com a escolha
+Facee5b0,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Facfcc29,excluir,I1,título sem relação com a escolha
+Fad26c16,excluir,I1,título sem relação com a escolha
+Fad2c723,resumo,I1-I4,persistência poliglota ou multimodelo
+Fad4b1f6,excluir,I1,título sem relação com a escolha
+Fad5f6ec,excluir,I1,título sem relação com a escolha
+Fad683b7,excluir,I1,título sem relação com a escolha
+Fad80122,excluir,I1,título sem relação com a escolha
+Fad850b8,excluir,I1,título sem relação com a escolha
+Fad9af33,excluir,I1,título sem relação com a escolha
+Fadc3fa0,excluir,I1,título sem relação com a escolha
+Fadcee9d,excluir,I1,título sem relação com a escolha
+Fadebaee,excluir,I1,título sem relação com a escolha
+Fadef8c7,excluir,I1,título sem relação com a escolha
+Fadfdef0,excluir,I1,título sem relação com a escolha
+Fae04425,excluir,I1,título sem relação com a escolha
+Fae322cc,excluir,I1,título sem relação com a escolha
+Fae5c1cb,excluir,I1,título sem relação com a escolha
+Fae620e6,excluir,I1,título sem relação com a escolha
+Fae905a7,excluir,I1,título sem relação com a escolha
+Faeba606,excluir,I1,título sem relação com a escolha
+Faee8062,resumo,I1-I4,título não resolve a relevância
+Faef6edf,excluir,I1,título sem relação com a escolha
+Faefe6b1,excluir,I1,título sem relação com a escolha
+Faf2403d,excluir,I1,título sem relação com a escolha
+Faf2ac5d,excluir,I1,título sem relação com a escolha
+Faf5050f,excluir,I1,título sem relação com a escolha
+Faf53f18,excluir,I1,título sem relação com a escolha
+Faf57513,excluir,I1,título sem relação com a escolha
+Faf6b7e8,excluir,I1,título sem relação com a escolha
+Faf730b1,excluir,I1,título sem relação com a escolha
+Faf947da,resumo,I1-I4,título não resolve a relevância
+Fafa9142,excluir,I1,título sem relação com a escolha
+Fafadce7,excluir,I1,título sem relação com a escolha
+Fb0399ed,excluir,I1,título sem relação com a escolha
+Fb060b9a,excluir,I1,título sem relação com a escolha
+Fb067418,excluir,I1,título sem relação com a escolha
+Fb0ab625,excluir,I1,título sem relação com a escolha
+Fb0e5f2c,excluir,I1,título sem relação com a escolha
+Fb0f3a3f,excluir,I1,título sem relação com a escolha
+Fb0ffdad,excluir,I1,título sem relação com a escolha
+Fb1064f5,excluir,I1,título sem relação com a escolha
+Fb11c9eb,excluir,I1,título sem relação com a escolha
+Fb13b9c1,excluir,I1,título sem relação com a escolha
+Fb13f7f8,excluir,I1,título sem relação com a escolha
+Fb15eb5b,excluir,I1,título sem relação com a escolha
+Fb17af2f,excluir,I1,título sem relação com a escolha
+Fb183976,excluir,I1,título sem relação com a escolha
+Fb1ab116,excluir,I1,título sem relação com a escolha
+Fb1d2c06,excluir,I1,título sem relação com a escolha
+Fb21a8dd,excluir,I1,título sem relação com a escolha
+Fb260137,excluir,I1,título sem relação com a escolha
+Fb266ca7,excluir,I1,título sem relação com a escolha
+Fb297966,excluir,I1,título sem relação com a escolha
+Fb2b0215,excluir,I1,título sem relação com a escolha
+Fb2bb87a,excluir,I1,título sem relação com a escolha
+Fb2dde07,excluir,I1,título sem relação com a escolha
+Fb2edd6f,excluir,I1,título sem relação com a escolha
+Fb2f93f2,excluir,I1,título sem relação com a escolha
+Fb304e1f,excluir,I1,título sem relação com a escolha
+Fb30b473,excluir,I1,título sem relação com a escolha
+Fb310fd5,excluir,I1,título sem relação com a escolha
+Fb3306ad,excluir,I1,título sem relação com a escolha
+Fb368ec2,excluir,I1,título sem relação com a escolha
+Fb38c5b1,excluir,I1,título sem relação com a escolha
+Fb39e1b1,excluir,I1,título sem relação com a escolha
+Fb3b88b1,excluir,I1,título sem relação com a escolha
+Fb3d59b1,excluir,I1,título sem relação com a escolha
+Fb3e53d2,excluir,I1,título sem relação com a escolha
+Fb409e23,excluir,I1,título sem relação com a escolha
+Fb40e5b5,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fb43df03,excluir,I1,título sem relação com a escolha
+Fb43fe0a,excluir,I1,título sem relação com a escolha
+Fb463501,excluir,I1,título sem relação com a escolha
+Fb464b84,excluir,I1,título sem relação com a escolha
+Fb4a370a,excluir,I1,título sem relação com a escolha
+Fb4a6922,excluir,I1,título sem relação com a escolha
+Fb4d0384,excluir,I1,título sem relação com a escolha
+Fb4d15dd,resumo,I1-I4,título não resolve a relevância
+Fb4e639d,resumo,I1-I4,séries temporais com possível comparação
+Fb4f8b24,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fb50c083,excluir,I1,título sem relação com a escolha
+Fb526068,excluir,I1,título sem relação com a escolha
+Fb5266e0,excluir,I1,título sem relação com a escolha
+Fb531e2b,excluir,I1,título sem relação com a escolha
+Fb57ed04,excluir,I1,título sem relação com a escolha
+Fb5b3296,excluir,I1,título sem relação com a escolha
+Fb5e6246,excluir,I1,título sem relação com a escolha
+Fb600472,resumo,I1-I4,persistência poliglota ou multimodelo
+Fb610721,excluir,I1,título sem relação com a escolha
+Fb6332bb,resumo,I1-I4,título não resolve a relevância
+Fb6528cb,excluir,I1,título sem relação com a escolha
+Fb67ca10,excluir,I1,título sem relação com a escolha
+Fb685686,excluir,I1,título sem relação com a escolha
+Fb68da7b,excluir,I1,título sem relação com a escolha
+Fb6c8cb0,excluir,I1,título sem relação com a escolha
+Fb6cd680,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Fb6dc9b8,excluir,I1,título sem relação com a escolha
+Fb6ea8b2,excluir,I1,título sem relação com a escolha
+Fb748441,excluir,I1,título sem relação com a escolha
+Fb758ab7,excluir,I1,título sem relação com a escolha
+Fb765d62,excluir,I1,título sem relação com a escolha
+Fb76e185,excluir,I1,título sem relação com a escolha
+Fb795ebe,excluir,I1,título sem relação com a escolha
+Fb7a21d4,excluir,I1,título sem relação com a escolha
+Fb7c3c4f,excluir,I1,título sem relação com a escolha
+Fb7e752d,excluir,I1,título sem relação com a escolha
+Fb812f4e,resumo,I1-I4,persistência poliglota ou multimodelo
+Fb84810a,excluir,I1,título sem relação com a escolha
+Fb84b115,excluir,I1,título sem relação com a escolha
+Fb85983a,excluir,I1,título sem relação com a escolha
+Fb892b61,excluir,I1,título sem relação com a escolha
+Fb8ae0cd,resumo,I1-I4,título não resolve a relevância
+Fb8bd13d,resumo,I1-I4,título não resolve a relevância
+Fb8cb7e7,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fb8fe9a2,resumo,I1-I4,séries temporais com possível comparação
+Fb912df0,excluir,I1,título sem relação com a escolha
+Fb914ba6,excluir,I1,título sem relação com a escolha
+Fb918c16,excluir,I1,título sem relação com a escolha
+Fb941b6b,excluir,I1,título sem relação com a escolha
+Fb9623be,excluir,I1,título sem relação com a escolha
+Fb96c20b,resumo,I1-I4,título não resolve a relevância
+Fb9a325f,resumo,I1-I4,persistência poliglota ou multimodelo
+Fb9b0831,excluir,I1,título sem relação com a escolha
+Fb9c1716,excluir,I1,título sem relação com a escolha
+Fb9da509,excluir,I1,título sem relação com a escolha
+Fb9f4308,excluir,I1,título sem relação com a escolha
+Fb9f53cb,excluir,I1,título sem relação com a escolha
+Fba3f6b2,excluir,I1,título sem relação com a escolha
+Fba6d399,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fba8d1fc,excluir,I1,título sem relação com a escolha
+Fbad110b,excluir,I1,título sem relação com a escolha
+Fbaff847,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fbb2b887,excluir,I1,título sem relação com a escolha
+Fbb33543,excluir,I1,título sem relação com a escolha
+Fbb3d9dc,excluir,I1,título sem relação com a escolha
+Fbb7eba1,excluir,I1,título sem relação com a escolha
+Fbbbebb9,excluir,I1,título sem relação com a escolha
+Fbbde59a,excluir,I1,título sem relação com a escolha
+Fbbe1d6c,excluir,I1,título sem relação com a escolha
+Fbc2e258,excluir,I1,título sem relação com a escolha
+Fbc5fde0,resumo,I1-I4,séries temporais com possível comparação
+Fbc745cf,excluir,I1,título sem relação com a escolha
+Fbca5bf7,excluir,I1,título sem relação com a escolha
+Fbd1df89,excluir,I1,título sem relação com a escolha
+Fbd1eb68,excluir,I1,título sem relação com a escolha
+Fbd428d2,resumo,I1-I4,séries temporais com possível comparação
+Fbd6d0d0,excluir,I1,título sem relação com a escolha
+Fbdbf21b,excluir,I1,título sem relação com a escolha
+Fbdcaaa8,excluir,I1,título sem relação com a escolha
+Fbdcb09f,excluir,I1,título sem relação com a escolha
+Fbdf8655,excluir,I1,título sem relação com a escolha
+Fbdfabdd,excluir,I1,título sem relação com a escolha
+Fbe06de5,excluir,I1,título sem relação com a escolha
+Fbe394f8,resumo,I1-I4,título não resolve a relevância
+Fbe47c92,excluir,I1,título sem relação com a escolha
+Fbe74beb,excluir,I1,título sem relação com a escolha
+Fbebd2a4,resumo,I1-I4,título não resolve a relevância
+Fbf3cb4f,resumo,I1-I4,séries temporais com possível comparação
+Fbf8e11c,excluir,I1,título sem relação com a escolha
+Fbf9947d,excluir,I1,título sem relação com a escolha
+Fbfc59c4,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fbfca868,excluir,I1,título sem relação com a escolha
+Fbfd2553,excluir,I1,título sem relação com a escolha
+Fc02d568,excluir,I1,título sem relação com a escolha
+Fc0350b2,excluir,I1,título sem relação com a escolha
+Fc037c50,excluir,I1,título sem relação com a escolha
+Fc03a277,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fc03ac59,excluir,I1,título sem relação com a escolha
+Fc03d05b,excluir,I1,título sem relação com a escolha
+Fc059871,excluir,I1,título sem relação com a escolha
+Fc060d3a,excluir,I1,título sem relação com a escolha
+Fc06b088,excluir,I1,título sem relação com a escolha
+Fc07ff9d,excluir,I1,título sem relação com a escolha
+Fc09ce5e,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc109582,resumo,I1-I4,séries temporais com possível comparação
+Fc10c1bc,excluir,I1,título sem relação com a escolha
+Fc10f080,excluir,I1,título sem relação com a escolha
+Fc1491a3,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Fc1809ed,excluir,I1,título sem relação com a escolha
+Fc190e12,excluir,I1,título sem relação com a escolha
+Fc19f8ea,excluir,I1,título sem relação com a escolha
+Fc1b03a1,excluir,I1,título sem relação com a escolha
+Fc1dac4f,excluir,I1,título sem relação com a escolha
+Fc1dc90e,excluir,I1,título sem relação com a escolha
+Fc23128d,excluir,I1,título sem relação com a escolha
+Fc2346fe,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc244691,excluir,I1,título sem relação com a escolha
+Fc2490ae,excluir,I1,título sem relação com a escolha
+Fc26478d,excluir,I1,título sem relação com a escolha
+Fc2742ca,excluir,I1,título sem relação com a escolha
+Fc2d792d,excluir,I1,título sem relação com a escolha
+Fc302d77,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Fc34e08f,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc392395,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc3ae55c,excluir,I1,título sem relação com a escolha
+Fc3af5f4,excluir,I1,título sem relação com a escolha
+Fc3c9eb4,excluir,I1,título sem relação com a escolha
+Fc401c87,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc435bd6,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc43ab13,excluir,I1,título sem relação com a escolha
+Fc43d3a9,excluir,I1,título sem relação com a escolha
+Fc44e218,excluir,I1,título sem relação com a escolha
+Fc459d63,excluir,I1,título sem relação com a escolha
+Fc49ac68,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc4d060e,excluir,I1,título sem relação com a escolha
+Fc4d61a7,resumo,I1-I4,séries temporais com possível comparação
+Fc4fb7b4,excluir,I1,título sem relação com a escolha
+Fc532f2a,excluir,I1,título sem relação com a escolha
+Fc546a97,excluir,I1,título sem relação com a escolha
+Fc54dbd8,excluir,I1,título sem relação com a escolha
+Fc55664e,excluir,I1,título sem relação com a escolha
+Fc577c9b,excluir,I1,título sem relação com a escolha
+Fc57fd67,excluir,I1,título sem relação com a escolha
+Fc59425d,excluir,I1,título sem relação com a escolha
+Fc598543,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc5aca0b,excluir,I1,título sem relação com a escolha
+Fc5b07b6,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fc6338e1,excluir,I1,título sem relação com a escolha
+Fc646a70,resumo,I1-I4,título não resolve a relevância
+Fc6538d9,excluir,I1,título sem relação com a escolha
+Fc662cb6,excluir,I1,título sem relação com a escolha
+Fc681aef,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc68d88a,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc6c3d70,excluir,I1,título sem relação com a escolha
+Fc711be1,resumo,I1-I4,título não resolve a relevância
+Fc723ad3,excluir,I1,título sem relação com a escolha
+Fc72eb0a,excluir,I1,título sem relação com a escolha
+Fc750c84,excluir,I1,título sem relação com a escolha
+Fc75fb5c,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc764877,excluir,I1,título sem relação com a escolha
+Fc77d62f,excluir,I1,título sem relação com a escolha
+Fc7b5637,excluir,I1,título sem relação com a escolha
+Fc7e56fa,excluir,I1,título sem relação com a escolha
+Fc7e8b02,excluir,I1,título sem relação com a escolha
+Fc7f1c6c,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc82461e,resumo,I1-I4,título não resolve a relevância
+Fc83d4a0,excluir,I1,título sem relação com a escolha
+Fc88292e,resumo,I1-I4,persistência poliglota ou multimodelo
+Fc8a742c,excluir,I1,título sem relação com a escolha
+Fc8bd04c,excluir,I1,título sem relação com a escolha
+Fc8cda22,excluir,I1,título sem relação com a escolha
+Fc8dcbff,excluir,I1,título sem relação com a escolha
+Fc8eb78a,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fc8f73e3,excluir,I1,título sem relação com a escolha
+Fc8fb79b,excluir,I1,título sem relação com a escolha
+Fc937e4a,excluir,I1,título sem relação com a escolha
+Fc93eb27,excluir,I1,título sem relação com a escolha
+Fc94b0a7,excluir,I1,título sem relação com a escolha
+Fc957ecb,excluir,I1,título sem relação com a escolha
+Fc983536,excluir,I1,título sem relação com a escolha
+Fc9a01e1,excluir,I1,título sem relação com a escolha
+Fc9b36ff,excluir,I1,título sem relação com a escolha
+Fc9d7e9d,excluir,I1,título sem relação com a escolha
+Fc9e16a0,excluir,I1,título sem relação com a escolha
+Fca3fc29,excluir,I1,título sem relação com a escolha
+Fca6bb24,excluir,I1,título sem relação com a escolha
+Fca96cd2,excluir,I1,título sem relação com a escolha
+Fcaa55dc,excluir,I1,título sem relação com a escolha
+Fcab3bea,excluir,I1,título sem relação com a escolha
+Fcae3838,excluir,I1,título sem relação com a escolha
+Fcb1a404,excluir,I1,título sem relação com a escolha
+Fcb2fe42,excluir,I1,título sem relação com a escolha
+Fcb345a1,resumo,I1-I4,persistência poliglota ou multimodelo
+Fcb5bd1c,excluir,I1,título sem relação com a escolha
+Fcb6fa57,excluir,I1,título sem relação com a escolha
+Fcb72d43,excluir,I1,título sem relação com a escolha
+Fcb7723b,resumo,I1-I4,séries temporais com possível comparação
+Fcb95140,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fcbe4ca5,excluir,I1,título sem relação com a escolha
+Fcc0a2fe,excluir,I1,título sem relação com a escolha
+Fcc14ee2,excluir,I1,título sem relação com a escolha
+Fcc3b92e,resumo,I1-I4,persistência poliglota ou multimodelo
+Fcc3cec2,excluir,I1,título sem relação com a escolha
+Fccd1a0b,excluir,I1,título sem relação com a escolha
+Fcce6683,excluir,I1,título sem relação com a escolha
+Fcd005c5,excluir,I1,título sem relação com a escolha
+Fcd0264a,excluir,I1,título sem relação com a escolha
+Fcd310dc,resumo,I1-I4,persistência poliglota ou multimodelo
+Fcd3c9a6,excluir,I1,título sem relação com a escolha
+Fcd696af,excluir,I1,título sem relação com a escolha
+Fcd90ae6,excluir,I1,título sem relação com a escolha
+Fcd92ec7,excluir,I1,título sem relação com a escolha
+Fcdbeb62,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fce07341,excluir,I1,título sem relação com a escolha
+Fce943c6,excluir,I1,título sem relação com a escolha
+Fce9840f,resumo,I1-I4,título não resolve a relevância
+Fcecd778,excluir,I1,título sem relação com a escolha
+Fcf0b246,resumo,I1-I4,título não resolve a relevância
+Fcf326e2,excluir,I1,título sem relação com a escolha
+Fcf3aa74,excluir,I1,título sem relação com a escolha
+Fcf4e5f0,excluir,I1,título sem relação com a escolha
+Fcfa1242,excluir,I1,título sem relação com a escolha
+Fcfb160c,excluir,I1,título sem relação com a escolha
+Fcfc5ae9,resumo,I1-I4,título não resolve a relevância
+Fd00ad3d,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd0276af,excluir,I1,título sem relação com a escolha
+Fd061909,excluir,I1,título sem relação com a escolha
+Fd064af7,excluir,I1,título sem relação com a escolha
+Fd06940c,excluir,I1,título sem relação com a escolha
+Fd097bda,excluir,I1,título sem relação com a escolha
+Fd09c9c0,excluir,I1,título sem relação com a escolha
+Fd0acec2,excluir,I1,título sem relação com a escolha
+Fd0e1de1,excluir,I1,título sem relação com a escolha
+Fd101726,excluir,I1,título sem relação com a escolha
+Fd10b6ee,excluir,I1,título sem relação com a escolha
+Fd134315,excluir,I1,título sem relação com a escolha
+Fd18b491,excluir,I1,título sem relação com a escolha
+Fd1f96a8,excluir,I1,título sem relação com a escolha
+Fd1fffbb,excluir,I1,título sem relação com a escolha
+Fd210b46,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd249e28,excluir,I1,título sem relação com a escolha
+Fd256e62,excluir,I1,título sem relação com a escolha
+Fd25b911,excluir,I1,título sem relação com a escolha
+Fd291d41,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fd2b0210,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fd2b9fe3,excluir,I1,título sem relação com a escolha
+Fd2c93dd,excluir,I1,título sem relação com a escolha
+Fd2de206,excluir,I1,título sem relação com a escolha
+Fd2ef991,excluir,I1,título sem relação com a escolha
+Fd367d6a,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd3b5525,excluir,I1,título sem relação com a escolha
+Fd3b5bea,excluir,I1,título sem relação com a escolha
+Fd3c352e,excluir,I1,título sem relação com a escolha
+Fd4211f0,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd422cd6,excluir,I1,título sem relação com a escolha
+Fd42ee9b,excluir,I1,título sem relação com a escolha
+Fd433488,excluir,I1,título sem relação com a escolha
+Fd447a82,excluir,I1,título sem relação com a escolha
+Fd48330f,excluir,I1,título sem relação com a escolha
+Fd4b038e,excluir,I1,título sem relação com a escolha
+Fd4b8832,excluir,I1,título sem relação com a escolha
+Fd4e1366,excluir,I1,título sem relação com a escolha
+Fd4e30b6,excluir,I1,título sem relação com a escolha
+Fd4f2abb,excluir,I1,título sem relação com a escolha
+Fd4f4e68,excluir,I1,título sem relação com a escolha
+Fd53cf6a,excluir,I1,título sem relação com a escolha
+Fd53e485,excluir,I1,título sem relação com a escolha
+Fd56fd95,excluir,I1,título sem relação com a escolha
+Fd576261,excluir,I1,título sem relação com a escolha
+Fd582bb6,excluir,I1,título sem relação com a escolha
+Fd590acf,resumo,I1-I4,título não resolve a relevância
+Fd59e19c,excluir,I1,título sem relação com a escolha
+Fd5abafa,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd5b0162,excluir,I1,título sem relação com a escolha
+Fd5b2733,excluir,I1,título sem relação com a escolha
+Fd5e0d01,excluir,I1,título sem relação com a escolha
+Fd5fe739,excluir,I1,título sem relação com a escolha
+Fd606c3d,excluir,I1,título sem relação com a escolha
+Fd60d23b,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd612386,excluir,I1,título sem relação com a escolha
+Fd6227d3,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fd62e964,excluir,I1,título sem relação com a escolha
+Fd652827,excluir,I1,título sem relação com a escolha
+Fd68a3df,resumo,I1-I4,título não resolve a relevância
+Fd69439d,excluir,I1,título sem relação com a escolha
+Fd6a5a76,excluir,I1,título sem relação com a escolha
+Fd6dd1ac,excluir,I1,título sem relação com a escolha
+Fd6f1a63,excluir,I1,título sem relação com a escolha
+Fd704c8e,excluir,I1,título sem relação com a escolha
+Fd71e3de,excluir,I1,título sem relação com a escolha
+Fd7762cd,excluir,I1,título sem relação com a escolha
+Fd788939,excluir,I1,título sem relação com a escolha
+Fd797112,excluir,I1,título sem relação com a escolha
+Fd798454,excluir,I1,título sem relação com a escolha
+Fd7991f8,excluir,I1,título sem relação com a escolha
+Fd7b82d8,excluir,I1,título sem relação com a escolha
+Fd7e4ff8,excluir,I1,título sem relação com a escolha
+Fd7e5aa2,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd800055,excluir,I1,título sem relação com a escolha
+Fd8046c3,excluir,I1,título sem relação com a escolha
+Fd807270,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fd83e708,excluir,I1,título sem relação com a escolha
+Fd850325,excluir,E1,tutorial ou livro de uso
+Fd864658,resumo,I1-I4,persistência poliglota ou multimodelo
+Fd8666ce,excluir,I1,título sem relação com a escolha
+Fd8a0c56,excluir,I1,título sem relação com a escolha
+Fd8c516b,excluir,I1,título sem relação com a escolha
+Fd8e88f9,excluir,I1,título sem relação com a escolha
+Fd8fac28,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fd8ff03b,excluir,E1,tutorial ou livro de uso
+Fd8ff67e,excluir,I1,título sem relação com a escolha
+Fd920ea6,excluir,I1,título sem relação com a escolha
+Fd976bae,excluir,I1,título sem relação com a escolha
+Fd97c200,excluir,I1,título sem relação com a escolha
+Fd98f3e7,excluir,I1,título sem relação com a escolha
+Fd9adc59,excluir,I1,título sem relação com a escolha
+Fd9cf7c7,excluir,I1,título sem relação com a escolha
+Fd9d0b5f,excluir,I1,título sem relação com a escolha
+Fda2457d,excluir,I1,título sem relação com a escolha
+Fda36651,excluir,I1,título sem relação com a escolha
+Fda64e0f,excluir,I1,título sem relação com a escolha
+Fda77d2e,excluir,I1,título sem relação com a escolha
+Fda9e2a7,resumo,I1-I4,persistência poliglota ou multimodelo
+Fdab3f4e,excluir,I1,título sem relação com a escolha
+Fdadfe88,excluir,I1,título sem relação com a escolha
+Fdb04ef4,excluir,I1,título sem relação com a escolha
+Fdb45f16,resumo,I1-I4,persistência poliglota ou multimodelo
+Fdb527e1,excluir,I1,título sem relação com a escolha
+Fdb63aba,excluir,I1,título sem relação com a escolha
+Fdb7b4ff,excluir,I1,título sem relação com a escolha
+Fdb80e0a,excluir,I1,título sem relação com a escolha
+Fdb9eb91,excluir,I1,título sem relação com a escolha
+Fdba1180,excluir,I1,título sem relação com a escolha
+Fdbcacff,excluir,I1,título sem relação com a escolha
+Fdbddb7b,excluir,I1,título sem relação com a escolha
+Fdbeb7f6,excluir,I1,título sem relação com a escolha
+Fdbfeb23,excluir,I1,título sem relação com a escolha
+Fdc13a91,excluir,I1,título sem relação com a escolha
+Fdc18e24,excluir,I1,título sem relação com a escolha
+Fdc62002,excluir,I1,título sem relação com a escolha
+Fdc6d42a,resumo,I1-I4,persistência poliglota ou multimodelo
+Fdcc1a0e,excluir,I1,título sem relação com a escolha
+Fdcc22a5,excluir,I1,título sem relação com a escolha
+Fdcd5480,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fdce3e19,excluir,I1,título sem relação com a escolha
+Fdce60a1,excluir,I1,título sem relação com a escolha
+Fdd05728,excluir,I1,título sem relação com a escolha
+Fdd10ac1,excluir,I1,título sem relação com a escolha
+Fdd11556,excluir,I1,título sem relação com a escolha
+Fdd28e0d,excluir,I1,título sem relação com a escolha
+Fdd42536,excluir,I1,título sem relação com a escolha
+Fdd604e6,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fdd6504f,excluir,I1,título sem relação com a escolha
+Fdd719e6,excluir,I1,título sem relação com a escolha
+Fdd7be2d,excluir,I1,título sem relação com a escolha
+Fddc5782,excluir,I1,título sem relação com a escolha
+Fddef9a4,excluir,I1,título sem relação com a escolha
+Fde002b7,excluir,I1,título sem relação com a escolha
+Fde0e6b3,excluir,I1,título sem relação com a escolha
+Fde15a14,excluir,I1,título sem relação com a escolha
+Fde312c0,excluir,I1,título sem relação com a escolha
+Fde454fa,resumo,I1-I4,persistência poliglota ou multimodelo
+Fde6e8f5,excluir,I1,título sem relação com a escolha
+Fdea4ad0,excluir,I1,título sem relação com a escolha
+Fdeda0d9,resumo,I1-I4,título não resolve a relevância
+Fdee97a0,excluir,I1,título sem relação com a escolha
+Fdeea1a9,excluir,I1,título sem relação com a escolha
+Fdef2c21,excluir,I1,título sem relação com a escolha
+Fdf0920c,excluir,I1,título sem relação com a escolha
+Fdf198ec,excluir,I1,título sem relação com a escolha
+Fdf26a21,excluir,I1,título sem relação com a escolha
+Fdf283ae,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fdf3f074,excluir,I1,título sem relação com a escolha
+Fdf5313f,resumo,I1-I4,título não resolve a relevância
+Fdf65829,excluir,I1,título sem relação com a escolha
+Fdf6ce3f,excluir,I1,título sem relação com a escolha
+Fdf6d432,excluir,I1,título sem relação com a escolha
+Fdf89b8b,excluir,I1,título sem relação com a escolha
+Fdf91b0d,excluir,I1,título sem relação com a escolha
+Fdfc703f,resumo,I1-I4,persistência poliglota ou multimodelo
+Fdfcbb56,excluir,I1,título sem relação com a escolha
+Fe01be74,excluir,I1,título sem relação com a escolha
+Fe01ecf7,excluir,I1,título sem relação com a escolha
+Fe03f9a3,excluir,I1,título sem relação com a escolha
+Fe0702e0,excluir,I1,título sem relação com a escolha
+Fe0a08aa,excluir,I1,título sem relação com a escolha
+Fe0b942a,excluir,I1,título sem relação com a escolha
+Fe0c7538,excluir,I1,título sem relação com a escolha
+Fe0cfa87,resumo,I1-I4,busca vetorial ou pgvector
+Fe0d7c5a,excluir,I1,título sem relação com a escolha
+Fe0de32f,excluir,I1,título sem relação com a escolha
+Fe0f6d2d,excluir,I1,título sem relação com a escolha
+Fe0ff7d9,excluir,I1,título sem relação com a escolha
+Fe1377c4,excluir,I1,título sem relação com a escolha
+Fe1410e9,excluir,I1,título sem relação com a escolha
+Fe156ecf,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fe184ce4,excluir,I1,título sem relação com a escolha
+Fe2249ad,resumo,I1-I4,séries temporais com possível comparação
+Fe258184,excluir,I1,título sem relação com a escolha
+Fe26ecb1,excluir,I1,título sem relação com a escolha
+Fe339ac8,excluir,E1,tutorial ou livro de uso
+Fe34d583,excluir,I1,título sem relação com a escolha
+Fe35b708,excluir,I1,título sem relação com a escolha
+Fe35c161,resumo,I1-I4,título não resolve a relevância
+Fe36d4be,excluir,I1,título sem relação com a escolha
+Fe3a3efb,excluir,I1,título sem relação com a escolha
+Fe3ab48e,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Fe3c78bf,excluir,I1,título sem relação com a escolha
+Fe3eaa1b,excluir,I1,título sem relação com a escolha
+Fe46b9d7,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Fe48394c,excluir,I1,título sem relação com a escolha
+Fe499207,excluir,I1,título sem relação com a escolha
+Fe4f4c78,excluir,I1,título sem relação com a escolha
+Fe4f96e6,excluir,I1,título sem relação com a escolha
+Fe526e1f,excluir,I1,título sem relação com a escolha
+Fe528ac9,excluir,I1,título sem relação com a escolha
+Fe528aca,excluir,I1,título sem relação com a escolha
+Fe555724,excluir,I1,título sem relação com a escolha
+Fe569e7b,excluir,I1,título sem relação com a escolha
+Fe5890ee,excluir,I1,título sem relação com a escolha
+Fe5e4dd0,excluir,I1,título sem relação com a escolha
+Fe5eea5a,excluir,I1,título sem relação com a escolha
+Fe5fba90,excluir,I1,título sem relação com a escolha
+Fe615ecf,excluir,I1,título sem relação com a escolha
+Fe6297d0,excluir,I1,título sem relação com a escolha
+Fe6583a1,excluir,I1,título sem relação com a escolha
+Fe65ee81,resumo,I1-I4,persistência poliglota ou multimodelo
+Fe66e10f,excluir,I1,título sem relação com a escolha
+Fe67f6a6,excluir,I1,título sem relação com a escolha
+Fe6eff7c,excluir,I1,título sem relação com a escolha
+Fe70d302,excluir,I1,título sem relação com a escolha
+Fe73b498,excluir,I1,título sem relação com a escolha
+Fe76e1b6,resumo,I1-I4,título não resolve a relevância
+Fe77b68b,excluir,I1,título sem relação com a escolha
+Fe7df001,resumo,I1-I4,persistência poliglota ou multimodelo
+Fe7f74cb,excluir,I1,título sem relação com a escolha
+Fe82579c,excluir,I1,título sem relação com a escolha
+Fe861cf5,excluir,I1,título sem relação com a escolha
+Fe8914f8,excluir,I1,título sem relação com a escolha
+Fe89497a,excluir,I1,título sem relação com a escolha
+Fe8dc69b,excluir,I1,título sem relação com a escolha
+Fe90075e,excluir,I1,título sem relação com a escolha
+Fe90bafd,excluir,I1,título sem relação com a escolha
+Fe91752a,excluir,I1,título sem relação com a escolha
+Fe918ff9,excluir,I1,título sem relação com a escolha
+Fe9287b7,excluir,I1,título sem relação com a escolha
+Fe932cf4,excluir,I1,título sem relação com a escolha
+Fe954f9e,excluir,I1,título sem relação com a escolha
+Fe96e2fd,excluir,I1,título sem relação com a escolha
+Fe97622e,excluir,I1,título sem relação com a escolha
+Fe9afa7e,excluir,I1,título sem relação com a escolha
+Fe9b1f7a,excluir,I1,título sem relação com a escolha
+Fe9becc0,excluir,I1,título sem relação com a escolha
+Fe9ea05a,resumo,I1-I4,persistência poliglota ou multimodelo
+Fe9f710c,excluir,I1,título sem relação com a escolha
+Fe9fa27e,excluir,I1,título sem relação com a escolha
+Fea27e03,excluir,I1,título sem relação com a escolha
+Fea6675b,excluir,I1,título sem relação com a escolha
+Fea78299,excluir,I1,título sem relação com a escolha
+Fea7f076,resumo,I1-I4,persistência poliglota ou multimodelo
+Feab320f,excluir,I1,aplicação que só usa PostgreSQL como armazenamento
+Feac9d76,excluir,I1,título sem relação com a escolha
+Fead2527,excluir,I1,título sem relação com a escolha
+Fead6b60,excluir,I1,título sem relação com a escolha
+Feadc02f,excluir,I1,título sem relação com a escolha
+Feade7f0,excluir,I1,título sem relação com a escolha
+Feaf10fa,excluir,I1,título sem relação com a escolha
+Feb0520a,resumo,I1-I4,persistência poliglota ou multimodelo
+Feb141f9,excluir,I1,título sem relação com a escolha
+Feb236a3,excluir,I1,título sem relação com a escolha
+Feb616eb,excluir,I1,título sem relação com a escolha
+Feb9132f,excluir,I1,título sem relação com a escolha
+Feba0f43,excluir,I1,título sem relação com a escolha
+Febae5f2,excluir,I1,título sem relação com a escolha
+Febd6430,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Febd968a,excluir,I1,título sem relação com a escolha
+Febed4a1,excluir,I1,título sem relação com a escolha
+Febedbb4,excluir,I1,título sem relação com a escolha
+Fec0f2cd,excluir,I1,título sem relação com a escolha
+Fec14e21,excluir,I1,título sem relação com a escolha
+Fec3703b,excluir,I1,título sem relação com a escolha
+Fec76373,resumo,I1-I4,séries temporais com possível comparação
+Fec97761,resumo,I1-I4,busca vetorial ou pgvector
+Fecc59d0,excluir,I1,título sem relação com a escolha
+Fecc6ade,excluir,I1,título sem relação com a escolha
+Fece2c2a,resumo,I1-I4,séries temporais com possível comparação
+Fed2b733,excluir,I1,título sem relação com a escolha
+Fed480e0,excluir,I1,título sem relação com a escolha
+Fed4b027,excluir,I1,título sem relação com a escolha
+Fed52dce,excluir,I1,título sem relação com a escolha
+Fed8becd,excluir,I1,título sem relação com a escolha
+Feda73b7,excluir,I1,título sem relação com a escolha
+Fede9197,excluir,I1,título sem relação com a escolha
+Fedf8564,excluir,I1,título sem relação com a escolha
+Fee1464f,excluir,I1,título sem relação com a escolha
+Fee4cb5e,excluir,I1,título sem relação com a escolha
+Fee64f2a,excluir,I1,título sem relação com a escolha
+Fee92038,excluir,I1,título sem relação com a escolha
+Fee92fe6,excluir,I1,título sem relação com a escolha
+Fee96a22,excluir,I1,título sem relação com a escolha
+Feea03f4,excluir,I1,título sem relação com a escolha
+Feea17d1,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Feec68de,excluir,I1,título sem relação com a escolha
+Feecaf6f,excluir,I1,título sem relação com a escolha
+Feedc5f8,resumo,I1-I4,título não resolve a relevância
+Feeef24d,excluir,I1,título sem relação com a escolha
+Fef0b911,resumo,I1-I4,título não resolve a relevância
+Fef115e5,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Fef563d4,excluir,I1,título sem relação com a escolha
+Fefb9467,excluir,I1,título sem relação com a escolha
+Fefdab73,excluir,I1,título sem relação com a escolha
+Fefeb8ff,resumo,I1-I4,título não resolve a relevância
+Ff0223ef,excluir,I1,título sem relação com a escolha
+Ff054c89,excluir,I1,título sem relação com a escolha
+Ff07d403,excluir,I1,título sem relação com a escolha
+Ff095ecc,excluir,I1,título sem relação com a escolha
+Ff0aa4b2,excluir,I1,título sem relação com a escolha
+Ff0c20d7,excluir,I1,título sem relação com a escolha
+Ff0dd001,excluir,I1,título sem relação com a escolha
+Ff0ff24c,excluir,I1,título sem relação com a escolha
+Ff123eec,excluir,I1,título sem relação com a escolha
+Ff156246,excluir,I1,título sem relação com a escolha
+Ff15c989,excluir,I1,título sem relação com a escolha
+Ff15cdfb,excluir,I1,título sem relação com a escolha
+Ff15d5b7,excluir,I1,título sem relação com a escolha
+Ff179ee0,excluir,I1,título sem relação com a escolha
+Ff17a8d3,excluir,I1,título sem relação com a escolha
+Ff1c36ea,resumo,I1-I4,título não resolve a relevância
+Ff1f8b90,excluir,I1,título sem relação com a escolha
+Ff2006c2,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff20ab53,excluir,I1,título sem relação com a escolha
+Ff20fb8f,excluir,I1,título sem relação com a escolha
+Ff2251f7,excluir,I1,título sem relação com a escolha
+Ff230c15,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff244d30,excluir,I1,título sem relação com a escolha
+Ff24a29d,excluir,I1,título sem relação com a escolha
+Ff24d021,resumo,I1-I4,título não resolve a relevância
+Ff2661aa,excluir,I1,título sem relação com a escolha
+Ff281f22,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff28868a,excluir,I1,título sem relação com a escolha
+Ff297b08,excluir,I1,título sem relação com a escolha
+Ff29d5cd,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff2d1c46,excluir,I1,título sem relação com a escolha
+Ff2eb277,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Ff309e71,excluir,I1,título sem relação com a escolha
+Ff32fc28,excluir,I1,título sem relação com a escolha
+Ff37a499,excluir,I1,título sem relação com a escolha
+Ff38f5b7,excluir,I1,título sem relação com a escolha
+Ff3a5d14,resumo,I1-I4,busca vetorial ou pgvector
+Ff3afe0b,excluir,I1,título sem relação com a escolha
+Ff3b01d9,excluir,I1,título sem relação com a escolha
+Ff3c6bdf,excluir,I1,título sem relação com a escolha
+Ff3cb8ec,excluir,I1,título sem relação com a escolha
+Ff3cccef,excluir,I1,título sem relação com a escolha
+Ff419010,excluir,I1,título sem relação com a escolha
+Ff439075,excluir,I1,título sem relação com a escolha
+Ff43b199,excluir,I1,título sem relação com a escolha
+Ff44e020,excluir,I1,título sem relação com a escolha
+Ff451315,excluir,I1,título sem relação com a escolha
+Ff46e18d,excluir,I1,título sem relação com a escolha
+Ff485229,excluir,I1,título sem relação com a escolha
+Ff4b039d,excluir,I1,título sem relação com a escolha
+Ff4bb0e4,excluir,I1,título sem relação com a escolha
+Ff4ce0fd,excluir,I1,título sem relação com a escolha
+Ff4db3ee,excluir,I1,título sem relação com a escolha
+Ff4df25d,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Ff4e121f,excluir,I1,título sem relação com a escolha
+Ff4fd432,excluir,I1,título sem relação com a escolha
+Ff4ffa1a,excluir,I1,título sem relação com a escolha
+Ff503621,excluir,I1,título sem relação com a escolha
+Ff514182,excluir,I1,título sem relação com a escolha
+Ff53df66,excluir,I1,título sem relação com a escolha
+Ff555d1e,excluir,I1,título sem relação com a escolha
+Ff58b27f,excluir,I1,título sem relação com a escolha
+Ff5cf23f,excluir,I1,título sem relação com a escolha
+Ff5e531a,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff5f1381,excluir,I1,título sem relação com a escolha
+Ff5f8e09,excluir,I1,título sem relação com a escolha
+Ff60d991,excluir,I1,título sem relação com a escolha
+Ff6158d0,excluir,E2,compara só configurações do PostgreSQL ou só motores especializados
+Ff62706a,excluir,I1,título sem relação com a escolha
+Ff6721ff,excluir,I1,título sem relação com a escolha
+Ff685d87,excluir,I1,título sem relação com a escolha
+Ff6cabfa,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff6eea7a,excluir,I1,título sem relação com a escolha
+Ff70a250,excluir,I1,título sem relação com a escolha
+Ff70ef36,excluir,I1,título sem relação com a escolha
+Ff72ded6,excluir,I1,título sem relação com a escolha
+Ff77eeaa,excluir,I1,título sem relação com a escolha
+Ff7a2c2c,excluir,I1,título sem relação com a escolha
+Ff7aaec6,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Ff819a61,excluir,I1,título sem relação com a escolha
+Ff81edce,excluir,I1,título sem relação com a escolha
+Ff86397d,excluir,I1,título sem relação com a escolha
+Ff8842b0,excluir,I1,título sem relação com a escolha
+Ff88ed91,excluir,I1,título sem relação com a escolha
+Ff8cada4,excluir,I1,título sem relação com a escolha
+Ff923dce,resumo,I1-I4,busca vetorial ou pgvector
+Ff970eea,excluir,I1,título sem relação com a escolha
+Ff975559,excluir,I1,título sem relação com a escolha
+Ff97dc17,resumo,I1-I4,persistência poliglota ou multimodelo
+Ff9845b8,excluir,I1,título sem relação com a escolha
+Ff987a09,excluir,I1,título sem relação com a escolha
+Ff9a678a,resumo,I1-I4,comparação entre PostgreSQL e outro sistema
+Ff9e175c,excluir,I1,título sem relação com a escolha
+Ff9eade5,excluir,I1,título sem relação com a escolha
+Ffa3c234,resumo,I1-I4,título não resolve a relevância
+Ffa858bc,excluir,I1,título sem relação com a escolha
+Ffb0162d,excluir,I1,título sem relação com a escolha
+Ffb428b3,excluir,I1,título sem relação com a escolha
+Ffbbcfec,excluir,I1,título sem relação com a escolha
+Ffbd658f,excluir,I1,título sem relação com a escolha
+Ffbec0d2,excluir,I1,título sem relação com a escolha
+Ffc2615e,excluir,I1,título sem relação com a escolha
+Ffc306d3,excluir,I1,título sem relação com a escolha
+Ffc34f20,excluir,I1,título sem relação com a escolha
+Ffc53ebc,resumo,I1-I4,persistência poliglota ou multimodelo
+Ffc6caf9,excluir,I1,título sem relação com a escolha
+Ffc85913,excluir,I1,título sem relação com a escolha
+Ffc91fc4,excluir,I1,título sem relação com a escolha
+Ffc951cf,excluir,I1,título sem relação com a escolha
+Ffca5809,resumo,I1-I4,título não resolve a relevância
+Ffcd157c,excluir,I1,título sem relação com a escolha
+Ffd05930,excluir,I1,título sem relação com a escolha
+Ffd34e9e,excluir,I1,título sem relação com a escolha
+Ffd5c5db,excluir,I1,título sem relação com a escolha
+Ffd690d9,excluir,I1,título sem relação com a escolha
+Ffd756d8,excluir,I1,título sem relação com a escolha
+Ffd78cad,excluir,I1,título sem relação com a escolha
+Ffd84b6c,excluir,I1,título sem relação com a escolha
+Ffd86397,excluir,I1,título sem relação com a escolha
+Ffd879ea,excluir,I1,título sem relação com a escolha
+Ffd886e3,excluir,I1,título sem relação com a escolha
+Ffd961c3,resumo,I1-I4,persistência poliglota ou multimodelo
+Ffd9b894,excluir,I1,título sem relação com a escolha
+Ffd9cff2,excluir,I1,título sem relação com a escolha
+Ffda1ff6,excluir,I1,título sem relação com a escolha
+Ffdb2407,excluir,I1,título sem relação com a escolha
+Ffdb872c,resumo,I1-I4,busca vetorial ou pgvector
+Ffdd10a4,resumo,I1-I4,título não resolve a relevância
+Ffdd7344,excluir,I1,título sem relação com a escolha
+Ffdd9482,excluir,I1,título sem relação com a escolha
+Ffdea44c,excluir,I1,título sem relação com a escolha
+Ffe2a594,excluir,I1,título sem relação com a escolha
+Ffeedf6c,excluir,I1,título sem relação com a escolha
+Ffef7925,excluir,I1,título sem relação com a escolha
+Ffef9e8f,excluir,I1,título sem relação com a escolha
+Fff0a981,resumo,I1-I4,título não resolve a relevância
+Fff37433,resumo,I1-I4,título não resolve a relevância
+Fff3c49f,excluir,I1,título sem relação com a escolha
+Fff3c5dd,excluir,I1,título sem relação com a escolha
+Fff54739,resumo,I1-I4,séries temporais com possível comparação
+Fff6cad8,resumo,I1-I4,persistência poliglota ou multimodelo
+Fffa8284,excluir,I1,título sem relação com a escolha

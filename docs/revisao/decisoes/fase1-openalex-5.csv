@@ -1,0 +1,241 @@
+codigo,fase_titulo,fase_resumo,criterio,justificativa
+F81d4a50,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F81ee322,segue,excluir,I1,Mede janela de revogação com Postgres e Qdrant juntos sem discutir a escolha
+F822ac2d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F82304e6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8286e6e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F82e7933,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F83f9761,segue,incluir,,Revisão sistemática sobre vetores em RAG incluindo Postgres com pgvector entre os bancos vetoriais
+F8434a8f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F843e6fa,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F844a42c,segue,excluir,I4,Evento de 2009 apesar do ano registrado; anterior a 2010
+F84ba9e1,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F85331c7,excluir,,I3,Título fora do inglês e do português
+F857ce15,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8589943,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F85a7d49,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F85fee10,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F86071be,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F86448e0,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8649432,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F86daca0,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F87a1bac,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F87b9c6f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F87e4b06,excluir,,I3,Título fora do inglês e do português
+F880c265,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F891c22b,excluir,,I3,Título fora do inglês e do português
+F8a45f48,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8a57c4c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8a741bb,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8b3a7b1,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8b5b2cd,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8b61602,segue,incluir,,Discute prós e contras de SGBDs relacionais e NoSQL incluindo Redis e Elasticsearch
+F8b787cc,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8be9148,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8ca7e13,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8cd9b43,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8e4ede8,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8ecdc27,segue,incluir,,Critica a colcha de retalhos de banco vetorial Redis e PostgreSQL contra camada unificada
+F8eedfc6,excluir,,I3,Título fora do inglês e do português
+F8f76cc3,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F8f804e4,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9077f11,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F913fbf8,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F913ffff,excluir,,I3,Título fora do inglês e do português
+F9146c83,segue,incluir,,Avaliação de desempenho de plataforma IoT de código aberto sem resumo; na dúvida segue
+F91a6f55,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F91ba0e0,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9205a86,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9214476,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F92363d8,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F92f9050,excluir,,I3,Título fora do inglês e do português
+F9406447,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F946586e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9467878,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F94d4945,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F94e088d,excluir,,I3,Título fora do inglês e do português
+F9560b90,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F958ee28,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F95a050e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F95c1248,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F96c185f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9769859,excluir,,I3,Título fora do inglês e do português
+F97e55f6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F97eb7dc,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F99cfc25,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9bc619b,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9d3aa7a,excluir,,I3,Título fora do inglês e do português
+F9d72928,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+F9e4bdde,excluir,,I3,Título fora do inglês e do português
+F9ec1847,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa09186d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa133a3c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa15de10,excluir,,I3,Título fora do inglês e do português
+Fa195902,excluir,,I3,Título fora do inglês e do português
+Fa1e7e8d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa29a2fa,excluir,,I3,Título fora do inglês e do português
+Fa2df390,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa2f8ed8,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa3ca387,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa5761cf,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa579a7f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa5ce7a9,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa8402bd,excluir,,I3,Texto em russo
+Fa85b6d4,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fa9258b9,excluir,,I3,Título fora do inglês e do português
+Fa944cdb,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Faa33dc6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Faa87154,excluir,,I3,Título fora do inglês e do português
+Faa9f907,excluir,,I3,Título fora do inglês e do português
+Fab61b5f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fabc5b5f,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fad43e06,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fad79192,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fae46350,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Faed08fb,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Faf02671,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb066547,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb1012ca,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb108b58,excluir,,I3,Título fora do inglês e do português
+Fb113b12,segue,incluir,,Roteia dados entre PostgreSQL MongoDB e Elasticsearch discutindo persistência poliglota
+Fb212544,excluir,,I3,Título fora do inglês e do português
+Fb23a17e,excluir,,I3,Título fora do inglês e do português
+Fb2a74de,excluir,,I3,Título fora do inglês e do português
+Fb300cda,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb43d4f4,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb481bf7,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb5fe87a,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb6199b3,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb6d7b93,segue,excluir,E1,Implementação de fila com SKIP LOCKED sem discussão de escolha
+Fb86adc6,excluir,,I3,Título fora do inglês e do português
+Fb9064c1,excluir,,I3,Título fora do inglês e do português
+Fb9d379c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fb9dddcb,segue,incluir,,Discute limites de bancos vetoriais e pgvector para memória de agentes; na dúvida segue
+Fba367eb,excluir,,I3,Título fora do inglês e do português
+Fba7d11d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbab7153,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbaf0e59,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbbb6f13,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbbb908d,excluir,,I3,Título fora do inglês e do português
+Fbc06b9d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbc5b33b,segue,excluir,I1,Padrões de confiabilidade em mensageria sem escolha entre motores
+Fbc67270,excluir,,I3,Título fora do inglês e do português
+Fbcde085,excluir,,I3,Título fora do inglês e do português
+Fbdb2e06,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbf00c75,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fbf0bf86,excluir,,I3,Título fora do inglês e do português
+Fc068ad2,excluir,,I3,Título fora do inglês e do português
+Fc07bfc4,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc13c8ab,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc162377,excluir,,I3,Título fora do inglês e do português
+Fc2752d0,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc301fed,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc413847,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc44be77,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc481c01,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc5c1a07,excluir,,I3,Título fora do inglês e do português
+Fc67ce0a,excluir,,I3,Título fora do inglês e do português
+Fc68fb45,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc6d1b9a,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc7e0517,excluir,,I3,Título fora do inglês e do português
+Fc8c38a4,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fc9a9613,excluir,,I3,Título fora do inglês e do português
+Fca070f3,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fca40a13,excluir,,I3,Título fora do inglês e do português
+Fca63cd7,excluir,,I3,Título fora do inglês e do português
+Fca9226e,excluir,,I3,Título fora do inglês e do português
+Fcb92ce8,segue,incluir,,Compara Qdrant Milvus e pgvector em 8M de arquivos
+Fcbf5bb3,segue,excluir,E2,Compara estratégias dentro do pgvector
+Fcc01577,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fcc10b10,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fcc3ab90,excluir,,I3,Título fora do inglês e do português
+Fcc49476,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fccbc5d3,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fcd7d83a,excluir,,I3,Título fora do inglês e do português
+Fce78c2b,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fce87a6c,excluir,,I3,Texto em russo
+Fcea2db5,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fcf068ac,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fcf32b36,segue,incluir,,Benchmark de pgvector contra Qdrant em RAG híbrido
+Fd0efa86,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd17c6bc,excluir,,I3,Título fora do inglês e do português
+Fd1effd9,segue,incluir,,Regras de seleção entre Qdrant Milvus e pgvectorscale
+Fd255a36,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd26d4b4,excluir,,I3,Título fora do inglês e do português
+Fd3341b8,excluir,,I3,Título fora do inglês e do português
+Fd397fdf,excluir,,I3,Texto em russo
+Fd3ac1da,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd3d9c29,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd3dd604,excluir,,I3,Título fora do inglês e do português
+Fd42635a,excluir,,I3,Título fora do inglês e do português
+Fd4a8d45,segue,incluir,,Arquitetura com Kafka e bancos inteligentes sem resumo; na dúvida segue
+Fd654f27,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd72775f,segue,excluir,I1,Compara arquiteturas de evento sobre Kafka e PostgreSQL sem escolha de motor
+Fd72f165,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd7d3efd,excluir,,I3,Título fora do inglês e do português
+Fd7e8004,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd850119,segue,excluir,E2,Compara estratégias de busca dentro do próprio PostgreSQL e o resumo é em tcheco
+Fd8cd2d6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd90879b,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fd92903f,excluir,,I3,Título fora do inglês e do português
+Fd98dea2,excluir,,I3,Título fora do inglês e do português
+Fd9bf35a,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdadc3aa,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdbf1cb7,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdc5722e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdc5c64f,segue,excluir,I1,Mede topologias de borda sobre pgvector sem escolha de motor
+Fdc69518,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdd6d81d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdda5588,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fde17082,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdeebac4,excluir,,I3,Título fora do inglês e do português
+Fdf08da0,excluir,,I3,Título fora do inglês e do português
+Fdf6383d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdfab35b,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fdfb7557,excluir,,I3,Título fora do inglês e do português
+Fe0df932,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe11e9cf,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe341a80,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe3d1c64,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe522355,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe53d783,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe5764fe,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe63876d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe66fdcc,segue,incluir,,Combina banco de grafos e estruturado; na dúvida segue
+Fe72e2d9,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe87a728,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe8d3aa9,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe95fe02,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fe98e6ab,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fea32c9e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fea4b065,excluir,,I3,Título fora do inglês e do português
+Feb319a3,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fecba976,excluir,,I3,Título fora do inglês e do português
+Fed2df28,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fed3133a,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Fee76604,excluir,,I3,Título fora do inglês e do português
+Fefe332a,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff07bcdb,excluir,,I3,Título fora do inglês e do português
+Ff07db94,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff217b1d,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff2dc33c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff31e683,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff3ad5aa,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff3dd37c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff41027c,segue,excluir,E2,Compara Redis e Memcached entre si
+Ff4b4088,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff51a4fa,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff5268f1,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff656dd6,segue,incluir,,Compara pgvector Qdrant e Milvus para busca semântica
+Ff7114a6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff772f0e,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff773267,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ff7cfef1,excluir,,I3,Título fora do inglês e do português
+Ff825088,segue,excluir,I1,Usa Postgres Kafka e Debezium juntos sem discutir a escolha
+Ffb5d9e6,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ffb8cb79,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ffb966cd,segue,incluir,,Compara filtros de permissão em armazenamentos vetoriais incluindo pgvector
+Ffd7038c,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ffdd4ed7,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ffe79321,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado
+Ffea58ca,excluir,,I1,Título sem relação com a escolha entre PostgreSQL e motor especializado

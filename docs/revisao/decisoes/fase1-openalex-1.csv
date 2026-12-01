@@ -1,0 +1,326 @@
+codigo,fase_titulo,fase_resumo,criterio,justificativa
+F00403bb,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F00408d7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0063068,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F00bf84e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F01b25e5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F01b8e91,segue,incluir,,"Compara PostgreSQL, MongoDB e InfluxDB em carga de sensores"
+F02126cb,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F021c9cf,segue,excluir,I3,Texto em italiano
+F02ca333,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F02d8823,segue,incluir,,Posicionamento de dados em polystore; passa na dúvida
+F02fed00,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F030380e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0326d75,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F034b96d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F03c1483,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F03d2867,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0496085,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F04b3972,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F04c83f2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F04e2472,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F056665b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F05e199d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0600120,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0651c8c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F069d85b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F06eb270,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0740528,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F078ef6a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F07a7a28,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F07f998e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F08501e7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0852c1c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0866d22,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F08ba9af,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F08cfe12,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F08d342a,segue,incluir,,Armazenamento em Postgres comparado à implementação original; passa na dúvida
+F08f1f0d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0913299,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0982445,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0996c10,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F09ded65,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F09e5d6d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0a65075,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0a8af21,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0aaaf6b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ab7776,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ac6c8e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0add70f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0b2c81d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0b405b1,segue,excluir,I3,Texto em ucraniano
+F0b541de,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0b5c2e6,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0b753fa,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0b921eb,excluir,,E1,Guia de construção de aplicativo
+F0ba18bf,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0bb7913,segue,incluir,,Sem resumo; lakehouse para dados de sensores veiculares; passa na dúvida
+F0c4e461,segue,incluir,,Discute limites do PostgreSQL com TimescaleDB e armazenamento em objeto
+F0c6f633,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0c79845,segue,incluir,,Apoio à decisão arquitetural para séries temporais
+F0ce1fdd,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ce556b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ce9ada,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0d51fa6,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0d6043d,excluir,,E1,Notas de versão
+F0d75415,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0d826d5,segue,excluir,E2,Compara só tabelas relacional espacial e geoespacial do PostgreSQL
+F0d9c8ed,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0dc98f4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0deb410,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0e3363f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0e8d955,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ed0796,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F0ef343c,segue,incluir,,Compara relacional e NoSQL com PostgreSQL JSONB; passa na dúvida
+F0f17cc0,segue,excluir,E1,Capítulo didático de configuração de bancos
+F0fb6a2b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1011151,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F106627a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F10a0f17,segue,incluir,,Compara PostgreSQL e MongoDB sob índices
+F10c1dac,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F10d92ed,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F10f206d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F110c52c,excluir,,E1,Notas de versão
+F1143c32,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F11af0ad,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1210f57,segue,excluir,I1,Integra PostgreSQL e MongoDB sem discutir a escolha
+F1247a10,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F127462e,excluir,,E2,Otimização interna de JSONB no PostgreSQL
+F12db232,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F131e1e5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1374d6f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F138b090,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1390216,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1394b9f,excluir,,E1,Guia de instalação
+F13a6535,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1490725,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F149d4d8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1548097,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F155cff3,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F15da0ec,excluir,,E1,Guia de construção de aplicativo
+F1627de0,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1674a0d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F16966de,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F169bf9e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F16c2ee3,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F170f944,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1761590,segue,incluir,,Compara bancos relacionais e NoSQL para IoT
+F177dab2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F180b4f5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1844d8d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1878d77,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F18b7846,segue,excluir,I3,Texto em russo
+F18bdf65,segue,excluir,E1,Capítulo didático com exemplos de uso
+F18ec10b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F18f61d1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1905c90,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1909777,excluir,,E1,Guia de construção de aplicativo
+F19b716b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1ac0aa7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1b48f6b,segue,incluir,,Retrospectiva de uso de TimescaleDB em produção
+F1b4d61a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1b95a77,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1bc9d1d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1c590b3,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1c92d97,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1cf4101,segue,incluir,,Arquitetura híbrida com TimescaleDB e banco vetorial; passa na dúvida
+F1d1fe0c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1d35cf5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1e02f7c,segue,excluir,E1,Capítulo de livro sobre NewSQL com Spring Boot
+F1eba5a1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1f1eb7a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1f23814,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1f8a8a9,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1f8c198,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F1fe6de8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F20418af,segue,excluir,I1,Aplicação web que usa o banco apenas como armazenamento
+F2049573,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F206692c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F207027e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F20a474d,segue,incluir,,Compara PostgreSQL e MongoDB
+F20dd10a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F20e52d4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F214be61,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21a204f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21ab6d8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21aefc1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21bcc0a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21be8a8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F21ef749,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F22f532c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2332723,segue,incluir,,Compara PostgreSQL MySQL MongoDB e Redis com recomendações
+F2343084,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F238d78c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F23a69b4,segue,excluir,E1,Capítulo didático de consultas
+F23eb518,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F24e25d6,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2542e57,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2587ade,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F259e228,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F26219b1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F262c68f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F26480ad,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F26695d7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F266b401,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F26c6a4c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F26d63f1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2750dae,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2819e9e,excluir,,I3,Texto em russo sobre controle de acesso
+F282ae06,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F285bd57,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2875872,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F28a7cf0,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F29304a1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2958f77,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F297055f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2990d54,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2a3135a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2a4fc1f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2ae2f21,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2bb69cc,segue,incluir,,Quando escolher MongoDB ou PostgreSQL
+F2bd61a6,excluir,,E2,Herança de tabelas no PostgreSQL
+F2c76cf7,excluir,,E1,Livro sobre produto Oracle
+F2c8cdf7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2c9e1ae,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2d85188,segue,incluir,,Compara PostgreSQL e NoSQL em desempenho
+F2ddc8cc,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2ddef1e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F2e36a79,excluir,,E1,Texto introdutório sobre PostGIS
+F2ffedf9,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F30416a5,excluir,,E2,Otimização interna de JSONB no PostgreSQL
+F305041f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F30aa01d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F30fdc43,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F31880be,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F31d7c44,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F31e4709,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3238430,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F32570be,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3290145,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F33002b8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3331108,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F335546d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F339cbb9,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F33cc5c2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F33d7da9,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3444e82,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F344e056,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F34890be,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F34bb955,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F34ec619,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3599fcc,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F35a9b85,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F35cf30f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F35d7e97,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F35daf48,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3695e53,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F369e84c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F36a361a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F36fec43,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F372f898,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F373b2a5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3774ed9,segue,incluir,,Benchmark espacial de SQL contra NoSQL
+F379001c,segue,excluir,E3,Duplicata de F1761590
+F37a6288,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F39f7b48,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F39ffda0,segue,incluir,,Benchmark TimescaleDB contra InfluxDB; idioma a conferir no texto completo
+F3a02b37,excluir,,E1,Notas de versão
+F3a29965,segue,excluir,I3,Texto em alemão
+F3a3ad55,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3a7c4e4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3a81046,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3ad72aa,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b0b1af,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b4eafc,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b573a2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b5f03f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b6fa6b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3b87734,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3bcd88b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3bf36e1,segue,incluir,,Compara PostgreSQL e MongoDB para dados de sensores; idioma a conferir
+F3c0c213,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3c8652b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3c8f508,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3cab400,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3d3b87d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3d41542,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3d6e43d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3d84572,segue,incluir,,Contrasta relacional NoSQL e TimescaleDB
+F3ddc21a,segue,incluir,,Neo4j contra PostgreSQL/PostGIS para interpolação; passa na dúvida
+F3e9ae96,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3eb4a41,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3ed6042,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3f2972c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3fbdfd2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3fd3a5d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F3fd5bd4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F404dc98,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4070e13,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4072294,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F40d4ae9,excluir,,E1,Guia de usuário
+F411bc20,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4141e32,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F417a4f1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F41d3499,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F423ce98,segue,excluir,E2,Compara só estratégias de particionamento de séries temporais
+F42f9fc3,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4307f9e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F43150e5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F439f9a5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F43edc2e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F447a339,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4575735,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F457f73e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4584924,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F45e0e3f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F45f253d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4607ab3,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4607ceb,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F463f8a8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4672754,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F46b3680,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F47290a4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4752296,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F478f169,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F47bb47c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F47c4bbf,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F483fbda,excluir,,E1,Guia de construção de aplicativo
+F484a414,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F48773b3,segue,incluir,,Compara PostgreSQL e MongoDB para dados de IoT
+F496109b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F499f9bb,excluir,,E1,Guia de instalação
+F4a830fe,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4aeaead,segue,incluir,,Compara PostgreSQL e MongoDB em desempenho; idioma a conferir
+F4b1f044,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4b566ff,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4b76e8f,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4b85c0a,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4cc69c6,segue,incluir,,Sem resumo; capítulo sobre indexação; passa na dúvida
+F4ccfdb8,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4ce3249,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4d26bc7,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4d5f945,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4defe0c,excluir,,E1,Documentação de pacote R
+F4e680a5,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4e83e7c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4e9cdd2,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4ef245e,excluir,,E1,Documentação de produto
+F4f19899,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4f2bc6d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4f7631e,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4f88ec2,segue,incluir,,Compara PostgreSQL e NoSQL em desempenho
+F4f9e93d,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F4ff9e1b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F50064b4,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F509166b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F5151c6c,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F51a3025,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F51bc8a6,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F51de100,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F5219ba1,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F521b002,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F521eb94,segue,excluir,I3,Texto em espanhol
+F521ef46,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F52c361b,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F52eb116,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
+F52f0392,excluir,,I1,Título fora do tema: PostgreSQL ou banco usado só como armazenamento da aplicação
