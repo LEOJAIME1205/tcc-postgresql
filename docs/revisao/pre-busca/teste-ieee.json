@@ -1,0 +1,67 @@
+{
+ "indice": "ieee",
+ "data": "2026-11-24",
+ "controle": "TS-Benchmark: A Benchmark for Time Series Databases",
+ "strings": {
+  "F4-inicial": {
+   "texto": "(\"All Metadata\":postgres*) AND (\"All Metadata\":\"time series\" OR \"All Metadata\":\"time-series\" OR \"All Metadata\":timescaledb OR \"All Metadata\":influxdb)",
+   "controle_recuperado": false,
+   "total": null
+  },
+  "F4-final": {
+   "texto": "(\"All Metadata\":postgres* OR \"All Metadata\":timescaledb) AND (\"All Metadata\":\"time series\" OR \"All Metadata\":\"time-series\" OR \"All Metadata\":timescaledb OR \"All Metadata\":influxdb)",
+   "controle_recuperado": true,
+   "total": 73
+  }
+ },
+ "conjunto_de_controle": [
+  {
+   "openalex": "W3029865833",
+   "doi": "10.1145/3318464.3386131",
+   "bloco": "F2",
+   "titulo": "PASE: PostgreSQL Ultra-High-Dimensional Approximate Nearest Neighbor Search Extension"
+  },
+  {
+   "openalex": "W7161709845",
+   "doi": "10.54116/jbdai.v4i1.80",
+   "bloco": "F2",
+   "titulo": "Benchmarking Open Source Vector Databases"
+  },
+  {
+   "openalex": "W4281715865",
+   "doi": "10.1145/3538712.3538723",
+   "bloco": "F4",
+   "titulo": "SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things"
+  },
+  {
+   "openalex": "W3175487091",
+   "doi": "10.1109/icde51399.2021.00057",
+   "bloco": "F4",
+   "titulo": "TS-Benchmark: A Benchmark for Time Series Databases"
+  },
+  {
+   "openalex": "W3036431327",
+   "doi": "10.1007/978-3-030-50426-7_28",
+   "bloco": "F4",
+   "titulo": "Comparative Analysis of Time Series Databases in the Context of Edge Computing for Low Power Sensor Networks"
+  },
+  {
+   "openalex": "W3033093379",
+   "doi": "10.1007/s10707-020-00407-w",
+   "bloco": "F5",
+   "titulo": "MongoDB Vs PostgreSQL: A comparative study on performance aspects"
+  },
+  {
+   "openalex": "W4366588492",
+   "doi": "10.4018/jdm.321756",
+   "bloco": "F1",
+   "titulo": "A Benchmark for Performance Evaluation of a Multi-Model Database vs. Polyglot Persistence"
+  },
+  {
+   "openalex": "W2953028579",
+   "doi": "10.1145/3323214",
+   "bloco": "F1",
+   "titulo": "Multi-model Databases: A New Journey to Handle the Variety of Data"
+  }
+ ]
+}

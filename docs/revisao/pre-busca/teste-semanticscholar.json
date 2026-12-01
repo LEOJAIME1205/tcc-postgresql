@@ -1,0 +1,123 @@
+{
+ "indice": "semanticscholar",
+ "data": "2026-11-24",
+ "strings": {
+  "F1-inicial": {
+   "texto": "(postgres*) + (\"polyglot persistence\" | \"multi-model\" | \"one size fits all\" | \"general-purpose database\" | \"specialized database\" | \"purpose-built database\" | consolidat*)",
+   "total": 88,
+   "controle_recuperado": []
+  },
+  "F1-final": {
+   "texto": "((postgres*) + (\"polyglot persistence\" | \"multi-model\" | \"one size fits all\" | \"general-purpose database\" | \"specialized database\" | \"purpose-built database\" | consolidat*)) | (\"polyglot persistence\" | \"multi-model database\" | \"multi-model databases\")",
+   "total": 359,
+   "controle_recuperado": [
+    "A Benchmark for Performance Evaluation of a Multi-Model Database vs. Polyglot Persistence",
+    "Multi-model Databases: A New Journey to Handle the Variety of Data"
+   ]
+  },
+  "F2-inicial": {
+   "texto": "(postgres*) + (elasticsearch | opensearch | lucene | \"full-text search\" | \"vector database\" | pgvector | \"hybrid search\")",
+   "total": 147,
+   "controle_recuperado": []
+  },
+  "F2-final": {
+   "texto": "(postgres* | pgvector) + (elasticsearch | opensearch | lucene | \"full-text search\" | \"vector database\" | pgvector | \"hybrid search\" | \"vector search\" | \"similarity search\" | \"nearest neighbor\")",
+   "total": 228,
+   "controle_recuperado": [
+    "Benchmarking Open Source Vector Databases",
+    "PASE: PostgreSQL Ultra-High-Dimensional Approximate Nearest Neighbor Search Extension"
+   ]
+  },
+  "F3-inicial": {
+   "texto": "(postgres*) + (\"message queue\" | \"message broker\" | \"job queue\" | rabbitmq | kafka | \"skip locked\")",
+   "total": 107,
+   "controle_recuperado": []
+  },
+  "F3-final": {
+   "texto": "(postgres*) + (\"message queue\" | \"message broker\" | \"job queue\" | rabbitmq | kafka | \"skip locked\" | \"task queue\" | outbox)",
+   "total": 111,
+   "controle_recuperado": []
+  },
+  "F4-inicial": {
+   "texto": "(postgres*) + (\"time series\" | \"time-series\" | timescaledb | influxdb)",
+   "total": 113,
+   "controle_recuperado": [
+    "Comparative Analysis of Time Series Databases in the Context of Edge Computing for Low Power Sensor Networks",
+    "SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things"
+   ]
+  },
+  "F4-final": {
+   "texto": "(postgres* | timescaledb) + (\"time series\" | \"time-series\" | timescaledb | influxdb)",
+   "total": 172,
+   "controle_recuperado": [
+    "Comparative Analysis of Time Series Databases in the Context of Edge Computing for Low Power Sensor Networks",
+    "SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things",
+    "TS-Benchmark: A Benchmark for Time Series Databases"
+   ]
+  },
+  "F5-inicial": {
+   "texto": "(postgres*) + (mongodb | jsonb | \"data warehouse\" | postgis | postgrest)",
+   "total": 1241,
+   "controle_recuperado": [
+    "MongoDB Vs PostgreSQL: A comparative study on performance aspects"
+   ]
+  },
+  "F5-final": {
+   "texto": "(postgres*) + (mongodb | jsonb | \"data warehouse\" | postgis | postgrest)",
+   "total": 1241,
+   "controle_recuperado": [
+    "MongoDB Vs PostgreSQL: A comparative study on performance aspects"
+   ]
+  }
+ },
+ "conjunto_de_controle": [
+  {
+   "openalex": "W3029865833",
+   "doi": "10.1145/3318464.3386131",
+   "bloco": "F2",
+   "titulo": "PASE: PostgreSQL Ultra-High-Dimensional Approximate Nearest Neighbor Search Extension"
+  },
+  {
+   "openalex": "W7161709845",
+   "doi": "10.54116/jbdai.v4i1.80",
+   "bloco": "F2",
+   "titulo": "Benchmarking Open Source Vector Databases"
+  },
+  {
+   "openalex": "W4281715865",
+   "doi": "10.1145/3538712.3538723",
+   "bloco": "F4",
+   "titulo": "SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things"
+  },
+  {
+   "openalex": "W3175487091",
+   "doi": "10.1109/icde51399.2021.00057",
+   "bloco": "F4",
+   "titulo": "TS-Benchmark: A Benchmark for Time Series Databases"
+  },
+  {
+   "openalex": "W3036431327",
+   "doi": "10.1007/978-3-030-50426-7_28",
+   "bloco": "F4",
+   "titulo": "Comparative Analysis of Time Series Databases in the Context of Edge Computing for Low Power Sensor Networks"
+  },
+  {
+   "openalex": "W3033093379",
+   "doi": "10.1007/s10707-020-00407-w",
+   "bloco": "F5",
+   "titulo": "MongoDB Vs PostgreSQL: A comparative study on performance aspects"
+  },
+  {
+   "openalex": "W4366588492",
+   "doi": "10.4018/jdm.321756",
+   "bloco": "F1",
+   "titulo": "A Benchmark for Performance Evaluation of a Multi-Model Database vs. Polyglot Persistence"
+  },
+  {
+   "openalex": "W2953028579",
+   "doi": "10.1145/3323214",
+   "bloco": "F1",
+   "titulo": "Multi-model Databases: A New Journey to Handle the Variety of Data"
+  }
+ ]
+}

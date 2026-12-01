@@ -1,0 +1,21 @@
+codigo,tipo,titulo,url,decisao,criterio,observacao
+P01,formal,PASE: PostgreSQL Ultra-High-Dimensional Approximate Nearest Neighbor Search Extension,https://doi.org/10.1145/3318464.3386131,incluir,I1-I4,extensão do PostgreSQL comparada com bibliotecas especializadas de busca vetorial
+P02,formal,Benchmarking Open Source Vector Databases,https://openalex.org/W7161709845,incluir,I1-I4,pgvector entre os sistemas comparados
+P03,formal,SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things,https://openalex.org/W4281715865,incluir,I1-I4,PostgreSQL e TimescaleDB contra InfluxDB e outros
+P04,formal,TS-Benchmark: A Benchmark for Time Series Databases,https://doi.org/10.1109/icde51399.2021.00057,incluir,I1-I4,TimescaleDB contra motores temporais; extensão conta como lado PostgreSQL
+P05,formal,MongoDB Vs PostgreSQL: A comparative study on performance aspects,https://doi.org/10.1007/s10707-020-00407-w,incluir,I1-I4,documentos e dados geoespaciais
+P06,formal,A Benchmark for Performance Evaluation of a Multi-Model Database vs. Polyglot Persistence,https://openalex.org/W4366588492,incluir,I1-I4,banco único contra persistência poliglota (segunda parte do I1)
+P07,formal,Big Data Processing for Full-Text Search and Visualization with Elasticsearch,https://openalex.org/W2779323947,excluir,I1,só o Elasticsearch; nenhuma alternativa no PostgreSQL
+P08,formal,An Analysis of the Performance and Configuration Features of MySQL Document Store and Elasticsearch as an Alternative Backend in a Data Replication Solution,https://openalex.org/W4200360950,excluir,I1,o lado relacional é o MySQL
+P09,formal,A Performance Benchmark for the PostgreSQL and MySQL Databases,https://openalex.org/W4403602435,excluir,I1,o outro lado é um banco relacional de uso geral e não um motor especializado
+P10,formal,"High-Performance Real-Time Data Processing: Managing Data Using Debezium, Postgres, Kafka",https://openalex.org/W4388041570,excluir,I1,os dois sistemas usados juntos numa arquitetura sem discutir a escolha entre eles
+P11,cinzenta,Postgres for Everything (AmazingCTO),https://www.amazingcto.com/postgres-for-everything/,incluir,I1-I4,argumenta a troca de motores especializados pelo PostgreSQL
+P12,cinzenta,"It's 2026, Just Use Postgres (Tiger Data)",https://tigerdata.com/blog/its-2026-just-use-postgres,incluir,I1-I4,fornecedor do lado PostgreSQL; vínculo registrado na extração
+P13,cinzenta,Just Use Postgres (Collective Idea),https://collectiveidea.com/blog/archives/2024/08/22/just-use-postgres/,incluir,I1-I4,
+P14,cinzenta,postgres_for_everything (GitHub),https://github.com/Olshansk/postgres_for_everything,excluir,E1,lista de links sem discussão de prós e contras
+P15,cinzenta,Simplify Your Tech Stack: Use PostgreSQL for Everything (Timescale),https://medium.com/timescale/simplify-your-tech-stack-use-postgresql-for-everything-f77c96026595,incluir,I1-I4,fornecedor do lado PostgreSQL
+P16,cinzenta,espelho de discussão do Hacker News,https://hn.nuxt.dev/item/49361279,excluir,3.3,discussão de fórum fica fora pela seção 3.3 do protocolo
+P17,cinzenta,Just use Postgres with Denis Magda (The Database School Podcast),https://www.youtube.com/watch?v=IdyK8XB2l6g,incluir,I1-I4,I3 conferido na leitura completa pela legenda
+P18,cinzenta,"The ""Just Use Postgres"" Trap (CodeOpinion)",https://www.youtube.com/watch?v=ACVevIlWEfM,incluir,I1-I4,crítica à consolidação; I3 conferido na leitura completa
+P19,cinzenta,TimescaleDB in 100 Seconds (Fireship),https://www.youtube.com/watch?v=69Tzh_0lHJ8,excluir,E1,apresentação do produto sem comparação nem prós e contras
+P20,cinzenta,Influxdb Vs Timescaledb: Which Software Is Better? (Tobi Teaches),https://www.youtube.com/watch?v=rDtBqUnB7E4,incluir,I1-I4,comparação direta; qualidade avaliada depois

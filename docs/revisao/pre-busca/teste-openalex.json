@@ -1,0 +1,123 @@
+{
+ "indice": "openalex",
+ "data": "2026-11-24",
+ "strings": {
+  "F1-inicial": {
+   "texto": "(postgres OR postgresql) AND (\"polyglot persistence\" OR \"multi-model\" OR \"one size fits all\" OR \"general-purpose database\" OR \"specialized database\" OR \"purpose-built database\" OR consolidation OR consolidate OR consolidated OR consolidating)",
+   "total": 185,
+   "controle_recuperado": []
+  },
+  "F1-final": {
+   "texto": "((postgres OR postgresql) AND (\"polyglot persistence\" OR \"multi-model\" OR \"one size fits all\" OR \"general-purpose database\" OR \"specialized database\" OR \"purpose-built database\" OR consolidation OR consolidate OR consolidated OR consolidating)) OR (\"polyglot persistence\" OR \"multi-model database\" OR \"multi-model databases\")",
+   "total": 500,
+   "controle_recuperado": [
+    "W2953028579",
+    "W4366588492"
+   ]
+  },
+  "F2-inicial": {
+   "texto": "(postgres OR postgresql) AND (elasticsearch OR opensearch OR lucene OR \"full-text search\" OR \"vector database\" OR pgvector OR \"hybrid search\")",
+   "total": 394,
+   "controle_recuperado": []
+  },
+  "F2-final": {
+   "texto": "(postgres OR postgresql OR pgvector) AND (elasticsearch OR opensearch OR lucene OR \"full-text search\" OR \"vector database\" OR pgvector OR \"hybrid search\" OR \"vector search\" OR \"similarity search\" OR \"nearest neighbor\")",
+   "total": 551,
+   "controle_recuperado": [
+    "W3029865833",
+    "W7161709845"
+   ]
+  },
+  "F3-inicial": {
+   "texto": "(postgres OR postgresql) AND (\"message queue\" OR \"message broker\" OR \"job queue\" OR rabbitmq OR kafka OR \"skip locked\")",
+   "total": 262,
+   "controle_recuperado": []
+  },
+  "F3-final": {
+   "texto": "(postgres OR postgresql) AND (\"message queue\" OR \"message broker\" OR \"job queue\" OR rabbitmq OR kafka OR \"skip locked\" OR \"task queue\" OR outbox)",
+   "total": 285,
+   "controle_recuperado": []
+  },
+  "F4-inicial": {
+   "texto": "(postgres OR postgresql) AND (\"time series\" OR \"time-series\" OR timescaledb OR influxdb)",
+   "total": 259,
+   "controle_recuperado": [
+    "W3036431327",
+    "W4281715865"
+   ]
+  },
+  "F4-final": {
+   "texto": "(postgres OR postgresql OR timescaledb) AND (\"time series\" OR \"time-series\" OR timescaledb OR influxdb)",
+   "total": 362,
+   "controle_recuperado": [
+    "W3036431327",
+    "W3175487091",
+    "W4281715865"
+   ]
+  },
+  "F5-inicial": {
+   "texto": "(postgres OR postgresql) AND (mongodb OR jsonb OR \"data warehouse\" OR postgis OR postgrest)",
+   "total": 1911,
+   "controle_recuperado": [
+    "W3033093379"
+   ]
+  },
+  "F5-final": {
+   "texto": "(postgres OR postgresql) AND (mongodb OR jsonb OR \"data warehouse\" OR postgis OR postgrest)",
+   "total": 1911,
+   "controle_recuperado": [
+    "W3033093379"
+   ]
+  }
+ },
+ "conjunto_de_controle": [
+  {
+   "openalex": "W3029865833",
+   "doi": "10.1145/3318464.3386131",
+   "bloco": "F2",
+   "titulo": "PASE: PostgreSQL Ultra-High-Dimensional Approximate Nearest Neighbor Search Extension"
+  },
+  {
+   "openalex": "W7161709845",
+   "doi": "10.54116/jbdai.v4i1.80",
+   "bloco": "F2",
+   "titulo": "Benchmarking Open Source Vector Databases"
+  },
+  {
+   "openalex": "W4281715865",
+   "doi": "10.1145/3538712.3538723",
+   "bloco": "F4",
+   "titulo": "SciTS: A Benchmark for Time-Series Databases in Scientific Experiments and Industrial Internet of Things"
+  },
+  {
+   "openalex": "W3175487091",
+   "doi": "10.1109/icde51399.2021.00057",
+   "bloco": "F4",
+   "titulo": "TS-Benchmark: A Benchmark for Time Series Databases"
+  },
+  {
+   "openalex": "W3036431327",
+   "doi": "10.1007/978-3-030-50426-7_28",
+   "bloco": "F4",
+   "titulo": "Comparative Analysis of Time Series Databases in the Context of Edge Computing for Low Power Sensor Networks"
+  },
+  {
+   "openalex": "W3033093379",
+   "doi": "10.1007/s10707-020-00407-w",
+   "bloco": "F5",
+   "titulo": "MongoDB Vs PostgreSQL: A comparative study on performance aspects"
+  },
+  {
+   "openalex": "W4366588492",
+   "doi": "10.4018/jdm.321756",
+   "bloco": "F1",
+   "titulo": "A Benchmark for Performance Evaluation of a Multi-Model Database vs. Polyglot Persistence"
+  },
+  {
+   "openalex": "W2953028579",
+   "doi": "10.1145/3323214",
+   "bloco": "F1",
+   "titulo": "Multi-model Databases: A New Journey to Handle the Variety of Data"
+  }
+ ]
+}

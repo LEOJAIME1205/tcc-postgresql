@@ -1,0 +1,242 @@
+inicio,fim,meio,string,texto,resultados
+2026-11-24T00:09:53-0300,2026-11-24T00:11:00-0300,youtube,G1,"""just use postgres"" OR ""postgres for everything""",104
+2026-11-24T00:11:00-0300,2026-11-24T00:12:13-0300,youtube,G2,postgres instead of elasticsearch,68
+2026-11-24T00:11:41-0300,2026-11-24T00:12:31-0300,openalex,F1,"((postgres OR postgresql) AND (""polyglot persistence"" OR ""multi-model"" OR ""one size fits all"" OR ""general-purpose database"" OR ""specialized database"" OR ""purpose-built database"" OR consolidation OR consolidate OR consolidated OR consolidating)) OR (""polyglot persistence"" OR ""multi-model database"" OR ""multi-model databases"")",500
+2026-11-24T00:12:49-0300,2026-11-24T00:12:49-0300,web,G1,"""just use postgres"" OR ""postgres for everything""",16
+2026-11-24T00:12:49-0300,2026-11-24T00:12:49-0300,web,G1,just use postgres,24
+2026-11-24T00:12:49-0300,2026-11-24T00:12:49-0300,web,G1,postgresql for everything replace specialized databases,10
+2026-11-24T00:12:49-0300,2026-11-24T00:12:49-0300,web,G1,"""you don't need"" kafka redis elasticsearch just postgres",17
+2026-11-24T00:12:49-0300,2026-11-24T00:12:49-0300,web,G1,"""just use postgres"" criticism trade-offs",18
+2026-11-24T00:12:13-0300,2026-11-24T00:13:26-0300,youtube,G3,pgvector vs vector database,96
+2026-11-24T00:13:38-0300,2026-11-24T00:13:38-0300,web,G1,postgres for everything,25
+2026-11-24T00:13:38-0300,2026-11-24T00:13:38-0300,web,G1,simplify your stack with postgresql instead of redis kafka mongodb,18
+2026-11-24T00:13:38-0300,2026-11-24T00:13:38-0300,web,G1,postgres is all you need database architecture,19
+2026-11-24T00:13:38-0300,2026-11-24T00:13:38-0300,web,G1,moving away from just use postgres team grew,15
+2026-11-24T00:13:38-0300,2026-11-24T00:13:38-0300,web,G1,postgres for everything not really problems limits,13
+2026-11-24T00:13:26-0300,2026-11-24T00:14:31-0300,youtube,G4,postgres as a message queue vs rabbitmq,91
+2026-11-24T00:14:43-0300,2026-11-24T00:14:43-0300,web,G2,postgres instead of elasticsearch,18
+2026-11-24T00:14:43-0300,2026-11-24T00:14:43-0300,web,G2,postgresql full text search vs elasticsearch,19
+2026-11-24T00:14:43-0300,2026-11-24T00:14:43-0300,web,G2,replace elasticsearch with postgres,32
+2026-11-24T00:14:43-0300,2026-11-24T00:14:43-0300,web,G2,postgres bm25 search vs elasticsearch ranking,19
+2026-11-24T00:14:43-0300,2026-11-24T00:14:43-0300,web,G2,when to use elasticsearch instead of postgres full-text search,19
+2026-11-24T00:14:31-0300,2026-11-24T00:15:18-0300,youtube,G5,timescaledb vs influxdb,104
+2026-11-24T00:15:37-0300,2026-11-24T00:15:37-0300,web,G2,postgres full-text search good enough limitations at scale,10
+2026-11-24T00:15:37-0300,2026-11-24T00:15:37-0300,web,G2,moved from elasticsearch to postgres search migration experience,19
+2026-11-24T00:15:37-0300,2026-11-24T00:15:37-0300,web,G2,pg_search paradedb vs elasticsearch benchmark,17
+2026-11-24T00:15:37-0300,2026-11-24T00:15:37-0300,web,G2,postgres hybrid search keyword vector vs opensearch,20
+2026-11-24T00:15:37-0300,2026-11-24T00:15:37-0300,web,G2,postgres search vs meilisearch typesense algolia,17
+2026-11-24T00:15:18-0300,2026-11-24T00:16:31-0300,youtube,G6,polyglot persistence vs single database postgres,108
+2026-11-24T00:16:54-0300,2026-11-24T00:16:57-0300,ieee,F1,"((""All Metadata"":postgres*) AND (""All Metadata"":""polyglot persistence"" OR ""All Metadata"":""multi-model"" OR ""All Metadata"":""one size fits all"" OR ""All Metadata"":""general-purpose database"" OR ""All Metadata"":""specialized database"" OR ""All Metadata"":""purpose-built database"" OR ""All Metadata"":consolidat*)) OR (""All Metadata"":""polyglot persistence"" OR ""All Metadata"":""multi-model database"" OR ""All Metadata"":""multi-model databases"")",75
+2026-11-24T00:16:57-0300,2026-11-24T00:17:00-0300,ieee,F2,"(""All Metadata"":postgres* OR ""All Metadata"":pgvector) AND (""All Metadata"":elasticsearch OR ""All Metadata"":opensearch OR ""All Metadata"":lucene OR ""All Metadata"":""full-text search"" OR ""All Metadata"":""vector database"" OR ""All Metadata"":pgvector OR ""All Metadata"":""hybrid search"" OR ""All Metadata"":""vector search"" OR ""All Metadata"":""similarity search"" OR ""All Metadata"":""nearest neighbor"")",84
+2026-11-24T00:17:00-0300,2026-11-24T00:17:09-0300,ieee,F3,"(""All Metadata"":postgres*) AND (""All Metadata"":""message queue"" OR ""All Metadata"":""message broker"" OR ""All Metadata"":""job queue"" OR ""All Metadata"":rabbitmq OR ""All Metadata"":kafka OR ""All Metadata"":""skip locked"" OR ""All Metadata"":""task queue"" OR ""All Metadata"":outbox)",41
+2026-11-24T00:17:09-0300,2026-11-24T00:17:12-0300,ieee,F4,"(""All Metadata"":postgres* OR ""All Metadata"":timescaledb) AND (""All Metadata"":""time series"" OR ""All Metadata"":""time-series"" OR ""All Metadata"":timescaledb OR ""All Metadata"":influxdb)",73
+2026-11-24T00:17:21-0300,2026-11-24T00:17:21-0300,web,G2,postgresql versus dedicated search engine trade-offs relevance operations,10
+2026-11-24T00:17:12-0300,2026-11-24T00:17:21-0300,ieee,F5,"(""All Metadata"":postgres*) AND (""All Metadata"":mongodb OR ""All Metadata"":jsonb OR ""All Metadata"":""data warehouse"" OR ""All Metadata"":postgis OR ""All Metadata"":postgrest)",138
+2026-11-24T00:17:21-0300,2026-11-24T00:17:25-0300,arxiv,F1,"((ti:postgres OR abs:postgres OR ti:postgresql OR abs:postgresql) AND (ti:""polyglot persistence"" OR abs:""polyglot persistence"" OR ti:""multi-model"" OR abs:""multi-model"" OR ti:""one size fits all"" OR abs:""one size fits all"" OR ti:""general-purpose database"" OR abs:""general-purpose database"" OR ti:""specialized database"" OR abs:""specialized database"" OR ti:""purpose-built database"" OR abs:""purpose-built database"" OR ti:consolidation OR abs:consolidation OR ti:consolidate OR abs:consolidate OR ti:consolidated OR abs:consolidated OR ti:consolidating OR abs:consolidating)) OR (ti:""polyglot persistence"" OR abs:""polyglot persistence"" OR ti:""multi-model database"" OR abs:""multi-model database"" OR ti:""multi-model databases"" OR abs:""multi-model databases"")",29
+2026-11-24T00:17:25-0300,2026-11-24T00:17:29-0300,arxiv,F2,"(ti:postgres OR abs:postgres OR ti:postgresql OR abs:postgresql OR ti:pgvector OR abs:pgvector) AND (ti:elasticsearch OR abs:elasticsearch OR ti:opensearch OR abs:opensearch OR ti:lucene OR abs:lucene OR ti:""full-text search"" OR abs:""full-text search"" OR ti:""vector database"" OR abs:""vector database"" OR ti:pgvector OR abs:pgvector OR ti:""hybrid search"" OR abs:""hybrid search"" OR ti:""vector search"" OR abs:""vector search"" OR ti:""similarity search"" OR abs:""similarity search"" OR ti:""nearest neighbor"" OR abs:""nearest neighbor"")",30
+2026-11-24T00:17:29-0300,2026-11-24T00:17:33-0300,arxiv,F3,"(ti:postgres OR abs:postgres OR ti:postgresql OR abs:postgresql) AND (ti:""message queue"" OR abs:""message queue"" OR ti:""message broker"" OR abs:""message broker"" OR ti:""job queue"" OR abs:""job queue"" OR ti:rabbitmq OR abs:rabbitmq OR ti:kafka OR abs:kafka OR ti:""skip locked"" OR abs:""skip locked"" OR ti:""task queue"" OR abs:""task queue"" OR ti:outbox OR abs:outbox)",4
+2026-11-24T00:17:33-0300,2026-11-24T00:17:37-0300,arxiv,F4,"(ti:postgres OR abs:postgres OR ti:postgresql OR abs:postgresql OR ti:timescaledb OR abs:timescaledb) AND (ti:""time series"" OR abs:""time series"" OR ti:""time-series"" OR abs:""time-series"" OR ti:timescaledb OR abs:timescaledb OR ti:influxdb OR abs:influxdb)",11
+2026-11-24T00:17:37-0300,2026-11-24T00:17:42-0300,arxiv,F5,"(ti:postgres OR abs:postgres OR ti:postgresql OR abs:postgresql) AND (ti:mongodb OR abs:mongodb OR ti:jsonb OR abs:jsonb OR ti:""data warehouse"" OR abs:""data warehouse"" OR ti:postgis OR abs:postgis OR ti:postgrest OR abs:postgrest)",13
+2026-11-24T00:17:42-0300,2026-11-24T00:17:42-0300,web,G2,is postgres full text search enough or do I need elasticsearch reddit experience production,19
+2026-11-24T00:17:42-0300,2026-11-24T00:17:47-0300,semanticscholar,F1,"((postgres*) + (""polyglot persistence"" | ""multi-model"" | ""one size fits all"" | ""general-purpose database"" | ""specialized database"" | ""purpose-built database"" | consolidat*)) | (""polyglot persistence"" | ""multi-model database"" | ""multi-model databases"")",359
+2026-11-24T00:17:47-0300,2026-11-24T00:17:53-0300,semanticscholar,F2,"(postgres* | pgvector) + (elasticsearch | opensearch | lucene | ""full-text search"" | ""vector database"" | pgvector | ""hybrid search"" | ""vector search"" | ""similarity search"" | ""nearest neighbor"")",228
+2026-11-24T00:17:53-0300,2026-11-24T00:17:57-0300,semanticscholar,F3,"(postgres*) + (""message queue"" | ""message broker"" | ""job queue"" | rabbitmq | kafka | ""skip locked"" | ""task queue"" | outbox)",111
+2026-11-24T00:17:57-0300,2026-11-24T00:18:02-0300,semanticscholar,F4,"(postgres* | timescaledb) + (""time series"" | ""time-series"" | timescaledb | influxdb)",172
+2026-11-24T00:18:15-0300,2026-11-24T00:18:15-0300,web,G3,pgvector vs vector database,10
+2026-11-24T00:18:15-0300,2026-11-24T00:18:15-0300,web,G3,pgvector vs pinecone,26
+2026-11-24T00:18:15-0300,2026-11-24T00:18:15-0300,web,G3,pgvector vs qdrant benchmark,10
+2026-11-24T00:18:15-0300,2026-11-24T00:18:15-0300,web,G3,pgvector vs milvus weaviate,10
+2026-11-24T00:18:15-0300,2026-11-24T00:18:15-0300,web,G3,do you need a dedicated vector database or is postgres enough,10
+2026-11-24T00:18:02-0300,2026-11-24T00:18:17-0300,semanticscholar,F5,"(postgres*) + (mongodb | jsonb | ""data warehouse"" | postgis | postgrest)",1241
+2026-11-24T00:18:54-0300,2026-11-24T00:18:54-0300,web,G3,pgvector limitations production scale problems,10
+2026-11-24T00:18:54-0300,2026-11-24T00:18:54-0300,web,G3,migrated from pgvector to dedicated vector database why,10
+2026-11-24T00:18:54-0300,2026-11-24T00:18:54-0300,web,G3,pgvectorscale vs pinecone benchmark postgres,10
+2026-11-24T00:18:54-0300,2026-11-24T00:18:54-0300,web,G3,pgvector filtered vector search hnsw issues vs specialized vector database,10
+2026-11-24T00:18:54-0300,2026-11-24T00:18:54-0300,web,G3,vector database vs postgres extension RAG architecture decision,10
+2026-11-24T00:19:38-0300,2026-11-24T00:19:38-0300,web,G3,pgvector vs elasticsearch vector search opensearch knn,10
+2026-11-24T00:19:38-0300,2026-11-24T00:19:38-0300,web,G3,postgres pgvector production lessons learned millions of embeddings,10
+2026-11-24T00:19:38-0300,2026-11-24T00:19:38-0300,web,G3,pgvector or dedicated vector store cost operational complexity comparison,10
+2026-11-24T00:20:46-0300,2026-11-24T00:20:46-0300,web,G3,pgvector hnsw memory index build time vs qdrant milvus comparison 2025,10
+2026-11-24T00:20:46-0300,2026-11-24T00:20:46-0300,web,G3,"""pgvector"" ""purpose-built"" vector database when to switch threshold",10
+2026-11-24T00:20:46-0300,2026-11-24T00:20:46-0300,web,G3,supabase pgvector vs dedicated vector database performance engineering blog,19
+2026-11-24T00:20:46-0300,2026-11-24T00:20:46-0300,web,G3,postgres vector search vs specialized database independent benchmark ann-benchmarks vectordbbench pgvector,10
+2026-11-24T00:21:46-0300,2026-11-24T00:21:46-0300,web,G3,pgvector hybrid search transactional consistency advantage vs separate vector store sync,10
+2026-11-24T00:21:46-0300,2026-11-24T00:21:46-0300,web,G3,postgresql vector search performance gap specialized vector databases study,10
+2026-11-24T00:21:46-0300,2026-11-24T00:21:46-0300,web,G3,relational database vs specialized vector database fundamental limits paper pgvector PASE Faiss,10
+2026-11-24T00:21:46-0300,2026-11-24T00:21:46-0300,web,G3,is pgvector good enough,18
+2026-11-24T00:22:42-0300,2026-11-24T00:22:42-0300,web,G3,case against pgvector,27
+2026-11-24T00:22:42-0300,2026-11-24T00:22:42-0300,web,G3,why we replaced pinecone with pgvector,19
+2026-11-24T00:22:42-0300,2026-11-24T00:22:42-0300,web,G3,pgvector myths turbopuffer vs pgvector scale,16
+2026-11-24T00:23:03-0300,2026-11-24T00:23:03-0300,web,G3,pgvector vs vector database comparison,10
+2026-11-24T00:23:51-0300,2026-11-24T00:23:51-0300,web,G4,postgres as a message queue vs rabbitmq,18
+2026-11-24T00:23:51-0300,2026-11-24T00:23:51-0300,web,G4,postgres skip locked job queue vs rabbitmq kafka,20
+2026-11-24T00:23:51-0300,2026-11-24T00:23:51-0300,web,G4,using postgresql as a job queue pitfalls vacuum bloat,18
+2026-11-24T00:23:51-0300,2026-11-24T00:23:51-0300,web,G4,postgres instead of kafka,19
+2026-11-24T00:23:51-0300,2026-11-24T00:23:51-0300,web,G4,transactional outbox postgres vs message broker dual write,19
+2026-11-24T00:24:24-0300,2026-11-24T00:24:24-0300,web,G4,pgmq vs rabbitmq vs sqs postgres message queue extension,18
+2026-11-24T00:24:24-0300,2026-11-24T00:24:24-0300,web,G4,when not to use postgres as a queue,17
+2026-11-24T00:24:24-0300,2026-11-24T00:24:24-0300,web,G4,replace redis queue sidekiq with postgres solid queue good job,15
+2026-11-24T00:24:57-0300,2026-11-24T00:24:57-0300,web,G4,postgres queue at scale production experience throughput limits listen notify,17
+2026-11-24T00:24:57-0300,2026-11-24T00:24:57-0300,web,G4,database as message broker anti-pattern vs dedicated broker rabbitmq reliability,10
+2026-11-24T00:25:55-0300,2026-11-24T00:25:55-0300,web,G4,postgres queue river oban que vs redis rabbitmq benchmark comparison,18
+2026-11-24T00:25:55-0300,2026-11-24T00:25:55-0300,web,G4,is postgres a good message queue opinion experience 2025,16
+2026-11-24T00:25:55-0300,2026-11-24T00:25:55-0300,web,G4,rabbitmq vs postgresql queue which to choose microservices,19
+2026-11-24T00:26:35-0300,2026-11-24T00:26:35-0300,web,G5,timescaledb vs influxdb,19
+2026-11-24T00:26:35-0300,2026-11-24T00:26:35-0300,web,G5,timescaledb vs influxdb benchmark ingestion query performance,10
+2026-11-24T00:26:35-0300,2026-11-24T00:26:35-0300,web,G5,postgres for time series data vs influxdb dedicated time series database,18
+2026-11-24T00:26:35-0300,2026-11-24T00:26:35-0300,web,G5,why we moved from influxdb to timescaledb,17
+2026-11-24T00:26:35-0300,2026-11-24T00:26:35-0300,web,G5,timescaledb limitations compression storage high cardinality problems,10
+2026-11-24T00:27:23-0300,2026-11-24T00:27:23-0300,web,G5,questdb vs timescaledb vs influxdb clickhouse time series comparison,16
+2026-11-24T00:27:23-0300,2026-11-24T00:27:23-0300,web,G5,migrating from timescaledb to clickhouse or influxdb why,18
+2026-11-24T00:27:23-0300,2026-11-24T00:27:23-0300,web,G5,postgresql time series performance at scale billions rows hypertable experience,18
+2026-11-24T00:27:23-0300,2026-11-24T00:27:23-0300,web,G5,influxdb vs postgres iot sensor data which database,18
+2026-11-24T00:28:02-0300,2026-11-24T00:28:02-0300,web,G6,polyglot persistence vs single database postgres,10
+2026-11-24T00:28:02-0300,2026-11-24T00:28:02-0300,web,G6,polyglot persistence drawbacks operational complexity,10
+2026-11-24T00:28:02-0300,2026-11-24T00:28:02-0300,web,G6,general purpose database vs specialized databases one size fits all,10
+2026-11-24T00:28:02-0300,2026-11-24T00:28:02-0300,web,G6,consolidate databases into postgres reduce database sprawl,17
+2026-11-24T00:28:02-0300,2026-11-24T00:28:02-0300,web,G6,multi-model database vs polyglot persistence trade-offs,10
+2026-11-24T00:28:27-0300,2026-11-24T00:28:27-0300,web,G6,postgres multi-model extensions replace specialized databases jsonb postgis pgvector timescaledb,10
+2026-11-24T00:28:27-0300,2026-11-24T00:28:27-0300,web,G6,polyglot persistence microservices consistency trade-offs database per service,10
+2026-11-24T00:28:27-0300,2026-11-24T00:28:27-0300,web,G6,postgres is eating the database world,17
+2026-11-24T00:28:55-0300,2026-11-24T00:28:55-0300,web,G6,purpose-built databases vs postgres right tool for the job argument,19
+2026-11-24T00:28:55-0300,2026-11-24T00:28:55-0300,web,G6,"""one database"" architecture fewer moving parts startup database choice postgres redis elasticsearch",18
+2026-11-24T00:28:55-0300,2026-11-24T00:28:55-0300,web,G6,what goes around comes around stonebraker pavlo relational model vector databases,10
+2026-11-24T00:29:57-0300,2026-11-24T00:29:57-0300,web,G6,single database vs multiple databases architecture trade-offs,10
+2026-11-24T00:29:57-0300,2026-11-24T00:29:57-0300,web,G6,polyglot persistence,29
+2026-11-24T00:29:57-0300,2026-11-24T00:29:57-0300,web,G6,polyglot persistence done right avoiding too many databases operational burden,10
+2026-11-24T00:29:57-0300,2026-11-24T00:29:57-0300,web,G6,postgres default database choice when to add specialized database decision framework,19
+2026-11-24,snowball,C230b646,referências e citações de C230b646 (semanticscholar),0
+2026-11-24,snowball,Ca4b3ee2,referências e citações de Ca4b3ee2 (semanticscholar),0
+2026-11-24,snowball,Cf9fb3fc,referências e citações de Cf9fb3fc (semanticscholar),0
+2026-11-24,snowball,F07a92a8,referências e citações de F07a92a8 (semanticscholar),0
+2026-11-24,snowball,F0933e0d,referências e citações de F0933e0d (semanticscholar),38
+2026-11-24,snowball,F0bf1f5b,referências e citações de F0bf1f5b (semanticscholar),8
+2026-11-24,snowball,F0e9390a,referências e citações de F0e9390a (semanticscholar),63
+2026-11-24,snowball,F122e89d,referências e citações de F122e89d (semanticscholar),31
+2026-11-24,snowball,F13eca8e,referências e citações de F13eca8e (semanticscholar),0
+2026-11-24,snowball,F1d1a4e4,referências e citações de F1d1a4e4 (semanticscholar),35
+2026-11-24,snowball,F20ae248,referências e citações de F20ae248 (semanticscholar),30
+2026-11-24,snowball,F26d0ffa,referências e citações de F26d0ffa (semanticscholar),119
+2026-11-24,snowball,F2700687,referências e citações de F2700687 (semanticscholar),0
+2026-11-24,snowball,F2ac23ba,referências e citações de F2ac23ba (semanticscholar),18
+2026-11-24,snowball,F38573c6,referências e citações de F38573c6 (semanticscholar),21
+2026-11-24,snowball,F38f7c94,referências e citações de F38f7c94 (semanticscholar),55
+2026-11-24,snowball,F3a13f3d,referências e citações de F3a13f3d (semanticscholar),0
+2026-11-24,snowball,F3f43397,referências e citações de F3f43397 (semanticscholar),27
+2026-11-24,snowball,F428ae2f,referências e citações de F428ae2f (semanticscholar),29
+2026-11-24,snowball,F47f955a,referências e citações de F47f955a (semanticscholar),30
+2026-11-24,snowball,F571b50b,referências e citações de F571b50b (semanticscholar),41
+2026-11-24,snowball,F57dd29a,referências e citações de F57dd29a (semanticscholar),65
+2026-11-24,snowball,F5aacbb1,referências e citações de F5aacbb1 (semanticscholar),10
+2026-11-24,snowball,F5fef0c7,referências e citações de F5fef0c7 (semanticscholar),15
+2026-11-24,snowball,F6074b94,referências e citações de F6074b94 (semanticscholar),7
+2026-11-24,snowball,F61c7f08,referências e citações de F61c7f08 (semanticscholar),2
+2026-11-24,snowball,F6418455,referências e citações de F6418455 (semanticscholar),59
+2026-11-24,snowball,F662f75f,referências e citações de F662f75f (semanticscholar),24
+2026-11-24,snowball,F6827d3d,referências e citações de F6827d3d (semanticscholar),27
+2026-11-24,snowball,F6ebc2d4,referências e citações de F6ebc2d4 (semanticscholar),0
+2026-11-24,snowball,F77e8aba,referências e citações de F77e8aba (semanticscholar),16
+2026-11-24,snowball,F7836092,referências e citações de F7836092 (semanticscholar),27
+2026-11-24,snowball,F7a20ed0,referências e citações de F7a20ed0 (semanticscholar),77
+2026-11-24,snowball,F7a66b0d,referências e citações de F7a66b0d (semanticscholar),20
+2026-11-24,snowball,F7ff9da6,referências e citações de F7ff9da6 (semanticscholar),0
+2026-11-24,snowball,F80ee422,referências e citações de F80ee422 (semanticscholar),32
+2026-11-24,snowball,F8f97c8e,referências e citações de F8f97c8e (semanticscholar),27
+2026-11-24,snowball,F91cf4df,referências e citações de F91cf4df (semanticscholar),3
+2026-11-24,snowball,F94709f6,referências e citações de F94709f6 (semanticscholar),0
+2026-11-24,snowball,F96a9f19,referências e citações de F96a9f19 (semanticscholar),0
+2026-11-24,snowball,Fa29870c,referências e citações de Fa29870c (semanticscholar),18
+2026-11-24,snowball,Fa9b8632,referências e citações de Fa9b8632 (semanticscholar),41
+2026-11-24,snowball,Fab0d3ae,referências e citações de Fab0d3ae (semanticscholar),9
+2026-11-24,snowball,Fbc5fde0,referências e citações de Fbc5fde0 (semanticscholar),43
+2026-11-24,snowball,Fbebd2a4,referências e citações de Fbebd2a4 (semanticscholar),21
+2026-11-24,snowball,Fbfc59c4,referências e citações de Fbfc59c4 (semanticscholar),3
+2026-11-24,snowball,Fc09ce5e,referências e citações de Fc09ce5e (semanticscholar),36
+2026-11-24,snowball,Fc68d88a,referências e citações de Fc68d88a (semanticscholar),12
+2026-11-24,snowball,Fc7f1c6c,referências e citações de Fc7f1c6c (semanticscholar),52
+2026-11-24,snowball,Fcb95140,referências e citações de Fcb95140 (semanticscholar),28
+2026-11-24,snowball,Fcdbeb62,referências e citações de Fcdbeb62 (semanticscholar),1
+2026-11-24,snowball,Fcf0b246,referências e citações de Fcf0b246 (semanticscholar),0
+2026-11-24,snowball,Fd4211f0,referências e citações de Fd4211f0 (semanticscholar),0
+2026-11-24,snowball,Fda9e2a7,referências e citações de Fda9e2a7 (semanticscholar),14
+2026-11-24,snowball,Fdc6d42a,referências e citações de Fdc6d42a (semanticscholar),1
+2026-11-24,snowball,Fde454fa,referências e citações de Fde454fa (semanticscholar),35
+2026-11-24,snowball,Fe76e1b6,referências e citações de Fe76e1b6 (semanticscholar),51
+2026-11-24,snowball,Febd6430,referências e citações de Febd6430 (semanticscholar),17
+2026-11-24,snowball,Fece2c2a,referências e citações de Fece2c2a (semanticscholar),61
+2026-11-24,snowball,Fefeb8ff,referências e citações de Fefeb8ff (semanticscholar),13
+2026-11-24,snowball,Ff2eb277,referências e citações de Ff2eb277 (semanticscholar),26
+2026-11-24,snowball,Ff5e531a,referências e citações de Ff5e531a (semanticscholar),20
+2026-11-24,snowball,Ff923dce,referências e citações de Ff923dce (semanticscholar),0
+2026-11-24,snowball,C230b646,referências e citações de C230b646 (semanticscholar),0
+2026-11-24,snowball,Ca4b3ee2,referências e citações de Ca4b3ee2 (semanticscholar),40
+2026-11-24,snowball,Cf9fb3fc,referências e citações de Cf9fb3fc (semanticscholar),0
+2026-11-24,snowball,C230b646,referências e citações de C230b646 pelo título completo (semanticscholar),12
+2026-11-24,snowball,Cf9fb3fc,referências e citações de Cf9fb3fc pelo título completo (semanticscholar),36
+2026-11-24T22:27:00-0300,2026-11-24T22:27:18-0300,openalex,F2,"(postgres OR postgresql OR pgvector) AND (elasticsearch OR opensearch OR lucene OR ""full-text search"" OR ""vector database"" OR pgvector OR ""hybrid search"" OR ""vector search"" OR ""similarity search"" OR ""nearest neighbor"")",551
+2026-11-24T22:27:18-0300,2026-11-24T22:27:31-0300,openalex,F3,"(postgres OR postgresql) AND (""message queue"" OR ""message broker"" OR ""job queue"" OR rabbitmq OR kafka OR ""skip locked"" OR ""task queue"" OR outbox)",285
+2026-11-24T22:27:31-0300,2026-11-24T22:27:44-0300,openalex,F4,"(postgres OR postgresql OR timescaledb) AND (""time series"" OR ""time-series"" OR timescaledb OR influxdb)",362
+2026-11-24T22:27:44-0300,2026-11-24T22:28:38-0300,openalex,F5,"(postgres OR postgresql) AND (mongodb OR jsonb OR ""data warehouse"" OR postgis OR postgrest)",1915
+2026-11-24,snowball,C230b646,referências e citações de C230b646 (openalex),0
+2026-11-24,snowball,Ca4b3ee2,referências e citações de Ca4b3ee2 (openalex),37
+2026-11-24,snowball,Cf9fb3fc,referências e citações de Cf9fb3fc (openalex),0
+2026-11-24,snowball,F07a92a8,referências e citações de F07a92a8 (openalex),18
+2026-11-24,snowball,F0933e0d,referências e citações de F0933e0d (openalex),34
+2026-11-24,snowball,F0bf1f5b,referências e citações de F0bf1f5b (openalex),1
+2026-11-24,snowball,F0e9390a,referências e citações de F0e9390a (openalex),68
+2026-11-24,snowball,F122e89d,referências e citações de F122e89d (openalex),22
+2026-11-24,snowball,F13eca8e,referências e citações de F13eca8e (openalex),11
+2026-11-24,snowball,F1d1a4e4,referências e citações de F1d1a4e4 (openalex),47
+2026-11-24,snowball,F20ae248,referências e citações de F20ae248 (openalex),22
+2026-11-24,snowball,F26d0ffa,referências e citações de F26d0ffa (openalex),134
+2026-11-24,snowball,F2700687,referências e citações de F2700687 (openalex),0
+2026-11-24,snowball,F2ac23ba,referências e citações de F2ac23ba (openalex),17
+2026-11-24,snowball,F38573c6,referências e citações de F38573c6 (openalex),17
+2026-11-24,snowball,F38f7c94,referências e citações de F38f7c94 (openalex),22
+2026-11-24,snowball,F3a13f3d,referências e citações de F3a13f3d (openalex),6
+2026-11-24,snowball,F3f43397,referências e citações de F3f43397 (openalex),37
+2026-11-24,snowball,F428ae2f,referências e citações de F428ae2f (openalex),32
+2026-11-24,snowball,F47f955a,referências e citações de F47f955a (openalex),19
+2026-11-24,snowball,F571b50b,referências e citações de F571b50b (openalex),40
+2026-11-24,snowball,F57dd29a,referências e citações de F57dd29a (openalex),47
+2026-11-24,snowball,F5aacbb1,referências e citações de F5aacbb1 (openalex),7
+2026-11-24,snowball,F5fef0c7,referências e citações de F5fef0c7 (openalex),36
+2026-11-24,snowball,F6074b94,referências e citações de F6074b94 (openalex),18
+2026-11-24,snowball,F61c7f08,referências e citações de F61c7f08 (openalex),1
+2026-11-24,snowball,F6418455,referências e citações de F6418455 (openalex),30
+2026-11-24,snowball,F662f75f,referências e citações de F662f75f (openalex),19
+2026-11-24,snowball,F6827d3d,referências e citações de F6827d3d (openalex),25
+2026-11-24,snowball,F6ebc2d4,referências e citações de F6ebc2d4 (openalex),0
+2026-11-24,snowball,F77e8aba,referências e citações de F77e8aba (openalex),36
+2026-11-24,snowball,F7836092,referências e citações de F7836092 (openalex),12
+2026-11-24,snowball,F7a20ed0,referências e citações de F7a20ed0 (openalex),82
+2026-11-24,snowball,F7a66b0d,referências e citações de F7a66b0d (openalex),24
+2026-11-24,snowball,F7ff9da6,referências e citações de F7ff9da6 (openalex),59
+2026-11-24,snowball,F80ee422,referências e citações de F80ee422 (openalex),40
+2026-11-24,snowball,F8f97c8e,referências e citações de F8f97c8e (openalex),26
+2026-11-24,snowball,F91cf4df,referências e citações de F91cf4df (openalex),12
+2026-11-24,snowball,F94709f6,referências e citações de F94709f6 (openalex),28
+2026-11-24,snowball,F96a9f19,referências e citações de F96a9f19 (openalex),11
+2026-11-24,snowball,Fa29870c,referências e citações de Fa29870c (openalex),9
+2026-11-24,snowball,Fa9b8632,referências e citações de Fa9b8632 (openalex),37
+2026-11-24,snowball,Fab0d3ae,referências e citações de Fab0d3ae (openalex),17
+2026-11-24,snowball,Fbc5fde0,referências e citações de Fbc5fde0 (openalex),55
+2026-11-24,snowball,Fbebd2a4,referências e citações de Fbebd2a4 (openalex),19
+2026-11-24,snowball,Fbfc59c4,referências e citações de Fbfc59c4 (openalex),9
+2026-11-24,snowball,Fc09ce5e,referências e citações de Fc09ce5e (openalex),30
+2026-11-24,snowball,Fc68d88a,referências e citações de Fc68d88a (openalex),16
+2026-11-24,snowball,Fc7f1c6c,referências e citações de Fc7f1c6c (openalex),36
+2026-11-24,snowball,Fcb95140,referências e citações de Fcb95140 (openalex),24
+2026-11-24,snowball,Fcdbeb62,referências e citações de Fcdbeb62 (openalex),48
+2026-11-24,snowball,Fcf0b246,referências e citações de Fcf0b246 (openalex),10
+2026-11-24,snowball,Fd4211f0,referências e citações de Fd4211f0 (openalex),6
+2026-11-24,snowball,Fda9e2a7,referências e citações de Fda9e2a7 (openalex),12
+2026-11-24,snowball,Fdc6d42a,referências e citações de Fdc6d42a (openalex),0
+2026-11-24,snowball,Fde454fa,referências e citações de Fde454fa (openalex),26
+2026-11-24,snowball,Fe76e1b6,referências e citações de Fe76e1b6 (openalex),41
+2026-11-24,snowball,Febd6430,referências e citações de Febd6430 (openalex),16
+2026-11-24,snowball,Fece2c2a,referências e citações de Fece2c2a (openalex),65
+2026-11-24,snowball,Fefeb8ff,referências e citações de Fefeb8ff (openalex),11
+2026-11-24,snowball,Ff2eb277,referências e citações de Ff2eb277 (openalex),23
+2026-11-24,snowball,Ff5e531a,referências e citações de Ff5e531a (openalex),76
+2026-11-24,snowball,Ff923dce,referências e citações de Ff923dce (openalex),6
