@@ -1,0 +1,359 @@
+codigo,criterio,carga,fontes_consolidar,fontes_especializar,fontes_depende
+K01,Latência de consulta,API,2,1,0
+K01,Latência de consulta,analítico,4,13,0
+K01,Latência de consulta,busca,11,14,5
+K01,Latência de consulta,cache,2,15,2
+K01,Latência de consulta,documentos,11,18,1
+K01,Latência de consulta,fila,5,13,2
+K01,Latência de consulta,geoespacial,6,11,2
+K01,Latência de consulta,geral,7,29,0
+K01,Latência de consulta,séries temporais,14,17,3
+K01,Latência de consulta,vetorial,19,32,6
+K02,Vazão de escrita e ingestão,API,0,1,0
+K02,Vazão de escrita e ingestão,analítico,3,7,1
+K02,Vazão de escrita e ingestão,busca,3,9,1
+K02,Vazão de escrita e ingestão,cache,3,7,2
+K02,Vazão de escrita e ingestão,documentos,5,10,1
+K02,Vazão de escrita e ingestão,fila,18,22,8
+K02,Vazão de escrita e ingestão,geoespacial,2,2,1
+K02,Vazão de escrita e ingestão,geral,10,15,1
+K02,Vazão de escrita e ingestão,séries temporais,17,24,13
+K02,Vazão de escrita e ingestão,vetorial,4,6,1
+K03,Vazão de leitura e concorrência,API,3,3,4
+K03,Vazão de leitura e concorrência,analítico,3,4,1
+K03,Vazão de leitura e concorrência,busca,4,1,1
+K03,Vazão de leitura e concorrência,cache,3,5,2
+K03,Vazão de leitura e concorrência,documentos,4,5,1
+K03,Vazão de leitura e concorrência,fila,3,5,8
+K03,Vazão de leitura e concorrência,geoespacial,1,3,0
+K03,Vazão de leitura e concorrência,geral,5,5,4
+K03,Vazão de leitura e concorrência,séries temporais,4,10,0
+K03,Vazão de leitura e concorrência,vetorial,11,8,2
+K04,Desempenho analítico e de agregação,API,0,1,0
+K04,Desempenho analítico e de agregação,analítico,9,26,4
+K04,Desempenho analítico e de agregação,busca,3,13,1
+K04,Desempenho analítico e de agregação,cache,1,10,1
+K04,Desempenho analítico e de agregação,documentos,6,8,0
+K04,Desempenho analítico e de agregação,fila,2,6,1
+K04,Desempenho analítico e de agregação,geoespacial,1,3,0
+K04,Desempenho analítico e de agregação,geral,5,17,0
+K04,Desempenho analítico e de agregação,séries temporais,11,21,4
+K04,Desempenho analítico e de agregação,vetorial,1,13,1
+K05,Construção e manutenção de índice,analítico,0,0,2
+K05,Construção e manutenção de índice,busca,1,3,1
+K05,Construção e manutenção de índice,cache,0,0,1
+K05,Construção e manutenção de índice,documentos,1,1,1
+K05,Construção e manutenção de índice,fila,0,0,1
+K05,Construção e manutenção de índice,geoespacial,0,0,1
+K05,Construção e manutenção de índice,geral,1,0,0
+K05,Construção e manutenção de índice,séries temporais,3,1,2
+K05,Construção e manutenção de índice,vetorial,2,19,2
+K06,Inchaço MVCC e VACUUM,API,0,2,0
+K06,Inchaço MVCC e VACUUM,analítico,0,3,1
+K06,Inchaço MVCC e VACUUM,cache,0,2,0
+K06,Inchaço MVCC e VACUUM,fila,2,12,3
+K06,Inchaço MVCC e VACUUM,geral,0,3,1
+K06,Inchaço MVCC e VACUUM,séries temporais,0,2,2
+K06,Inchaço MVCC e VACUUM,vetorial,0,2,0
+K07,Interferência entre cargas,API,0,1,1
+K07,Interferência entre cargas,analítico,0,5,3
+K07,Interferência entre cargas,busca,0,5,0
+K07,Interferência entre cargas,cache,0,3,1
+K07,Interferência entre cargas,documentos,0,2,0
+K07,Interferência entre cargas,fila,1,9,2
+K07,Interferência entre cargas,geral,0,7,2
+K07,Interferência entre cargas,séries temporais,0,3,3
+K07,Interferência entre cargas,vetorial,0,9,1
+K08,Volume de dados,analítico,14,13,7
+K08,Volume de dados,busca,16,10,6
+K08,Volume de dados,cache,7,8,0
+K08,Volume de dados,documentos,4,9,5
+K08,Volume de dados,fila,8,6,4
+K08,Volume de dados,geoespacial,3,5,5
+K08,Volume de dados,geral,12,16,8
+K08,Volume de dados,séries temporais,21,14,16
+K08,Volume de dados,vetorial,27,24,12
+K09,Escala horizontal e limite de nó único,API,0,1,2
+K09,Escala horizontal e limite de nó único,analítico,8,8,2
+K09,Escala horizontal e limite de nó único,busca,4,6,0
+K09,Escala horizontal e limite de nó único,cache,3,9,1
+K09,Escala horizontal e limite de nó único,documentos,4,22,4
+K09,Escala horizontal e limite de nó único,fila,4,8,2
+K09,Escala horizontal e limite de nó único,geoespacial,4,9,2
+K09,Escala horizontal e limite de nó único,geral,10,36,5
+K09,Escala horizontal e limite de nó único,séries temporais,6,16,3
+K09,Escala horizontal e limite de nó único,vetorial,4,17,3
+K10,Elasticidade e picos de tráfego,geral,0,1,0
+K10,Elasticidade e picos de tráfego,vetorial,2,2,1
+K11,Transações ACID e atomicidade entre dados,API,3,0,0
+K11,Transações ACID e atomicidade entre dados,analítico,11,3,3
+K11,Transações ACID e atomicidade entre dados,busca,16,0,1
+K11,Transações ACID e atomicidade entre dados,cache,15,1,3
+K11,Transações ACID e atomicidade entre dados,documentos,23,4,4
+K11,Transações ACID e atomicidade entre dados,fila,21,0,2
+K11,Transações ACID e atomicidade entre dados,geoespacial,5,1,1
+K11,Transações ACID e atomicidade entre dados,geral,38,5,6
+K11,Transações ACID e atomicidade entre dados,séries temporais,4,1,2
+K11,Transações ACID e atomicidade entre dados,vetorial,31,0,0
+K12,Sincronização e duplicação entre sistemas,analítico,17,1,2
+K12,Sincronização e duplicação entre sistemas,busca,23,0,1
+K12,Sincronização e duplicação entre sistemas,cache,13,0,1
+K12,Sincronização e duplicação entre sistemas,documentos,12,1,1
+K12,Sincronização e duplicação entre sistemas,fila,7,0,1
+K12,Sincronização e duplicação entre sistemas,geoespacial,3,0,0
+K12,Sincronização e duplicação entre sistemas,geral,27,0,3
+K12,Sincronização e duplicação entre sistemas,séries temporais,11,0,3
+K12,Sincronização e duplicação entre sistemas,vetorial,30,0,4
+K13,Frescor e defasagem dos dados,analítico,0,2,2
+K13,Frescor e defasagem dos dados,busca,7,0,0
+K13,Frescor e defasagem dos dados,fila,0,1,0
+K13,Frescor e defasagem dos dados,geoespacial,1,1,0
+K13,Frescor e defasagem dos dados,geral,0,1,2
+K13,Frescor e defasagem dos dados,séries temporais,0,1,0
+K13,Frescor e defasagem dos dados,vetorial,3,1,0
+K14,Durabilidade e garantias de entrega,API,0,1,0
+K14,Durabilidade e garantias de entrega,busca,0,1,1
+K14,Durabilidade e garantias de entrega,cache,0,2,1
+K14,Durabilidade e garantias de entrega,documentos,0,1,0
+K14,Durabilidade e garantias de entrega,fila,4,5,6
+K14,Durabilidade e garantias de entrega,geoespacial,0,0,1
+K14,Durabilidade e garantias de entrega,geral,0,1,2
+K14,Durabilidade e garantias de entrega,séries temporais,3,1,0
+K14,Durabilidade e garantias de entrega,vetorial,1,0,0
+K15,"Disponibilidade, replicação e recuperação",API,1,1,0
+K15,"Disponibilidade, replicação e recuperação",analítico,3,2,2
+K15,"Disponibilidade, replicação e recuperação",busca,4,1,0
+K15,"Disponibilidade, replicação e recuperação",cache,6,1,1
+K15,"Disponibilidade, replicação e recuperação",documentos,3,1,0
+K15,"Disponibilidade, replicação e recuperação",fila,6,5,1
+K15,"Disponibilidade, replicação e recuperação",geoespacial,2,0,0
+K15,"Disponibilidade, replicação e recuperação",geral,5,4,2
+K15,"Disponibilidade, replicação e recuperação",séries temporais,5,2,1
+K15,"Disponibilidade, replicação e recuperação",vetorial,8,2,1
+K16,Número de sistemas a operar,API,3,0,0
+K16,Número de sistemas a operar,analítico,21,0,2
+K16,Número de sistemas a operar,busca,34,1,2
+K16,Número de sistemas a operar,cache,22,0,2
+K16,Número de sistemas a operar,documentos,22,0,2
+K16,Número de sistemas a operar,fila,43,1,1
+K16,Número de sistemas a operar,geoespacial,4,1,0
+K16,Número de sistemas a operar,geral,48,0,4
+K16,Número de sistemas a operar,séries temporais,31,0,4
+K16,Número de sistemas a operar,vetorial,60,1,0
+K17,Reuso de infraestrutura e dados existentes,analítico,2,0,1
+K17,Reuso de infraestrutura e dados existentes,busca,5,1,0
+K17,Reuso de infraestrutura e dados existentes,cache,1,0,0
+K17,Reuso de infraestrutura e dados existentes,documentos,2,0,0
+K17,Reuso de infraestrutura e dados existentes,fila,5,1,2
+K17,Reuso de infraestrutura e dados existentes,geoespacial,2,0,0
+K17,Reuso de infraestrutura e dados existentes,geral,3,0,0
+K17,Reuso de infraestrutura e dados existentes,séries temporais,5,0,0
+K17,Reuso de infraestrutura e dados existentes,vetorial,16,2,1
+K18,Esforço de ajuste e operação do banco,analítico,0,2,0
+K18,Esforço de ajuste e operação do banco,busca,0,2,0
+K18,Esforço de ajuste e operação do banco,documentos,0,1,0
+K18,Esforço de ajuste e operação do banco,fila,2,1,1
+K18,Esforço de ajuste e operação do banco,geoespacial,0,0,2
+K18,Esforço de ajuste e operação do banco,geral,1,1,1
+K18,Esforço de ajuste e operação do banco,séries temporais,0,3,0
+K18,Esforço de ajuste e operação do banco,vetorial,0,4,2
+K19,Operação gerenciada e facilidade de uso,analítico,1,0,2
+K19,Operação gerenciada e facilidade de uso,busca,4,2,3
+K19,Operação gerenciada e facilidade de uso,cache,1,0,0
+K19,Operação gerenciada e facilidade de uso,documentos,1,1,0
+K19,Operação gerenciada e facilidade de uso,fila,2,1,2
+K19,Operação gerenciada e facilidade de uso,geoespacial,0,0,1
+K19,Operação gerenciada e facilidade de uso,geral,2,2,2
+K19,Operação gerenciada e facilidade de uso,séries temporais,1,3,4
+K19,Operação gerenciada e facilidade de uso,vetorial,2,8,4
+K20,Observabilidade e depuração,analítico,1,0,0
+K20,Observabilidade e depuração,busca,1,0,0
+K20,Observabilidade e depuração,cache,1,0,0
+K20,Observabilidade e depuração,documentos,2,0,0
+K20,Observabilidade e depuração,fila,2,0,0
+K20,Observabilidade e depuração,geral,3,0,0
+K20,Observabilidade e depuração,vetorial,2,0,0
+K21,Custo de infraestrutura e hospedagem,analítico,1,1,1
+K21,Custo de infraestrutura e hospedagem,busca,3,0,1
+K21,Custo de infraestrutura e hospedagem,cache,2,1,1
+K21,Custo de infraestrutura e hospedagem,documentos,1,2,1
+K21,Custo de infraestrutura e hospedagem,fila,5,2,0
+K21,Custo de infraestrutura e hospedagem,geral,2,3,1
+K21,Custo de infraestrutura e hospedagem,séries temporais,7,2,0
+K21,Custo de infraestrutura e hospedagem,vetorial,19,4,4
+K22,Custo de armazenamento e memória,analítico,1,5,1
+K22,Custo de armazenamento e memória,busca,3,6,3
+K22,Custo de armazenamento e memória,cache,2,2,0
+K22,Custo de armazenamento e memória,documentos,1,5,1
+K22,Custo de armazenamento e memória,fila,1,2,0
+K22,Custo de armazenamento e memória,geoespacial,3,1,0
+K22,Custo de armazenamento e memória,geral,2,3,2
+K22,Custo de armazenamento e memória,séries temporais,9,11,5
+K22,Custo de armazenamento e memória,vetorial,7,16,6
+K23,Licença e preço do serviço,analítico,3,0,2
+K23,Licença e preço do serviço,busca,2,1,0
+K23,Licença e preço do serviço,cache,1,0,0
+K23,Licença e preço do serviço,documentos,1,0,1
+K23,Licença e preço do serviço,fila,4,0,0
+K23,Licença e preço do serviço,geral,5,0,2
+K23,Licença e preço do serviço,séries temporais,6,2,1
+K23,Licença e preço do serviço,vetorial,5,1,2
+K24,Custo de desenvolvimento e integração,analítico,4,0,0
+K24,Custo de desenvolvimento e integração,busca,3,0,1
+K24,Custo de desenvolvimento e integração,cache,2,0,0
+K24,Custo de desenvolvimento e integração,documentos,5,0,0
+K24,Custo de desenvolvimento e integração,fila,3,0,1
+K24,Custo de desenvolvimento e integração,geral,9,1,2
+K24,Custo de desenvolvimento e integração,séries temporais,7,0,0
+K24,Custo de desenvolvimento e integração,vetorial,5,0,1
+K25,Qualidade e relevância da busca,analítico,1,0,1
+K25,Qualidade e relevância da busca,busca,4,10,4
+K25,Qualidade e relevância da busca,cache,1,0,0
+K25,Qualidade e relevância da busca,documentos,1,1,1
+K25,Qualidade e relevância da busca,fila,0,0,1
+K25,Qualidade e relevância da busca,geral,1,1,1
+K25,Qualidade e relevância da busca,séries temporais,0,0,1
+K25,Qualidade e relevância da busca,vetorial,3,1,2
+K26,Recall da busca vetorial aproximada,analítico,0,1,0
+K26,Recall da busca vetorial aproximada,busca,3,0,2
+K26,Recall da busca vetorial aproximada,vetorial,8,6,9
+K27,Completude de recursos do motor,analítico,0,6,1
+K27,Completude de recursos do motor,busca,0,17,3
+K27,Completude de recursos do motor,cache,0,6,1
+K27,Completude de recursos do motor,documentos,4,5,3
+K27,Completude de recursos do motor,fila,3,21,3
+K27,Completude de recursos do motor,geoespacial,6,2,2
+K27,Completude de recursos do motor,geral,1,11,2
+K27,Completude de recursos do motor,séries temporais,5,12,2
+K27,Completude de recursos do motor,vetorial,2,16,3
+K28,Busca híbrida e filtragem por metadados,analítico,1,3,0
+K28,Busca híbrida e filtragem por metadados,busca,6,5,0
+K28,Busca híbrida e filtragem por metadados,fila,0,1,0
+K28,Busca híbrida e filtragem por metadados,geral,0,1,0
+K28,Busca híbrida e filtragem por metadados,séries temporais,0,1,0
+K28,Busca híbrida e filtragem por metadados,vetorial,16,19,6
+K29,Expressividade de consulta e junções,API,1,0,0
+K29,Expressividade de consulta e junções,analítico,8,3,1
+K29,Expressividade de consulta e junções,busca,8,1,1
+K29,Expressividade de consulta e junções,cache,7,1,0
+K29,Expressividade de consulta e junções,documentos,15,1,1
+K29,Expressividade de consulta e junções,fila,5,0,0
+K29,Expressividade de consulta e junções,geoespacial,8,2,0
+K29,Expressividade de consulta e junções,geral,22,3,1
+K29,Expressividade de consulta e junções,séries temporais,45,10,4
+K29,Expressividade de consulta e junções,vetorial,22,2,1
+K30,Suficiência do recurso nativo,API,1,0,0
+K30,Suficiência do recurso nativo,analítico,14,0,1
+K30,Suficiência do recurso nativo,busca,17,0,5
+K30,Suficiência do recurso nativo,cache,11,0,1
+K30,Suficiência do recurso nativo,documentos,7,0,1
+K30,Suficiência do recurso nativo,fila,13,0,3
+K30,Suficiência do recurso nativo,geoespacial,4,0,1
+K30,Suficiência do recurso nativo,geral,17,0,4
+K30,Suficiência do recurso nativo,séries temporais,10,1,2
+K30,Suficiência do recurso nativo,vetorial,10,0,5
+K31,Adequação do modelo de dados,analítico,3,11,2
+K31,Adequação do modelo de dados,busca,1,5,2
+K31,Adequação do modelo de dados,cache,3,6,4
+K31,Adequação do modelo de dados,documentos,9,20,4
+K31,Adequação do modelo de dados,fila,1,3,0
+K31,Adequação do modelo de dados,geoespacial,1,7,4
+K31,Adequação do modelo de dados,geral,13,39,9
+K31,Adequação do modelo de dados,séries temporais,11,11,3
+K31,Adequação do modelo de dados,vetorial,3,5,1
+K32,Esquema e desnormalização,analítico,1,5,0
+K32,Esquema e desnormalização,busca,4,1,0
+K32,Esquema e desnormalização,cache,2,3,0
+K32,Esquema e desnormalização,documentos,3,16,1
+K32,Esquema e desnormalização,geoespacial,1,5,0
+K32,Esquema e desnormalização,geral,3,11,1
+K32,Esquema e desnormalização,séries temporais,3,6,0
+K32,Esquema e desnormalização,vetorial,2,2,0
+K33,Perfil de acesso e de escrita,API,1,0,1
+K33,Perfil de acesso e de escrita,analítico,8,6,9
+K33,Perfil de acesso e de escrita,busca,4,1,5
+K33,Perfil de acesso e de escrita,cache,2,5,2
+K33,Perfil de acesso e de escrita,documentos,0,8,5
+K33,Perfil de acesso e de escrita,fila,1,3,3
+K33,Perfil de acesso e de escrita,geoespacial,0,1,0
+K33,Perfil de acesso e de escrita,geral,5,12,13
+K33,Perfil de acesso e de escrita,séries temporais,10,8,8
+K33,Perfil de acesso e de escrita,vetorial,4,3,4
+K34,Maturidade e estabilidade do produto,analítico,2,1,0
+K34,Maturidade e estabilidade do produto,busca,4,3,0
+K34,Maturidade e estabilidade do produto,cache,2,0,0
+K34,Maturidade e estabilidade do produto,documentos,4,0,0
+K34,Maturidade e estabilidade do produto,fila,1,1,0
+K34,Maturidade e estabilidade do produto,geoespacial,3,0,0
+K34,Maturidade e estabilidade do produto,geral,4,1,1
+K34,Maturidade e estabilidade do produto,séries temporais,13,0,1
+K34,Maturidade e estabilidade do produto,vetorial,9,2,0
+K35,"Ecossistema, integrações e comunidade",analítico,6,2,1
+K35,"Ecossistema, integrações e comunidade",busca,2,2,0
+K35,"Ecossistema, integrações e comunidade",cache,1,0,0
+K35,"Ecossistema, integrações e comunidade",documentos,1,0,1
+K35,"Ecossistema, integrações e comunidade",fila,2,4,0
+K35,"Ecossistema, integrações e comunidade",geoespacial,3,0,0
+K35,"Ecossistema, integrações e comunidade",geral,5,1,1
+K35,"Ecossistema, integrações e comunidade",séries temporais,18,5,0
+K35,"Ecossistema, integrações e comunidade",vetorial,5,2,0
+K36,Dependência de fornecedor e licença,analítico,2,0,1
+K36,Dependência de fornecedor e licença,busca,0,0,1
+K36,Dependência de fornecedor e licença,documentos,0,0,1
+K36,Dependência de fornecedor e licença,fila,2,0,1
+K36,Dependência de fornecedor e licença,geral,5,1,2
+K36,Dependência de fornecedor e licença,séries temporais,7,1,3
+K36,Dependência de fornecedor e licença,vetorial,2,0,1
+K37,"Segurança, conformidade e governança",analítico,1,0,0
+K37,"Segurança, conformidade e governança",busca,4,1,0
+K37,"Segurança, conformidade e governança",cache,3,1,0
+K37,"Segurança, conformidade e governança",documentos,1,2,0
+K37,"Segurança, conformidade e governança",fila,2,1,0
+K37,"Segurança, conformidade e governança",geoespacial,1,0,0
+K37,"Segurança, conformidade e governança",geral,6,3,0
+K37,"Segurança, conformidade e governança",séries temporais,1,3,1
+K37,"Segurança, conformidade e governança",vetorial,9,3,0
+K38,Familiaridade e curva de aprendizado,analítico,6,3,5
+K38,Familiaridade e curva de aprendizado,busca,5,2,2
+K38,Familiaridade e curva de aprendizado,cache,2,1,0
+K38,Familiaridade e curva de aprendizado,documentos,3,2,2
+K38,Familiaridade e curva de aprendizado,fila,7,2,2
+K38,Familiaridade e curva de aprendizado,geoespacial,4,0,0
+K38,Familiaridade e curva de aprendizado,geral,16,3,4
+K38,Familiaridade e curva de aprendizado,séries temporais,25,4,2
+K38,Familiaridade e curva de aprendizado,vetorial,10,1,2
+K39,Porte e organização da equipe,analítico,2,1,2
+K39,Porte e organização da equipe,busca,2,2,1
+K39,Porte e organização da equipe,cache,3,4,1
+K39,Porte e organização da equipe,documentos,4,3,1
+K39,Porte e organização da equipe,fila,4,6,2
+K39,Porte e organização da equipe,geoespacial,1,2,0
+K39,Porte e organização da equipe,geral,6,5,3
+K39,Porte e organização da equipe,séries temporais,4,2,1
+K39,Porte e organização da equipe,vetorial,6,1,2
+K40,"Evolução, momento e custo de migrar",API,2,0,0
+K40,"Evolução, momento e custo de migrar",analítico,8,3,5
+K40,"Evolução, momento e custo de migrar",busca,6,0,8
+K40,"Evolução, momento e custo de migrar",cache,6,0,5
+K40,"Evolução, momento e custo de migrar",documentos,6,0,1
+K40,"Evolução, momento e custo de migrar",fila,9,1,9
+K40,"Evolução, momento e custo de migrar",geoespacial,1,2,2
+K40,"Evolução, momento e custo de migrar",geral,14,1,10
+K40,"Evolução, momento e custo de migrar",séries temporais,7,8,4
+K40,"Evolução, momento e custo de migrar",vetorial,11,2,6
+K41,Validade e sensibilidade da medição,analítico,0,0,2
+K41,Validade e sensibilidade da medição,busca,0,0,2
+K41,Validade e sensibilidade da medição,cache,0,0,1
+K41,Validade e sensibilidade da medição,documentos,0,0,1
+K41,Validade e sensibilidade da medição,fila,1,0,0
+K41,Validade e sensibilidade da medição,geral,0,0,4
+K41,Validade e sensibilidade da medição,séries temporais,0,0,3
+K41,Validade e sensibilidade da medição,vetorial,0,0,9
+K42,Outro,analítico,1,1,6
+K42,Outro,busca,0,1,3
+K42,Outro,cache,0,0,4
+K42,Outro,documentos,0,2,11
+K42,Outro,fila,2,0,1
+K42,Outro,geral,3,4,19
+K42,Outro,séries temporais,1,2,4
+K42,Outro,vetorial,0,1,4

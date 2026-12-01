@@ -1,0 +1,45 @@
+grupo,tipo,etapa,fontes
+busca,formal,1. resultados,6230
+busca,formal,2. fontes únicas,3724
+busca,formal,3a. depois do título,615
+busca,formal,3b. depois do resumo (formal) ou do trecho (cinzenta),384
+busca,formal,4a. sem texto acessível (pendentes ou I3 de vídeo),304
+busca,formal,4b. duplicatas pelo texto (E3),2
+busca,formal,4c. lidas por inteiro,78
+busca,formal,4d. incluídas na leitura (antes da qualidade),69
+busca,formal,5. abaixo do limiar de qualidade,1
+busca,formal,6. conjunto final,59
+busca,cinzenta,1. resultados,1849
+busca,cinzenta,2. fontes únicas,1405
+busca,cinzenta,3a. depois do título,621
+busca,cinzenta,3b. depois do resumo (formal) ou do trecho (cinzenta),621
+busca,cinzenta,4a. sem texto acessível (pendentes ou I3 de vídeo),264
+busca,cinzenta,4b. duplicatas pelo texto (E3),41
+busca,cinzenta,4c. lidas por inteiro,313
+busca,cinzenta,4d. incluídas na leitura (antes da qualidade),243
+busca,cinzenta,5. abaixo do limiar de qualidade,76
+busca,cinzenta,6. conjunto final,176
+acrescentada,formal,1. resultados,3234
+acrescentada,formal,2. fontes únicas,1732
+acrescentada,formal,3a. depois do título,419
+acrescentada,formal,3b. depois do resumo (formal) ou do trecho (cinzenta),221
+acrescentada,formal,4a. sem texto acessível (pendentes ou I3 de vídeo),163
+acrescentada,formal,4b. duplicatas pelo texto (E3),2
+acrescentada,formal,4c. lidas por inteiro,56
+acrescentada,formal,4d. incluídas na leitura (antes da qualidade),29
+acrescentada,formal,5. abaixo do limiar de qualidade,2
+acrescentada,formal,6. conjunto final,25
+acrescentada,cinzenta,1. resultados,2280
+acrescentada,cinzenta,2. fontes únicas,2277
+acrescentada,cinzenta,3a. depois do título,345
+acrescentada,cinzenta,3b. depois do resumo (formal) ou do trecho (cinzenta),345
+acrescentada,cinzenta,4a. sem texto acessível (pendentes ou I3 de vídeo),56
+acrescentada,cinzenta,4b. duplicatas pelo texto (E3),63
+acrescentada,cinzenta,4c. lidas por inteiro,226
+acrescentada,cinzenta,4d. incluídas na leitura (antes da qualidade),136
+acrescentada,cinzenta,5. abaixo do limiar de qualidade,21
+acrescentada,cinzenta,6. conjunto final,117
+final,cinzenta,7. nível 1,19
+final,cinzenta,7. nível 2,39
+final,cinzenta,7. nível 3,235
+final,formal,7. nível -,84
