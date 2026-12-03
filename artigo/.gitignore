@@ -1,0 +1,9 @@
+# Arquivos auxiliares do LaTeX (compilar com: latexmk -pdf artigo.tex)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
