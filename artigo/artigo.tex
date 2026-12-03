@@ -7,6 +7,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[brazil]{babel}
 \usepackage{array}
+\usepackage[section]{placeins}
 
 \graphicspath{{../resultados/processados/figuras/}}
 \urlstyle{same}
@@ -142,7 +143,7 @@ arquiteturais aprovadas antes de ver os dados \cite{repositorio}. Versões: Post
 \texttt{pgvector} 0.8.7 e TimescaleDB 2.31, OpenSearch 3.8, Qdrant 1.19, RabbitMQ 4.4 e
 InfluxDB 1.13 (índice TSI). A Tabela~\ref{tab:eixos} resume os eixos.
 
-\begin{table}[ht]
+\begin{table}[htbp]
 \centering
 \caption{Eixos avaliados. C = consolidada; P = poliglota.}
 \label{tab:eixos}
@@ -182,7 +183,7 @@ O conjunto final tem 377 fontes: 84 formais e 293 cinzentas, de 9.138 fontes ún
 cada dez são de 2024 a 2026, e metade tem vínculo com algum fornecedor. A Tabela~\ref{tab:criterios}
 mostra os critérios mais citados e a direção que as fontes apontam.
 
-\begin{table}[ht]
+\begin{table}[htbp]
 \centering
 \caption{Critérios mais citados na literatura (fontes que favorecem consolidar, especializar
 ou dizem que depende).}
@@ -230,7 +231,7 @@ diferença aparece já com 1 cliente, sem disputa por recursos: com a consulta l
 PostgreSQL calcula o \texttt{ts\_rank\_cd} de todo documento que contém algum termo, e o custo de
 CPU por consulta é cerca de 200 vezes o da poliglota.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{a-busca.pdf}
 \caption{Eixo A: vazão e latência da busca híbrida, em escala logarítmica, cada repetição como
@@ -253,7 +254,7 @@ usa 10,4 núcleos, contra 2,5. Em taxa fixa, a latência fim a fim da consolidad
 a 50 ms e p99 perto de 100 ms, o intervalo de espera, contra p50 de 3,7 a 4,4 ms da
 \emph{outbox}.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=.9\textwidth]{b-vazao.pdf}
 \caption{Eixo B: consumo e CPU do sistema sob teste por nível de concorrência.}
@@ -266,7 +267,7 @@ p99 por hora caiu de 98,6 para 54,4 ms (Figura~\ref{fig:longa}). O ciclo contra 
 contador de transações ocorreu em 9,9 h, sem efeito visível na latência. A \emph{outbox} teve
 picos de p99 de cerca de 3 s a partir de 5,7 h, sem causa comprovada.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=.78\textwidth]{longa-b.pdf}
 \caption{Eixo B em 12 horas a 2.800 mensagens/s: profundidade da fila e latência fim a fim,
@@ -283,7 +284,7 @@ terminou carga e compressão antes. Foi mais rápido em 12 dos 15 tipos de consu
 de ingestão sem compressão, 4 tipos de consulta ficaram de 13 a 32 vezes mais lentos; a
 compressão no fim recuperou o desempenho. Uma política de compressão contínua não foi medida.
 
-\begin{figure}[ht]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{c-carga.pdf}
 \caption{Eixo C: vazão, CPU e escrita no SSD por milhão de métricas. Com 8 trabalhadores, o
@@ -298,7 +299,7 @@ poliglota, a única diferença significativa entre elas (razão de 0,87, $p$ de 
 Em valor absoluto, porém, a consolidada perdeu 45 ms no p50 (de 444 para 489 ms), e a
 poliglota, 0,6 ms. A Tabela~\ref{tab:custo} resume a QS5.
 
-\begin{table}[ht]
+\begin{table}[htbp]
 \centering
 \caption{Custo e complexidade (C / P). Dependências: pacotes Python no fechamento do
 \texttt{uv.lock}. Custo: instâncias AWS em US\$ por mês.}
@@ -325,7 +326,7 @@ PostgreSQL de 20 GiB pede uma instância maior.
 
 A Tabela~\ref{tab:triangulacao} cruza os critérios da literatura com as medições.
 
-\begin{table}[ht]
+\begin{table}[htbp]
 \centering
 \caption{Triangulação entre a literatura (direção da maioria) e o experimento.}
 \label{tab:triangulacao}
