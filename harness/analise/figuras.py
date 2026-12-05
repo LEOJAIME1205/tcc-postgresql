@@ -12,8 +12,8 @@ SBC) e em PNG (para conferência) em resultados/processados/figuras/.
   (ADR-070, item 4); o controle com fio aparece ao lado das execuções no gráfico do SSD.
 
 Cor e marcador seguem a arquitetura em todas as figuras: o lado PostgreSQL em azul com
-círculo, a poliglota, a ingênua e o InfluxDB em laranja com quadrado, a outbox em verde-água
-com triângulo e o controle com fio em cinza. As três cores passam no validador de paleta
+círculo, a especializada (identificada como poliglota nos dados), a ingênua e o InfluxDB em
+laranja com quadrado, a outbox em verde-água com triângulo e o controle com fio em cinza. As três cores passam no validador de paleta
 (separação para daltonismo em todos os pares); o marcador repete a identidade para quem
 imprime em tons de cinza.
 
@@ -66,7 +66,7 @@ AZUL, LARANJA, VERDE_AGUA = "#2a78d6", "#eb6834", "#1baf7a"
 ESTILOS: Dict[str, Estilo] = {
     "consolidada": Estilo("Consolidada", AZUL, "o"),
     "timescaledb": Estilo("TimescaleDB", AZUL, "o"),
-    "poliglota": Estilo("Poliglota", LARANJA, "s"),
+    "poliglota": Estilo("Especializada", LARANJA, "s"),
     "ingenua": Estilo("Ingênua", LARANJA, "s"),
     "influxdb": Estilo("InfluxDB", LARANJA, "s"),
     "outbox": Estilo("Outbox", VERDE_AGUA, "^"),
