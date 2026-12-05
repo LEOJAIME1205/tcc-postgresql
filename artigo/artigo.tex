@@ -14,7 +14,7 @@
 \sloppy
 
 \title{Consolidar no PostgreSQL ou especializar?\\
-Evidência experimental e multivocal para busca, filas e séries temporais}
+Uma avaliação experimental com busca, filas e séries temporais}
 
 \author{Léo Jaime Iesbik Costa\inst{1}, Marcelo Iury de Sousa Oliveira\inst{1}}
 
@@ -28,286 +28,420 @@ Evidência experimental e multivocal para busca, filas e séries temporais}
 \maketitle
 
 \begin{abstract}
-  Should a workload run inside PostgreSQL, with extensions, or on a specialized engine? We
-  combine a multivocal literature review (377 sources, 2,730 coded excerpts, 41 decision
-  criteria) with a pre-registered experiment on one machine comparing consolidated and
-  polyglot architectures with equivalent guarantees: hybrid search (pgvector and full-text
-  search against OpenSearch and Qdrant), a task queue (SKIP LOCKED against RabbitMQ with a
-  transactional outbox) and time-series ingestion (TimescaleDB against InfluxDB), plus mixed
-  and 12-hour runs. Consolidation lost hybrid search by two orders of magnitude, matched the
-  queue up to about 5,700 messages/s and beat InfluxDB on ingestion and on most queries, at a
-  higher storage cost. We derive decision criteria from both sources of evidence.
+  Should a workload run inside PostgreSQL, through extensions, or on a dedicated engine? We
+  report a pre-registered single-machine experiment that compares a consolidated architecture,
+  in which one PostgreSQL instance serves every workload, with a specialized one, in which each
+  workload runs on a dedicated engine, under the same resources and equivalent transactional
+  guarantees. Five axes cover hybrid search, a task queue, time-series ingestion and queries,
+  interference between search and ingestion, and 12-hour runs. Consolidation lost hybrid search
+  by two orders of magnitude, because of PostgreSQL's native text ranking; sustained a queue of
+  about 5,700 messages/s, against 14,900 for RabbitMQ with a transactional outbox, with no table
+  bloat in 12 hours; and beat InfluxDB on ingestion and on 12 of 15 query types, at the cost of
+  2.5 to 3.5 times more disk writes.
 \end{abstract}
 
 \begin{resumo}
-  Uma carga deve rodar no PostgreSQL, com extensões, ou num motor especializado? Combinamos
-  uma revisão multivocal (377 fontes, 2.730 trechos codificados, 41 critérios de decisão) com
-  um experimento pré-registrado numa máquina, que compara arquiteturas consolidada e poliglota
-  com garantias equivalentes: busca híbrida (pgvector e busca textual contra OpenSearch e
-  Qdrant), fila de tarefas (SKIP LOCKED contra RabbitMQ com \emph{outbox} transacional) e
-  ingestão temporal (TimescaleDB contra InfluxDB), além de carga mista e execuções de 12 horas.
-  A consolidação perdeu a busca híbrida por duas ordens de grandeza, empatou a fila até cerca
-  de 5.700 mensagens/s e superou o InfluxDB na ingestão e na maioria das consultas, com custo
-  maior de armazenamento. Das duas fontes de evidência derivamos critérios de decisão.
+  Uma carga deve rodar no PostgreSQL, com extensões, ou num motor dedicado? Relatamos um
+  experimento pré-registrado numa máquina que compara uma arquitetura consolidada, em que um
+  único PostgreSQL atende todas as cargas, com uma especializada, em que cada carga roda num
+  motor dedicado, com os mesmos recursos e garantias transacionais equivalentes. Cinco eixos
+  cobrem busca híbrida, fila de tarefas, ingestão e consultas de séries temporais, interferência
+  entre busca e ingestão e execuções de 12 horas. A consolidada perdeu a busca híbrida por duas
+  ordens de grandeza, por causa do ranqueamento textual nativo do PostgreSQL; sustentou uma fila
+  de cerca de 5.700 mensagens/s, contra 14.900 do RabbitMQ com \emph{outbox} transacional, sem
+  inchaço da tabela em 12 horas; e superou o InfluxDB na ingestão e em 12 de 15 tipos de
+  consulta, ao custo de gravar de 2,5 a 3,5 vezes mais no disco.
 \end{resumo}
 
 \section{Introdução}
 
-A persistência poliglota tornou-se a arquitetura padrão para sistemas com cargas variadas:
-busca textual no Elasticsearch ou no OpenSearch, filas no RabbitMQ ou no Kafka, vetores num
-banco vetorial, séries temporais no InfluxDB \cite{sadalage2012nosql}. A tese acadêmica por
-trás dela é a de que um sistema de propósito geral perde, em cada domínio, para um motor
-especializado \cite{stonebraker2005one,stonebraker2007end}. Cada serviço a mais, porém, é um
-processo a operar e um modelo de consistência a conciliar. Quando o dado de negócio fica num
-banco e a cópia ou o evento vai para outro, as duas escritas não compartilham transação
-\cite{kleppmann2017designing}.
+Um sistema com cargas variadas costuma usar um banco especializado para cada uma: busca textual
+no OpenSearch, filas no RabbitMQ, vetores num banco vetorial, séries temporais no InfluxDB
+\cite{sadalage2012nosql}. A tese por trás dessa prática é a de que um sistema de propósito geral
+perde, em cada domínio, para um motor feito para ele \cite{stonebraker2005one}. Cada serviço a
+mais, porém, é um processo a operar, e quando o dado de negócio fica num banco e o evento vai
+para outro, as duas escritas não compartilham transação \cite{kleppmann2017designing}.
 
-Em paralelo, o PostgreSQL passou a absorver essas cargas por extensões: índices aproximados
-para vetores, compressão colunar para séries temporais, \texttt{SKIP LOCKED} para filas. Na
-indústria, o lema ``\emph{just use Postgres}'' resume a proposta de consolidar
-\cite{feng2024postgres}, e a revisão recente de Stonebraker e Pavlo
-\cite{stonebraker2024goes} conclui que os bancos relacionais incorporaram os modelos que
-surgiram para substituí-los. O debate, contudo, é sobretudo argumentativo e travado na
-literatura cinzenta, com pouca evidência controlada, em especial sob escrita.
+Em paralelo, o PostgreSQL passou a absorver essas cargas por extensões e a funcionar como um banco
+multimodelo \cite{lu2019multimodel}: índices aproximados para vetores, hipertabelas com compressão
+colunar para séries temporais, \texttt{SKIP LOCKED} para filas. Stonebraker e Pavlo
+\cite{stonebraker2024goes} concluem que os bancos relacionais incorporaram os modelos que surgiram
+para substituí-los, e na indústria o lema ``\emph{just use Postgres}'' resume a proposta de
+concentrar tudo nele. O debate, contudo, é sobretudo argumentativo \cite{morling2025you}, com pouca
+medição controlada, em especial sob escrita sustentada.
 
-Este trabalho pergunta: \textbf{sob quais condições de carga uma arquitetura consolidada em
-PostgreSQL entrega desempenho, qualidade e complexidade operacional comparáveis aos de uma
-arquitetura poliglota?} As questões secundárias tratam da busca híbrida (QS1), da fila (QS2),
-da ingestão temporal (QS3), da interferência entre leitura e escrita (QS4), do custo e da
-complexidade (QS5) e dos critérios de decisão que a literatura aponta (QS6). As contribuições
-são: (i) um catálogo de critérios derivado de uma revisão multivocal; (ii) uma comparação
-experimental com garantias transacionais equivalentes, que inclui escrita sustentada, carga
-mista e longa duração; (iii) a triangulação entre as duas fontes de evidência; e (iv) um
-ambiente reprodutível, com todas as decisões registradas antes da coleta \cite{repositorio}.
+Chamamos de \textbf{arquitetura consolidada} aquela em que todas as cargas ficam num único
+PostgreSQL com extensões, e de \textbf{arquitetura especializada} aquela em que cada carga vai
+para um motor dedicado, enquanto o PostgreSQL guarda só os dados de negócio. A pergunta principal
+é: \textbf{sob quais condições de carga a arquitetura consolidada entrega desempenho, qualidade e
+complexidade operacional comparáveis aos da especializada?} Ela se desdobra em cinco questões:
+
+\begin{itemize}
+\item \textbf{QS1, busca híbrida:} qual a diferença de vazão, latência e qualidade dos resultados?
+\item \textbf{QS2, fila:} qual a vazão sustentável e a latência de uma fila no PostgreSQL frente a
+um \emph{broker} com garantia equivalente, e como evoluem em execução prolongada?
+\item \textbf{QS3, séries temporais:} como o PostgreSQL com TimescaleDB se compara a um banco
+temporal dedicado em ingestão, escrita no disco, espaço e tempo de consulta?
+\item \textbf{QS4, interferência:} quanto a ingestão de séries temporais piora a busca quando as
+duas cargas dividem o mesmo banco?
+\item \textbf{QS5, custo e complexidade:} qual a diferença de serviços, dependências,
+configuração e custo estimado em nuvem?
+\end{itemize}
+
+As contribuições são: (i) uma comparação das duas arquiteturas em três cargas, com garantias
+equivalentes e os mesmos recursos, incluindo carga mista e execuções de 12 horas; (ii) o mecanismo
+de cada diferença; (iii) critérios de decisão; e (iv) um ambiente reprodutível, com 71 decisões
+registradas antes da coleta \cite{repositorio}.
 
 \section{Fundamentação e trabalhos relacionados}
+\label{sec:fundamentacao}
 
-\textbf{Especialização contra propósito geral.} Stonebraker e Çetintemel
-\cite{stonebraker2005one} previram que motores especializados superariam o relacional por
-uma ordem de grandeza em cada domínio. A prática correspondente é a persistência poliglota
-\cite{sadalage2012nosql}; a alternativa de reunir vários modelos num motor é o banco
-multimodelo \cite{lu2019multimodel}. Uma terceira via é estender um sistema de propósito
-geral. O PostgreSQL aceita novos tipos, operadores e métodos de índice sem alterar o núcleo:
-é assim que o \texttt{pgvector} traz o índice HNSW \cite{malkov2020hnsw} e o TimescaleDB traz
-hipertabelas particionadas por tempo, com compressão colunar.
+\textbf{Extensibilidade.} O PostgreSQL aceita novos tipos, operadores e índices sem alterar o
+núcleo: o \texttt{pgvector} traz o tipo vetor e o índice HNSW, e o TimescaleDB, as hipertabelas,
+divididas por intervalo de tempo em partes (\emph{chunks}) que podem ser comprimidas em colunas.
 
-\textbf{Escrita dupla.} Gravar o dado num banco e publicar o evento num \emph{broker} são
-duas operações sem transação comum. O padrão \emph{transactional outbox} grava o evento numa
-tabela do próprio banco, na mesma transação, e um processo separado o publica
-\cite{richardson2018microservices}. Uma comparação justa entre fila no banco e \emph{broker}
-precisa dessa garantia dos dois lados.
+\textbf{Busca híbrida.} Combina um ramo léxico, que procura os termos da consulta, com um
+vetorial, que procura passagens de significado próximo, e funde as duas listas. No ramo léxico, a
+função mais usada é o BM25, que pondera cada termo pela raridade dele na coleção e pelo tamanho do
+documento \cite{robertson2009bm25}. No PostgreSQL, o texto vira um \texttt{tsvector}, indexado por
+um índice invertido GIN, e o ranqueamento nativo é o \texttt{ts\_rank\_cd}, que pontua cada
+documento sem estatísticas da coleção. O GIN encontra os documentos que contêm os termos, mas não
+os ordena: o \texttt{ts\_rank\_cd} é calculado para cada documento encontrado. No ramo vetorial, o
+HNSW é um grafo de vizinhança percorrido de forma aproximada \cite{malkov2020hnsw}; um parâmetro de
+esforço (\texttt{ef}) troca velocidade por \emph{recall}, a fração dos vizinhos exatos encontrados.
+A fusão por posição recíproca (RRF) soma, para cada documento, $1/(k + p)$ em cada lista, em que
+$p$ é a posição dele \cite{cormack2009rrf}.
 
-\textbf{Busca híbrida.} Combina um ramo léxico, em geral BM25 \cite{robertson2009bm25}, e um
-vetorial, e funde as listas, por exemplo pela fusão por posição recíproca (RRF)
-\cite{cormack2009rrf}. A função nativa do PostgreSQL (\texttt{ts\_rank\_cd}) pontua cada
-documento isoladamente, sem estatísticas da coleção.
+\textbf{Filas no banco e escrita dupla.} Uma tabela serve de fila quando cada consumidor retira a
+linha mais antiga com \texttt{SELECT ... FOR UPDATE SKIP LOCKED}, que pula as linhas travadas por
+outros consumidores em vez de esperar \cite{postgresql18}. Como o PostgreSQL usa controle de
+concorrência multiversão, apagar uma linha deixa uma tupla morta, recuperada depois pelo
+\emph{autovacuum}. As objeções clássicas à fila no banco são o inchaço da tabela pelas tuplas
+mortas e o congelamento: quando a idade das transações chega a 200 milhões, por padrão, o
+PostgreSQL força uma varredura das tabelas \cite{postgresql18}. Do lado especializado, gravar o
+pedido no banco e publicar a mensagem no \emph{broker} são duas operações sem transação comum. O
+padrão \emph{transactional outbox} grava a mensagem numa tabela de saída do próprio banco, na
+mesma transação, e um processo separado (\emph{relay}) a publica \cite{richardson2018microservices}.
 
-\textbf{Trabalhos relacionados.} A literatura formal compara sobretudo o PostgreSQL ao MongoDB
-em documentos e dados geoespaciais \cite{makris2020mongodb} e inclui o TimescaleDB em
-\emph{benchmarks} de bancos temporais \cite{mostafa2022scits}, em que o motor especializado
-tende a ganhar em ingestão e espaço. Na busca vetorial, Zhang et al. \cite{zhang2024icde24}
-mostram que o executor do PostgreSQL limita o \texttt{pgvector}, e Liu et al.
-\cite{liu2026fast} propõem desacoplar a busca para contorná-lo. Nenhuma fonte formal incluída
-na nossa revisão avalia o PostgreSQL como fila: a evidência é cinzenta, com relatos de
-produção e o debate sobre limites de vazão \cite{morling2025you}. Também não encontramos
-comparação que meça, na mesma bancada, consolidação e especialização com garantias
-equivalentes, carga mista e longa duração.
+\textbf{Trabalhos relacionados.} A literatura inclui o TimescaleDB em \emph{benchmarks} de bancos
+temporais \cite{mostafa2022scits}, em que o motor especializado tende a ganhar em ingestão e
+espaço. Zhang et al. \cite{zhang2024icde24} mostram que o executor do PostgreSQL limita o \texttt{pgvector}, e Liu et
+al. \cite{liu2026fast} propõem desacoplar a busca. Sobre o PostgreSQL como fila, a evidência é de
+relatos de produção e do debate sobre limites de vazão \cite{morling2025you}. Não encontramos
+comparação que meça as duas arquiteturas na mesma bancada, com garantias equivalentes, carga mista
+e longa duração.
 
-\section{Método}
+\section{Metodologia}
+\label{sec:metodologia}
 
-\subsection{Revisão multivocal (QS6)}
+\subsection{Desenho geral}
 
-Seguimos as diretrizes de Garousi et al. \cite{garousi2019guidelines}, com protocolo aprovado
-antes da busca. A literatura formal veio do OpenAlex, do Semantic Scholar, do IEEE Xplore e do
-arXiv, com cinco blocos de busca (geral; busca textual e vetorial; fila; séries temporais;
-documentos, analítico e geoespacial); a cinzenta, de um buscador web (seis strings, com ao
-menos 100 resultados distintos cada) e do YouTube. Fizemos uma iteração de \emph{snowballing} para trás e para frente
-\cite{wohlin2014snowballing} e uma de links das fontes cinzentas incluídas. A triagem passou
-por título, resumo e leitura completa, com quatro critérios de inclusão (comparar consolidação
-e especialização, trazer um critério de decisão, texto acessível em inglês ou português,
-publicação desde 2010) e cinco de exclusão. As fontes cinzentas foram avaliadas pelas 19
-perguntas de qualidade das diretrizes, com limiar de 9,5; preprints contaram como cinzenta de
-primeiro nível. Cada critério extraído leva um trecho literal, conferido contra o texto por
-programa. A síntese seguiu codificação aberta e axial; uma segunda codificação independente de
-10\% dos trechos teve kappa de Cohen de 0,84, concordância quase perfeita
-\cite{landis1977kappa}.
-
-\subsection{Experimento (QS1 a QS5)}
-
-\textbf{Ambiente.} Uma máquina com AMD Ryzen 7 9700X (8 núcleos), 32 GB de RAM e SSD NVMe
-PCIe 5.0, com Ubuntu 26.04 nativo. O sistema sob teste ficou em 6 núcleos e o gerador de carga
-em 2, com conjuntos disjuntos (\texttt{cpuset}). Cada arquitetura teve o mesmo orçamento de
-20 GiB de memória, somados os limites dos seus containers. Nenhum sistema recebeu ajuste além
-das recomendações dos mantenedores, e todas as escolhas foram registradas em 71 decisões
-arquiteturais aprovadas antes de ver os dados \cite{repositorio}. Versões: PostgreSQL 18.6 com
-\texttt{pgvector} 0.8.7 e TimescaleDB 2.31, OpenSearch 3.8, Qdrant 1.19, RabbitMQ 4.4 e
-InfluxDB 1.13 (índice TSI). A Tabela~\ref{tab:eixos} resume os eixos.
+O experimento compara as duas arquiteturas em cinco eixos (Tabela~\ref{tab:eixos}). Os eixos A, B e
+C exercitam uma carga cada um; o D combina a busca do A com a ingestão do C; e o E repete o B e o C
+por 12 horas. A QS5 é respondida com indicadores medidos nas arquiteturas dos eixos A a D.
 
 \begin{table}[htbp]
 \centering
-\caption{Eixos avaliados. C = consolidada; P = poliglota.}
+\caption{Eixos, questões que respondem, arquiteturas comparadas e medidas.}
 \label{tab:eixos}
 \small
-\begin{tabular}{>{\raggedright}p{1.6cm}>{\raggedright}p{5.2cm}>{\raggedright\arraybackslash}p{6.4cm}}
+\begin{tabular}{>{\raggedright}p{2.2cm}>{\raggedright}p{3.6cm}>{\raggedright}p{3.6cm}>{\raggedright\arraybackslash}p{3.9cm}}
 \hline
-\textbf{Eixo} & \textbf{Arquiteturas} & \textbf{Carga e medidas} \\
+\textbf{Eixo} & \textbf{Consolidada} & \textbf{Especializada} & \textbf{Medidas} \\
 \hline
-A. Busca híbrida & C: \texttt{tsvector}+GIN e \texttt{pgvector} (HNSW). P: OpenSearch (BM25) e Qdrant (HNSW). RRF ($k=60$) num serviço de busca, igual nos dois & NQ do BEIR \cite{thakur2021beir}: 2,68 milhões de passagens, 3.452 consultas, vetores de 384 dimensões \cite{xiao2023cpack}; 1 a 8 clientes em laço fechado; vazão, p50, p99, nDCG@10 \\
-B. Fila & C: tabela com \texttt{FOR UPDATE SKIP LOCKED}, pedido e tarefa na mesma transação. P: RabbitMQ ingênuo (sem garantia) e RabbitMQ com \emph{outbox} & 1 a 32 produtores e consumidores em laço fechado; taxa fixa de 1.400, 2.800 e 4.200 mensagens/s; vazão sustentável e latência fim a fim \\
-C. Séries temporais & C: TimescaleDB, comprimido depois da carga. P: InfluxDB & TSBS \cite{tsbs}, caso \emph{cpu-only}, 4.000 hosts, 1,04 bilhão de métricas; 1 a 8 trabalhadores; 15 tipos de consulta \\
-Mista & C: A e C no mesmo PostgreSQL. P: OpenSearch, Qdrant e InfluxDB & busca com 2 clientes sob ingestão de 250 mil, 500 mil e 1 milhão de métricas/s \\
-Longa & B e C & 12 h: fila a 2.800 mensagens/s; ingestão a 250 mil métricas/s \\
+A. Busca híbrida (QS1) & \texttt{tsvector} + GIN e \texttt{pgvector}; fusão em SQL & OpenSearch e Qdrant; fusão no serviço de busca & vazão, latência, nDCG@10 e \emph{recall}@10 \\
+B. Fila (QS2) & pedido e tarefa numa transação; \texttt{SKIP LOCKED} & RabbitMQ com \emph{outbox} (mesma garantia) ou ingênuo & vazão sustentável e latência fim a fim \\
+C. Séries temporais (QS3) & PostgreSQL com TimescaleDB & InfluxDB & ingestão, CPU e SSD por métrica, espaço, consultas \\
+D. Carga mista (QS4) & busca e ingestão no mesmo PostgreSQL & OpenSearch, Qdrant e InfluxDB separados & piora da latência da busca \\
+E. Longa duração (QS2, QS3) & B e C consolidadas, 12 h & B com \emph{outbox} e C com InfluxDB, 12 h & inchaço, \emph{autovacuum} e deriva \\
 \hline
 \end{tabular}
 \end{table}
 
-Os parâmetros de cada lado foram calibrados com o mesmo critério: no Eixo A, o esforço de busca
-do HNSW foi o menor que atingiu \emph{recall}@100 de 0,95 nos dois sistemas, sobre o mesmo
-grafo. A espera da fila consolidada e do \emph{relay} da \emph{outbox} é de 100 ms quando a
-tabela está vazia, como nas filas de referência PGMQ e Solid Queue.
+Quatro princípios valem para todos os eixos. \textbf{Mesma interface:} as duas arquiteturas
+recebem as mesmas operações, do mesmo gerador de carga, na mesma ordem. \textbf{Mesmas garantias:}
+uma operação confirmada está gravada em disco nos dois lados. \textbf{Mesmos recursos:} cada
+arquitetura tem 20 GiB de memória e os mesmos núcleos; a especializada divide o orçamento entre os
+seus serviços, na proporção do que cada um precisa. \textbf{Configuração de referência:} como o
+autor conhece melhor o PostgreSQL, nenhum sistema recebe ajuste além do recomendado pelo
+mantenedor, e todo parâmetro fora do padrão é justificado no registro de decisões
+\cite{repositorio}.
 
-\textbf{Análise.} Execuções curtas tiveram 5 repetições por configuração, em blocos com ordem
-sorteada e aquecimento descartado; a medição foi de 300 s nos Eixos A e B e na mista, e de uma
-carga completa seguida das consultas no Eixo C. Reportamos a mediana; as comparações usam
-o teste exato de Mann-Whitney, bilateral, com correção de Holm em cada família
-\cite{holm1979}, e o tamanho de efeito $\hat{A}_{12}$ \cite{vargha2000}. Com 5 contra 5 e três
-comparações, o menor $p$ corrigido possível é 0,024. As execuções de 12 h são descritivas. Uma
-execução de controle com \texttt{fio} e um critério fixado antes da coleta separaram quedas do
-SSD das do banco.
+\subsection{Ambiente e protocolo}
+
+As medições rodaram numa máquina com AMD Ryzen 7 9700X (8 núcleos), 32 GB de RAM e SSD NVMe PCIe
+5.0, com Ubuntu 26.04 nativo e cada sistema num container. O sistema sob teste ficou em 6 núcleos e
+o gerador de carga em 2, sem núcleos compartilhados. Versões: PostgreSQL 18.6 com \texttt{pgvector}
+0.8.7 e TimescaleDB 2.31, OpenSearch 3.8, Qdrant 1.19, RabbitMQ 4.4 e InfluxDB 1.13. O SSD tem um
+cache de escrita de cerca de 62 GiB, depois do qual a vazão cai; por isso, a escrita no disco foi
+medida por segundo, e uma queda só seria atribuída ao disco se uma execução de controle com
+\texttt{fio} também degradasse. Antes de cada execução, os dados eram restaurados de uma cópia do
+estado inicial, com 20 minutos de repouso. As execuções foram organizadas em blocos com uma
+repetição de cada configuração, em ordem sorteada, e a mesma semente gerava as mesmas operações nas
+duas arquiteturas de um bloco.
+
+\subsection{Eixo A: busca híbrida (QS1)}
+
+\textbf{Dados.} Usamos a coleção NQ (\emph{Natural Questions}) do BEIR, um
+\emph{benchmark} que reúne 18 coleções públicas de recuperação de informação, cada uma com
+documentos, consultas e julgamentos de relevância feitos por pessoas \cite{thakur2021beir}. A NQ
+tem 2.681.468 passagens da Wikipédia e 3.452 perguntas reais feitas ao buscador do Google
+\cite{kwiatkowski2019natural}, com 1,2 passagem relevante por pergunta, em média. Os vetores, de 384
+dimensões, foram calculados uma vez com o modelo \texttt{bge-small-en-v1.5} \cite{xiao2023cpack},
+fora das medições.
+
+\textbf{O que se compara.} Nos dois lados, o ramo léxico usa o mesmo texto e a mesma semântica:
+basta um termo da pergunta para a passagem entrar. A consolidada ranqueia com o
+\texttt{ts\_rank\_cd}, e a especializada, com o BM25 do OpenSearch. O ramo vetorial usa o mesmo grafo
+HNSW nos dois, com o esforço de busca calibrado para o mesmo \emph{recall}@100 de 0,95 (\texttt{ef}
+de 260 no \texttt{pgvector} e de 120 no Qdrant). A fusão RRF, com $k = 60$, junta os 100 primeiros
+de cada ramo e devolve os 10 melhores. Um serviço de busca dentro do sistema sob teste recebe as
+perguntas: na consolidada, faz uma consulta SQL que inclui a fusão; na especializada, consulta o
+OpenSearch e o Qdrant em paralelo e funde. Assim, o custo da fusão conta nos dois lados.
+
+\textbf{Carga e medidas.} $N$ clientes (1, 2, 4 e 8) mandam a próxima pergunta assim que recebem a
+resposta (laço fechado), com 300 s de aquecimento e 300 s de medição. Medimos a vazão, em buscas
+por segundo, e as latências p50 e p99: metade das buscas termina em até p50, e 99\% em até p99. A
+qualidade é medida numa passagem à parte, com as 3.452 perguntas, no resultado final e em cada
+ramo, pelo \emph{recall}@10, a fração das passagens relevantes entre as 10 primeiras, e pelo
+nDCG@10, que também premia as relevantes nas primeiras posições e vale 1 na ordenação ideal
+\cite{jarvelin2002cumulated}.
+
+\subsection{Eixo B: fila de tarefas (QS2)}
+
+\textbf{O que se compara.} Não há \emph{benchmark} padrão de fila com garantia transacional, e o
+cenário foi definido para este trabalho: cada enfileiramento grava um pedido e uma tarefa com 1 KiB.
+O consumidor retira e confirma a tarefa, sem outro processamento, para isolar o mecanismo de fila.
+Há três configurações:
+\begin{itemize}
+\item \textbf{consolidada:} um comando SQL grava o pedido e a tarefa na mesma transação. O
+consumidor retira a tarefa mais antiga com \texttt{DELETE} sobre um \texttt{SELECT ... FOR UPDATE
+SKIP LOCKED}, e o \emph{commit} é a confirmação. Quem encontra a fila vazia espera 100 ms, como as
+filas PGMQ e Solid Queue;
+\item \textbf{especializada com \emph{outbox}:} o mesmo comando grava o pedido e a mensagem numa
+tabela de saída. Um \emph{relay} retira lotes de 100 linhas, publica numa fila durável do RabbitMQ,
+espera a confirmação do \emph{broker} e só então confirma a retirada;
+\item \textbf{especializada ingênua:} confirma o pedido e depois publica a mensagem. Perde a
+tarefa se o processo cair entre as duas escritas e serve só de teto de desempenho.
+\end{itemize}
+Um teste derrubou produtores e o \emph{relay} no meio da carga: na consolidada e na \emph{outbox},
+nenhum pedido ficou sem tarefa; na ingênua, 7 de 159.914 ficaram.
+
+\textbf{Carga e medidas.} No primeiro modo, $N$ produtores e $N$ consumidores (de 1 a 32) trabalham
+em laço fechado. A \textbf{vazão sustentável} é o maior consumo por segundo em que a fila não cresce
+durante a medição. No segundo modo, 32 produtores enviam a uma taxa fixa de 1.400, 2.800 ou 4.200
+mensagens/s (25\%, 50\% e 75\% da vazão sustentável da consolidada), e medimos a \textbf{latência
+fim a fim}, do enfileiramento ao consumo, contada a partir do instante agendado do envio. Cada
+execução tem 120 s de aquecimento e 300 s de medição.
+
+\subsection{Eixo C: séries temporais (QS3)}
+
+\textbf{Dados e consultas.} Usamos o TSBS (\emph{Time Series Benchmark Suite}), que gera os mesmos
+dados e consultas para bancos diferentes \cite{tsbs}. Como ele foi criado pela empresa do
+TimescaleDB, usamos só o cenário e as consultas padrão. No cenário \emph{cpu-only}, que simula o
+monitoramento de servidores, cada um de 4.000 servidores envia 10 métricas de uso de CPU a cada
+10 s. Três dias somam 103,68 milhões de linhas e 1,04 bilhão de métricas. Os 15 tipos de consulta
+vão de agregações sobre poucas séries a varreduras de todos os servidores:
+\texttt{single-groupby-M-H-T} agrega $M$ métricas de $H$ servidores em $T$ horas;
+\texttt{cpu-max-all} toma o máximo das métricas de 1 ou 8 servidores; \texttt{double-groupby}
+calcula médias por servidor e por hora; \texttt{high-cpu} procura leituras acima de um limiar;
+\texttt{lastpoint} busca a última leitura de cada servidor; e \texttt{groupby-orderby-limit}, as
+últimas agregações antes de um instante sorteado.
+
+\textbf{O que se compara.} PostgreSQL com TimescaleDB, configurado pela ferramenta de ajuste do
+fabricante, contra InfluxDB 1.13 com o índice TSI, recomendado pelo fabricante para produção. Cada
+execução carrega os três dias com $N$ trabalhadores (1, 2, 4 e 8). Em seguida, o TimescaleDB
+comprime os \emph{chunks}, como recomenda a documentação, e o InfluxDB termina as compactações que
+faz durante a carga. Por fim, rodam 20 consultas de cada tipo. Medimos a vazão de ingestão, a CPU e
+a escrita no SSD por milhão de métricas, que não dependem do gerador de carga, o espaço depois da
+compressão e o tempo médio de cada tipo de consulta.
+
+\subsection{Eixo D: carga mista (QS4)}
+
+Na consolidada, a busca e a ingestão dividem o mesmo processo, cache e disco; na especializada,
+ficam em motores separados. A busca do
+Eixo A roda com 2 clientes, abaixo da saturação das duas arquiteturas, enquanto dados do TSBS chegam
+a 250 mil, 500 mil ou 1 milhão de métricas/s (de 5\% a 20\% da capacidade do InfluxDB), além de uma
+base sem escrita. A medida é a \textbf{piora}: a latência sob ingestão dividida pela mediana da
+mesma arquitetura sem escrita. Comparar pioras separa a interferência da diferença de velocidade já
+medida no Eixo A.
+
+\subsection{Eixo E: longa duração (QS2 e QS3)}
+
+As objeções à fila no PostgreSQL (inchaço, congelamento) e às séries temporais nele (consultas mais
+lentas com o volume) tratam do comportamento ao longo do tempo. Cada arquitetura rodou uma vez por
+12 horas, sem restauração no meio. Na fila, a consolidada e a \emph{outbox} receberam 2.800
+mensagens/s. Nas séries temporais, o TimescaleDB e o InfluxDB ingeriram 250 mil métricas/s, 10,8
+bilhões ao todo, dez vezes o volume do Eixo C, com 5 consultas de cada tipo a cada 30 minutos. O
+TimescaleDB ficou sem compressão durante a ingestão, porque a política de compressão decide pela
+idade dos dados em relação ao relógio, e as datas do TSBS são de 2016; os dados foram comprimidos no
+fim. Medimos, por minuto, vazão, latência, tamanho das tabelas, tuplas mortas, \emph{autovacuum} e
+idade das transações. Um controle com \texttt{fio} de 12 horas separou efeitos do disco dos do banco.
+
+\subsection{Custo, complexidade e análise}
+
+Para a QS5, contamos os serviços, as dependências Python do código que fala com os sistemas
+(diretas e transitivas) e as linhas de configuração; medimos o tempo de subida; e estimamos o custo
+mensal na AWS com uma máquina por serviço, a menor com memória igual ou maior que a do container.
+
+Cada configuração das execuções curtas e da carga mista teve 5 repetições, e reportamos a mediana.
+As comparações usam o teste exato de Mann-Whitney, bilateral \cite{mann1947test}, com correção de
+Holm em cada família \cite{holm1979}, e o tamanho de efeito $\hat{A}_{12}$ \cite{vargha2000}, a
+probabilidade de uma repetição da consolidada superar uma da especializada (0,5 é empate; 0 ou 1,
+separação completa). Com 5 contra 5 e três comparações, o menor $p$ corrigido possível é 0,024. As
+execuções de 12 horas são descritivas. Métricas testadas, famílias e critérios foram fixados antes
+de ver os dados.
 
 \section{Resultados}
+\label{sec:resultados}
 
-\subsection{Critérios de decisão na literatura (QS6)}
+\subsection{Eixo A: a especializada venceu em vazão, latência e qualidade}
 
-O conjunto final tem 377 fontes: 84 formais e 293 cinzentas, de 9.138 fontes únicas. Sete em
-cada dez são de 2024 a 2026, e metade tem vínculo com algum fornecedor. A Tabela~\ref{tab:criterios}
-mostra os critérios mais citados e a direção que as fontes apontam.
-
-\begin{table}[htbp]
-\centering
-\caption{Critérios mais citados na literatura (fontes que favorecem consolidar, especializar
-ou dizem que depende).}
-\label{tab:criterios}
-\small
-\begin{tabular}{lrrrr}
-\hline
-\textbf{Critério} & \textbf{Fontes} & \textbf{Consolidar} & \textbf{Especializar} & \textbf{Depende} \\
-\hline
-Número de sistemas a operar & 185 & 174 & 3 & 11 \\
-Latência de consulta & 144 & 54 & 94 & 15 \\
-Volume de dados & 116 & 62 & 58 & 34 \\
-Transações entre dado, índice e fila & 108 & 98 & 8 & 12 \\
-Vazão de escrita e ingestão & 107 & 44 & 61 & 23 \\
-SQL e junções sobre todos os dados & 100 & 95 & 16 & 6 \\
-Escala horizontal (limite de um nó) & 94 & 19 & 74 & 13 \\
-Adequação do modelo de dados & 84 & 28 & 52 & 16 \\
-Sincronização entre sistemas & 72 & 67 & 1 & 8 \\
-Recursos exclusivos do motor & 65 & 15 & 50 & 8 \\
-\hline
-\end{tabular}
-\end{table}
-
-Os critérios formam dois blocos. Os de arquitetura e operação favorecem consolidar quase sem
-oposição; os de desempenho no limite (latência, escrita sustentada, escala horizontal,
-recursos do motor) favorecem especializar. Volume, perfil de acesso e momento da decisão
-dependem de condições, e é neles que estão os limiares: consolidar abaixo de 1 a 10 milhões
-de vetores, de 5 mil a 20 mil mensagens/s numa fila e de cerca de 10 mil linhas/s em séries
-temporais com alta cardinalidade. Os limiares variam por uma ordem de grandeza entre fontes.
-
-A literatura formal se divide por igual (40\% dos trechos favorecem cada lado); a cinzenta
-pende para consolidar (53\% contra 33\%). Entre os critérios com ao menos três fontes de cada
-lado, as duas concordam em 21 e divergem em 8; a maior divergência é sobre volume. O interesse
-pesa: 60\% dos trechos de fontes ligadas ao lado PostgreSQL favorecem consolidar, e 52\% dos
-de fontes ligadas aos motores especializados favorecem especializar. Uma análise de
-sensibilidade sem as 78 páginas de um único fornecedor (27\% das cinzentas) mantém todas as
-direções, exceto a do volume, que passa a favorecer especializar (48 contra 42 fontes).
-
-\subsection{Busca híbrida (QS1)}
-
-A consolidada perdeu em todos os níveis (Figura~\ref{fig:busca}): com 1 cliente, 1,98 contra
-250,6 buscas/s e p99 de 1.440 contra 7,0 ms; com 8, 5,11 contra 950,5 buscas/s e p99 de 6.211
-contra 13,9 ms. As 12 comparações têm $p$ de Holm de 0,024 e $\hat{A}_{12}$ extremo. A
-diferença aparece já com 1 cliente, sem disputa por recursos: com a consulta léxica em OU, o
-PostgreSQL calcula o \texttt{ts\_rank\_cd} de todo documento que contém algum termo, e o custo de
-CPU por consulta é cerca de 200 vezes o da poliglota.
+A consolidada perdeu em todos os níveis (Figura~\ref{fig:busca}). Com 1 cliente, fez 1,98 buscas/s,
+contra 250,6 da especializada, com p99 de 1.440 ms, contra 7,0 ms; com 8, fez 5,11 contra 950,5
+buscas/s, com p99 de 6.211 contra 13,9 ms. A especializada teve de 126 a 186 vezes a vazão e p99 de
+206 a 448 vezes menor. As 12 comparações têm $p$ de Holm de 0,024 e $\hat{A}_{12}$ de 0 ou 1. A
+diferença aparece já com 1 cliente, sem disputa por recursos: como basta um termo para a passagem
+entrar, o PostgreSQL calcula o \texttt{ts\_rank\_cd} de toda passagem que contém algum termo,
+enquanto o OpenSearch descarta cedo as que não podem ficar entre as melhores. A consolidada gasta
+cerca de 200 vezes mais CPU por busca.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{a-busca.pdf}
-\caption{Eixo A: vazão e latência da busca híbrida, em escala logarítmica, cada repetição como
-um ponto.}
+\includegraphics[width=.82\textwidth]{a-busca.pdf}
+\caption{Eixo A: vazão (maior é melhor) e latência (menor é melhor), em escala logarítmica. Cada
+ponto é uma repetição; a linha liga as medianas.}
 \label{fig:busca}
 \end{figure}
 
-A qualidade também é menor: nDCG@10 de 0,370 contra 0,444 na fusão. Toda a diferença vem do
-ramo léxico (0,027 contra 0,292); o ramo vetorial empata (0,498 nos dois), como esperado de
-índices calibrados para o mesmo \emph{recall}. O resultado vale para as funções de texto
-nativas; extensões com BM25 não foram medidas.
-
-\subsection{Fila (QS2)}
-
-Por cliente, a consolidada consome mais depressa (Figura~\ref{fig:fila}): 1,3 a 3,2 vezes a
-ingênua e 1,1 a 1,4 vez a \emph{outbox}, exceto com 16 clientes. A vazão sustentável, porém, a
-maior sem a fila crescer, é de 5.675 mensagens/s com 4 clientes, contra 14.945/s da
-\emph{outbox} com 16, a arquitetura com garantia equivalente; com 32 clientes, a consolidada
-usa 10,4 núcleos, contra 2,5. Em taxa fixa, a latência fim a fim da consolidada tem p50 de 35
-a 50 ms e p99 perto de 100 ms, o intervalo de espera, contra p50 de 3,7 a 4,4 ms da
-\emph{outbox}.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=.9\textwidth]{b-vazao.pdf}
-\caption{Eixo B: consumo e CPU do sistema sob teste por nível de concorrência.}
-\label{fig:fila}
-\end{figure}
-
-Em 12 horas a 2.800 mensagens/s, as duas sustentaram a taxa sem acumular fila. A tabela da fila
-consolidada não inchou (0,02 a 0,16 GiB), o autovacuum rodou cerca de uma vez por minuto e o
-p99 por hora caiu de 98,6 para 54,4 ms (Figura~\ref{fig:longa}). O ciclo contra o estouro do
-contador de transações ocorreu em 9,9 h, sem efeito visível na latência. A \emph{outbox} teve
-picos de p99 de cerca de 3 s a partir de 5,7 h, sem causa comprovada.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=.78\textwidth]{longa-b.pdf}
-\caption{Eixo B em 12 horas a 2.800 mensagens/s: profundidade da fila e latência fim a fim,
-medianas por minuto.}
-\label{fig:longa}
-\end{figure}
-
-\subsection{Séries temporais (QS3)}
-
-O TimescaleDB ingeriu de 1,9 a 2,3 vezes mais que o InfluxDB, com cerca de 6 vezes menos CPU
-por métrica, mas gravou de 2,5 a 3,5 vezes mais no SSD (Figura~\ref{fig:temporal}). Comprimido,
-ocupou 0,88 GiB, 21,7 vezes menos que antes e 1,7 vez o InfluxDB, e mesmo pagando a compressão
-terminou carga e compressão antes. Foi mais rápido em 12 dos 15 tipos de consulta. Em 12 horas
-de ingestão sem compressão, 4 tipos de consulta ficaram de 13 a 32 vezes mais lentos; a
-compressão no fim recuperou o desempenho. Uma política de compressão contínua não foi medida.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{c-carga.pdf}
-\caption{Eixo C: vazão, CPU e escrita no SSD por milhão de métricas. Com 8 trabalhadores, o
-gerador limitou o TimescaleDB (limite inferior).}
-\label{fig:temporal}
-\end{figure}
-
-\subsection{Interferência (QS4) e custo e complexidade (QS5)}
-
-Sob ingestão de 1 milhão de métricas/s, o p99 da busca piorou 3,9\% na consolidada e 19,4\% na
-poliglota, a única diferença significativa entre elas (razão de 0,87, $p$ de Holm de 0,048).
-Em valor absoluto, porém, a consolidada perdeu 45 ms no p50 (de 444 para 489 ms), e a
-poliglota, 0,6 ms. A Tabela~\ref{tab:custo} resume a QS5.
+A qualidade também foi menor na consolidada, e toda a diferença veio do ramo léxico
+(Tabela~\ref{tab:qualidade}): o \texttt{ts\_rank\_cd} pôs alguma passagem relevante entre as 10
+primeiras em 221 das 3.452 perguntas, e o BM25, em 1.705. O ramo vetorial empatou, como esperado de
+índices calibrados para o mesmo \emph{recall}. O resultado vale para as funções de texto nativas do
+PostgreSQL; extensões que trazem o BM25 para ele não foram medidas.
 
 \begin{table}[htbp]
 \centering
-\caption{Custo e complexidade (C / P). Dependências: pacotes Python no fechamento do
-\texttt{uv.lock}. Custo: instâncias AWS em US\$ por mês.}
+\caption{Eixo A: qualidade nas 3.452 perguntas, consolidada / especializada (maior é melhor).}
+\label{tab:qualidade}
+\small
+\begin{tabular}{lcc}
+\hline
+\textbf{Ramo} & \textbf{nDCG@10} & \textbf{\emph{Recall}@10} \\
+\hline
+Léxico & 0,027 / 0,292 & 0,056 / 0,457 \\
+Vetorial & 0,498 / 0,498 & 0,701 / 0,700 \\
+Fusão (resultado final) & 0,370 / 0,444 & 0,591 / 0,654 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Eixo B: a fila no banco consome rápido, mas sustenta menos}
+
+Por cliente, a consolidada consumiu mais depressa (Figura~\ref{fig:fila}a): de 1,3 a 3,2 vezes a
+ingênua e de 1,1 a 1,4 vez a \emph{outbox}, exceto com 16 clientes. A partir de 8 clientes, porém,
+os produtores enfileiraram mais rápido do que os consumidores retiravam, e a fila da consolidada
+cresceu de 20\% a 38\% durante a medição. Sua vazão sustentável foi de 5.675 mensagens/s, com 4
+clientes, contra 14.945/s da \emph{outbox}, com 16: a arquitetura com garantia equivalente sustentou
+2,6 vezes mais. A ingênua não saturou e sustentou pelo menos 9.293/s. Com 32 clientes, a
+consolidada usou 10,4 núcleos, contra 2,5 da \emph{outbox} (Figura~\ref{fig:fila}b).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.76\textwidth]{b-vazao.pdf}
+\caption{Eixo B em laço fechado: mensagens consumidas por segundo (maior é melhor) e CPU do sistema
+sob teste (menor é melhor).}
+\label{fig:fila}
+\end{figure}
+
+Em taxa fixa, a consolidada foi a mais lenta nas três taxas: p50 de 35 a 50 ms e p99 perto de
+100 ms, contra p50 de 3,7 a 4,4 ms e p99 de 8 a 87 ms na \emph{outbox}, e p50 de 2,5 a 2,7 ms na
+ingênua. Os 100 ms são o intervalo de espera: os 32 consumidores esvaziam a fila juntos, dormem
+juntos e acordam juntos. A \emph{outbox} paga a mesma espera no \emph{relay} quando a tabela de saída
+esvazia, o que explica o p99 de 87 ms a 1.400/s. Avisar os consumidores a cada enfileiramento
+(\texttt{pg\_notify}) foi medido e descartado: limitou a fila a menos de 1.900 mensagens/s, porque
+cada \emph{commit} que avisa toma um bloqueio global e grava no disco sozinho. Intervalos menores
+que 100 ms não foram testados.
+
+\subsection{Eixo C: o TimescaleDB ingere e consulta mais rápido, mas grava mais}
+
+O TimescaleDB ingeriu de 1,9 a 2,3 vezes mais métricas por segundo que o InfluxDB, com cerca de 6
+vezes menos CPU por métrica, mas gravou de 2,5 a 3,5 vezes mais no SSD (Figura~\ref{fig:temporal}).
+As 12 comparações são significativas. Com 8 trabalhadores, o gerador limitou o TimescaleDB, e a
+vazão dele é um limite inferior. As cargas do TimescaleDB gravaram cerca de 87 GiB e passaram do
+cache do SSD; antes desse ponto, a vazão foi de 7\% a 19\% maior, e a queda conta contra ele.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.82\textwidth]{c-carga.pdf}
+\caption{Eixo C: vazão de ingestão (maior é melhor), CPU e escrita no SSD por milhão de métricas
+(menor é melhor). Pontos vazados: o gerador limitou o TimescaleDB.}
+\label{fig:temporal}
+\end{figure}
+
+Comprimidos, os dados passaram de 19,1 para 0,88 GiB no TimescaleDB, 21,7 vezes menos, mas ainda 1,7
+vez os 0,50 a 0,53 GiB do InfluxDB. Mesmo pagando a compressão numa fase separada, o TimescaleDB
+terminou carga mais compressão antes (de 186 a 423 s, contra 213 a 827 s). Ele foi mais rápido em 12
+dos 15 tipos de consulta, com tempos de 5\% a 94\% dos do InfluxDB; os maiores ganhos foram nas
+consultas sobre todos os servidores (\texttt{high-cpu-all} e \texttt{groupby-orderby-limit}). O
+InfluxDB foi mais rápido em três consultas sobre poucos servidores: \texttt{single-groupby-1-1-1}
+(2,1 vezes), \texttt{cpu-max-all-8} (1,8 vez) e \texttt{single-groupby-1-8-1} (1,5 vez). As 15
+comparações são significativas.
+
+\subsection{Eixo D: a interferência relativa foi menor na consolidada}
+
+A ingestão piorou pouco a busca nas duas arquiteturas. A 1 milhão de métricas/s, o p99 piorou 3,9\%
+na consolidada e 19,4\% na especializada, a única diferença significativa entre elas (razão de 0,87,
+$p$ de Holm de 0,048); no p50, a piora foi de 10,2\% e 12,9\%. Em valor absoluto, porém, a
+consolidada perdeu 45 ms no p50 (de 444 para 489 ms), e a especializada, 0,6 ms (de 4,5 para 5,1
+ms), porque a busca consolidada já é cerca de 100 vezes mais lenta. A desvantagem que o eixo foi
+desenhado para expor não apareceu em termos relativos. Os recursos disputados diferem: na
+especializada, o InfluxDB disputa CPU; na consolidada, o TimescaleDB disputa cache e disco.
+
+\subsection{Eixo E: nenhuma das objeções à fila apareceu em 12 horas}
+
+\textbf{Fila.} As duas arquiteturas consumiram 2.800 mensagens/s durante as 12 horas, sem acumular
+fila (Figura~\ref{fig:longa}). A tabela da fila ficou entre 0,02 e 0,16 GiB nas duas, sem inchar. O
+\emph{autovacuum} rodou cerca de uma vez por minuto. Depois de 40 minutos, a latência da consolidada
+caiu e se estabilizou: o p99 mediano por hora foi de 98,6 ms na primeira hora a 54,4 ms na
+última. Como ela faz dois \emph{commits} por mensagem, a idade das transações chegou a 200 milhões em 9,9 horas, e o congelamento forçado passou sem efeito na
+latência (p99 de 54,4 ms antes e 54,7 ms depois). A \emph{outbox} ficou estável no p99 mediano (de
+22,5 para 23,7 ms), mas teve picos de cerca de 3 s a partir de 5,7 horas, sem causa comprovada.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.6\textwidth]{longa-b.pdf}
+\caption{Eixo E, fila a 2.800 mensagens/s: profundidade da fila e latência fim a fim, medianas por
+minuto.}
+\label{fig:longa}
+\end{figure}
+
+\textbf{Séries temporais.} Os dois sistemas sustentaram 250 mil métricas/s durante as 12 horas. Sem
+compressão, o TimescaleDB chegou a 199 GiB, contra 4,8 GiB do InfluxDB, e a compressão no fim o
+levou a 9,2 GiB. Nesse período, as consultas do TimescaleDB pioraram: do primeiro ao último lote, 4
+tipos ficaram de 13 a 32 vezes mais lentos. No InfluxDB, só \texttt{lastpoint} (6,4 vezes) e
+\texttt{groupby-orderby-limit} (37 vezes) pioraram. Depois da compressão, o TimescaleDB respondeu em
+1,0 a 3,7 vezes o tempo das execuções curtas, com dez vezes mais dados. Ele precisa, portanto, de
+compressão para manter as consultas rápidas; uma política contínua não foi medida. O controle com
+\texttt{fio} não degradou.
+
+\subsection{Custo e complexidade, e síntese}
+
+A consolidada teve menos serviços, muito menos dependências e subiu mais depressa
+(Tabela~\ref{tab:custo}). Não teve, porém, menos configuração, salvo no Eixo B, nem ficou mais
+barata em nuvem: o PostgreSQL de 20 GiB pede uma instância de 32 GiB, enquanto as peças menores da
+especializada cabem em instâncias de 4 a 16 GiB. A Tabela~\ref{tab:sintese} reúne a arquitetura que
+se saiu melhor em cada medida.
+
+\begin{table}[htbp]
+\centering
+\caption{Custo e complexidade, consolidada / especializada (menor é melhor). Dependências: pacotes
+Python, com as transitivas. Custo: instâncias AWS, em US\$ por mês.}
 \label{tab:custo}
 \small
 \begin{tabular}{lcccc}
 \hline
-\textbf{Indicador} & \textbf{A} & \textbf{B (\emph{outbox})} & \textbf{C} & \textbf{Mista} \\
+\textbf{Indicador} & \textbf{A} & \textbf{B (\emph{outbox})} & \textbf{C} & \textbf{D} \\
 \hline
 Serviços & 2 / 3 & 1 / 3 & 1 / 1 & 2 / 4 \\
 Dependências & 5 / 35 & 2 / 9 & -- & 5 / 35 \\
@@ -318,74 +452,76 @@ Custo em nuvem & 279 / 278 & 234 / 220 & 234 / 234 & 279 / 264 \\
 \end{tabular}
 \end{table}
 
-A consolidada tem menos serviços e muito menos dependências e sobe mais depressa, mas não tem
-menos configuração, salvo no Eixo B, nem custa menos em nuvem com uma máquina por serviço: o
-PostgreSQL de 20 GiB pede uma instância maior.
-
-\section{Discussão}
-
-A Tabela~\ref{tab:triangulacao} cruza os critérios da literatura com as medições.
-
 \begin{table}[htbp]
 \centering
-\caption{Triangulação entre a literatura (direção da maioria) e o experimento.}
-\label{tab:triangulacao}
+\caption{Síntese: arquitetura que se saiu melhor em cada medida.}
+\label{tab:sintese}
 \small
-\begin{tabular}{>{\raggedright}p{4.6cm}>{\raggedright}p{6.6cm}>{\raggedright\arraybackslash}p{1.9cm}}
+\begin{tabular}{>{\raggedright}p{1.0cm}>{\raggedright}p{4.8cm}>{\raggedright\arraybackslash}p{7.8cm}}
 \hline
-\textbf{Critério (maioria)} & \textbf{Experimento} & \textbf{Resultado} \\
+\textbf{Eixo} & \textbf{Medida} & \textbf{Melhor} \\
 \hline
-Latência e relevância da busca (especializar) & Eixo A: duas ordens de grandeza; ramo léxico sem IDF & corrobora \\
-Escrita da fila acima de um limiar (especializar) & 5,7 mil contra 14,9 mil mensagens/s & corrobora \\
-Armazenamento temporal (especializar) & 1,7 vez o espaço; 2,5 a 3,5 vezes a escrita & corrobora \\
-Número de sistemas (consolidar) & 1 a 2 serviços contra 3 a 4 & corrobora \\
-Inchaço do MVCC em filas (especializar) & 12 h a 2.800/s sem inchaço & contradiz \\
-Escrita temporal (especializar) & TimescaleDB ingere 2 vezes mais & contradiz \\
-Interferência entre cargas (especializar) & menor na consolidada, em termos relativos & contradiz \\
-Custo de infraestrutura (consolidar) & igual ou maior na consolidada & contradiz \\
-Volume e escala horizontal & não variados & não testado \\
+A & vazão, latência e qualidade & especializada (de 100 a 450 vezes) \\
+B & consumo por cliente & consolidada (de 1,1 a 1,4 vez) \\
+B & vazão sustentável e latência & \emph{outbox} (2,6 vezes; p50 de 8 a 13 vezes menor) \\
+C & ingestão, CPU e consultas & TimescaleDB (2 e 6 vezes; 12 de 15 tipos) \\
+C & escrita no SSD e espaço & InfluxDB (de 2,5 a 3,5 vezes; 1,7 vez) \\
+D & piora relativa do p99 & consolidada (3,9\% contra 19,4\%) \\
+E & estabilidade da fila em 12 h & empate (sem inchaço nem deriva) \\
+E & consultas em 12 h, sem compressão & InfluxDB \\
+A--D & serviços e dependências & consolidada \\
+A--D & configuração e custo em nuvem & especializada ou empate \\
 \hline
 \end{tabular}
 \end{table}
 
-O experimento corrobora a literatura onde ela é mais concreta e contradiz três argumentos
-contra a consolidação que circulam sobretudo na cinzenta, além de um a favor. Daí os critérios
-de decisão que propomos, para a faixa de escala estudada (uma máquina, cargas pequenas e
-médias):
+\section{Discussão}
+\label{sec:discussao}
+
+A resposta à pergunta principal depende da carga: a consolidada não é comparável na busca híbrida,
+é comparável em vazão na fila até cerca de 5,7 mil mensagens/s, e é comparável ou melhor nas séries
+temporais, com mais escrita no disco e mais espaço. A tese de Stonebraker e Çetintemel
+\cite{stonebraker2005one} se confirma onde o motor especializado tem um
+algoritmo que o PostgreSQL nativo não tem, o BM25 com descarte antecipado, e não se confirma onde
+uma extensão traz para o banco as estruturas do motor especializado, como as hipertabelas e a
+compressão colunar. Como o custo de cada ramo da busca não foi medido em separado, não isolamos o
+limite do \texttt{pgvector} apontado por Zhang et al. \cite{zhang2024icde24}. Daí os critérios de decisão que propomos, para uma máquina
+e cargas pequenas e médias:
 
 \begin{enumerate}
 \item \textbf{Busca textual com ranqueamento é a fronteira mais nítida.} Com as funções nativas,
-especializar; a busca vetorial no \texttt{pgvector} empata em qualidade e, sozinha, não
-justifica outro sistema. Extensões com BM25 são a condição que pode mudar a escolha.
+especializar. A busca vetorial no \texttt{pgvector}, sozinha, não justifica outro sistema;
+extensões com BM25 podem mudar a escolha.
 \item \textbf{Fila no banco atende até alguns milhares de mensagens/s} com a mesma garantia da
-\emph{outbox} e menos peças; acima de cerca de 5 mil/s sustentadas, ou com latência de entrega
-na casa de poucos milissegundos, o \emph{broker} com \emph{outbox} rende mais por núcleo.
-\item \textbf{Séries temporais cabem no TimescaleDB} quando há compressão contínua e espaço em
-disco; o custo é escrita e espaço, não vazão.
-\item \textbf{Consolidar reduz serviços e dependências, não necessariamente configuração ou
-custo.} O ganho operacional é real, mas não aparece na fatura de nuvem.
-\item \textbf{Volume e escala horizontal decidem fora desta faixa.} São os critérios em que a
-literatura diverge e em que a direção depende de quem escreve; medi-los exige outra bancada.
+\emph{outbox} e menos peças. Acima de cerca de 5 mil mensagens/s sustentadas, ou com entrega em
+poucos milissegundos, o \emph{broker} com \emph{outbox} rende mais por núcleo.
+\item \textbf{Séries temporais cabem no TimescaleDB} com compressão contínua e espaço em disco.
+\item \textbf{Consolidar reduz serviços e dependências}, não necessariamente configuração ou
+custo.
+\item \textbf{Volume e escala horizontal ficam fora desta faixa}: uma máquina não mede o ponto em
+que os dados deixam de caber num nó.
 \end{enumerate}
 
 \section{Ameaças à validade}
+\label{sec:ameacas}
 
-\textbf{Interna.} O autor conhece melhor o PostgreSQL; por isso nenhum sistema recebeu ajuste
-além do recomendado, e toda configuração foi registrada antes da coleta. A espera de 100 ms
-define a latência da fila; intervalos menores não foram testados. \textbf{Construto.} A busca
-usa as funções nativas de texto, e a longa do Eixo C não usou política de compressão.
-\textbf{Externa.} Uma máquina, um nó por sistema, um corpus e um caso do TSBS; os custos em
-nuvem são estimativas. 
+\textbf{Interna.} O autor conhece melhor o PostgreSQL; por isso nenhum sistema recebeu ajuste além
+do recomendado. A espera de 100 ms define a latência da fila. Os limites inferiores subestimam
+algumas diferenças, sem mudar o sentido delas. O TSBS vem do fabricante do TimescaleDB.
+\textbf{Construto.} A busca usa as funções nativas de texto, sem BM25; o laço fechado
+do Eixo A não mede latência sob taxa de chegada fixa; a longa do Eixo C não usou política de
+compressão; e os indicadores de complexidade são aproximados. \textbf{Externa.} Uma máquina, um nó
+por sistema, uma coleção de busca e um cenário do TSBS. O modelo de vetores foi treinado com dados
+que incluem a NQ, o que eleva o nDCG vetorial igualmente nos dois lados.
+
 \section{Conclusão}
+\label{sec:conclusao}
 
-A consolidação em PostgreSQL não é uma resposta única. Na fila e nas séries temporais, com as
-extensões e garantias certas, ela é competitiva na faixa estudada, e várias objeções correntes
-(inchaço, interferência, ingestão) não se confirmaram em 12 horas de medição. Na busca textual
-com as funções nativas, não é. A revisão mostra que a literatura concorda sobre os benefícios
-operacionais e diverge sobre volume e escala, justamente o que um experimento numa máquina não
-alcança. Trabalhos futuros incluem extensões com BM25, compressão contínua e bancadas com
-volume e escala horizontal variáveis. Dados, código, decisões e os registros da revisão estão no
-repositório público do trabalho \cite{repositorio}.
+Consolidar no PostgreSQL não é uma resposta única: com as extensões e garantias certas, a
+consolidada é competitiva na fila e nas séries temporais, na faixa estudada, mas não na busca textual
+com as funções nativas. Trabalhos futuros incluem extensões com BM25, compressão contínua e bancadas
+com volume e escala horizontal variáveis. Dados, código e decisões estão no repositório público
+\cite{repositorio}.
 
 \bibliographystyle{sbc}
 \bibliography{referencias}
