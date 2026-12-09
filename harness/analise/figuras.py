@@ -330,8 +330,16 @@ def figura_b_latencia(curtas: Sequence[Linha], saida: str) -> None:
     gravar(figura, "b-latencia", saida)
 
 
+MIB_PARA_MB: float = 1.048576  # o artigo usa unidades decimais (MB, GB)
+
+
+def _com_disco_em_mb(linha: Linha) -> Linha:
+    v = numero(linha, "disco_mib_por_milhao")
+    return dict(linha, disco_mb_por_milhao="" if v is None else repr(v * MIB_PARA_MB))
+
+
 def figura_c_carga(curtas: Sequence[Linha], saida: str) -> None:
-    linhas = [l for l in curtas if l["eixo"] == "c"]
+    linhas = [_com_disco_em_mb(l) for l in curtas if l["eixo"] == "c"]
     arquiteturas = ("timescaledb", "influxdb")
     niveis = potencias_de_2(linhas)
 
@@ -341,7 +349,7 @@ def figura_c_carga(curtas: Sequence[Linha], saida: str) -> None:
     figura, eixos = plt.subplots(1, 3, figsize=(LARGURA, 2.1))
     paineis = (("vazao_por_s", "(a) Vazão (métricas/s)"),
                ("cpu_sut_s_por_milhao", "(b) CPU (núcleos·s por milhão)"),
-               ("disco_mib_por_milhao", "(c) Gravado no SSD (MiB por milhão)"))
+               ("disco_mb_por_milhao", "(c) Gravado no SSD (MB por milhão)"))
     vazados = False
     for k, (ax, (coluna, titulo)) in enumerate(zip(list(eixos), paineis)):
         series = {a: pontos(linhas, a, coluna, _log2, vazado=gargalo) for a in arquiteturas}
